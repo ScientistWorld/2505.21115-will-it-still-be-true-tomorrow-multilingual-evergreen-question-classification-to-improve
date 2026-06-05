@@ -13,6 +13,18 @@
           "weighted_f1_Hebrew": 0.6370309597633178,
           "weighted_f1_Arabic": 0.6370309597633178,
           "weighted_f1_Chinese": 0.6370309597633178
+        },
+        "ege5_large": {
+          "weighted_f1": 0.8704203238349462,
+          "accuracy": 0.8665916760404949,
+          "model_params_M": 559.892,
+          "weighted_f1_Russian": 0.8738916223459423,
+          "weighted_f1_English": 0.8788420207070164,
+          "weighted_f1_French": 0.8729898444885278,
+          "weighted_f1_German": 0.8717354087637859,
+          "weighted_f1_Hebrew": 0.857050399540896,
+          "weighted_f1_Arabic": 0.865627571085871,
+          "weighted_f1_Chinese": 0.8728314077145338
         }
       }
     }
