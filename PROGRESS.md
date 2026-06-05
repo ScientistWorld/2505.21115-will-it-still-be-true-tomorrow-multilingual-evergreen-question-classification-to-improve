@@ -9,6 +9,8 @@ Final validation with `python validate.py --compare` passes all scoring and stru
 
 Continuing-agent audit on 2026-06-05 rechecked `method/`, `eval/`, scripts, scoring files, and briefing files. The method remains a real EG-E5 fine-tuning pipeline, saved prediction files contain 8,890 language-expanded test examples per run, and standalone evaluation of `outputs/ege5_small/predictions.csv` reproduces the recorded score.
 
+Final audit on 2026-06-05 verified that `scripts/reproduce.sh` runs the baseline, the EG-E5 method, and `python validate.py --compare`; `scripts/download.sh` is idempotent and fetches both E5 checkpoints into `data/downloads`; and prior GPU job records in `jobs/` completed successfully with return code 0.
+
 ## Results
 Current local lightweight validation:
 
@@ -25,6 +27,8 @@ Completed GPU reproduction:
 
 ## Remaining
 Secondary claims not reproduced here include the downstream QA filtering experiments, self-knowledge analysis, and GPT-4o retrieval correlation analysis. The packaged gym focuses on the paper's central multilingual evergreen classification claim across two encoder sizes.
+
+The current highest defensible milestone is `core_claim_plus`: the central classifier claim is reproduced on the full multilingual test split and extended to the E5-small encoder-size setting. Majority or secondary-claim milestones would require implementing the paper's broader QA/self-knowledge/retrieval experiments.
 
 ## Issues
 The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.

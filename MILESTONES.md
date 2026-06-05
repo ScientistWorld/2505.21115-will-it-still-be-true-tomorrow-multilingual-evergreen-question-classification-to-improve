@@ -1,8 +1,18 @@
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: core_claim_plus**
 
 ## Progress Log
 
+### [2026-06-05 08:33] - core_claim
+- Reproduced the paper's central EG-E5 multilingual evergreen classification claim.
+- `ege5_large` reached 0.8704 weighted F1 on the full seven-language test split versus the paper's 0.906 target and 0.637 random baseline.
+- Evaluation uses method-written prediction artifacts and passes import-separation validation.
+
+### [2026-06-05 08:50] - core_claim_plus
+- Confirmed an additional EG-E5 encoder-size setting: `ege5_small` reached 0.8902 weighted F1 versus the paper's 0.836 small-model target.
+- `python validate.py --compare` passes, and both GPU job records show completed runs with return code 0.
+
 ## Stop Justification
-- Completed at milestone `core_claim`.
+- Completed at milestone `core_claim_plus`.
+- Remaining secondary claims require substantially broader QA/self-knowledge/retrieval experiments beyond the packaged classifier gym.
