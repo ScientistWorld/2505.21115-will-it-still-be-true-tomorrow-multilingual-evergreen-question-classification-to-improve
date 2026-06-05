@@ -7,6 +7,8 @@ The evaluation boundary is in place: methods write `outputs/<run>/predictions.cs
 
 Final validation with `python validate.py --compare` passes all scoring and structure checks, including import separation between `eval/`, `data/`, and `method/`.
 
+Continuing-agent audit on 2026-06-05 rechecked `method/`, `eval/`, scripts, scoring files, and briefing files. The method remains a real EG-E5 fine-tuning pipeline, saved prediction files contain 8,890 language-expanded test examples per run, and standalone evaluation of `outputs/ege5_small/predictions.csv` reproduces the recorded score.
+
 ## Results
 Current local lightweight validation:
 

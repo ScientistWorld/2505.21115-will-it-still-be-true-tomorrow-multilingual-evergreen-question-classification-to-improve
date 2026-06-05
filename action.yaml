@@ -5,4 +5,4 @@ action: done
 gpus: 1
 test: false
 milestone: core_claim_plus
-notes: "Reproduced the core multilingual evergreen classification claim with EG-E5-large and an E5-small expansion; validation passes."
+notes: "Continuing-agent audit verified the EG-E5 implementation, standalone evaluation, saved predictions, and validation; keeping milestone at core_claim_plus."
