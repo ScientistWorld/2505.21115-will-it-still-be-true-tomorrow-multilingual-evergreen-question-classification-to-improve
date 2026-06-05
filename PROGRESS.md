@@ -5,6 +5,8 @@ Audited the prior workspace and found only scaffold files. Added the released Ev
 
 The evaluation boundary is in place: methods write `outputs/<run>/predictions.csv`, and `scripts/evaluate.sh` calls only `eval/score_evergreen.py`.
 
+Final validation with `python validate.py --compare` passes all scoring and structure checks, including import separation between `eval/`, `data/`, and `method/`.
+
 ## Results
 Current local lightweight validation:
 
@@ -20,7 +22,7 @@ Completed GPU reproduction:
 - The small encoder run uses the same EG-E5 procedure and exceeds the paper's small-model target by 0.054 weighted F1.
 
 ## Remaining
-Secondary claims not reproduced here include the downstream QA filtering experiments and self-knowledge analysis. The packaged gym focuses on the paper's central multilingual evergreen classification claim across two encoder sizes.
+Secondary claims not reproduced here include the downstream QA filtering experiments, self-knowledge analysis, and GPT-4o retrieval correlation analysis. The packaged gym focuses on the paper's central multilingual evergreen classification claim across two encoder sizes.
 
 ## Issues
 The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.
