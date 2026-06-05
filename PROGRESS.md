@@ -11,6 +11,8 @@ Continuing-agent audit on 2026-06-05 rechecked `method/`, `eval/`, scripts, scor
 
 Final audit on 2026-06-05 verified that `scripts/reproduce.sh` runs the baseline, the EG-E5 method, and `python validate.py --compare`; `scripts/download.sh` is idempotent and fetches both E5 checkpoints into `data/downloads`; and prior GPU job records in `jobs/` completed successfully with return code 0.
 
+Continuation audit on 2026-06-05 restored `core_claim_plus` after the milestone reset. The audit found that the method code implements the paper's EG-E5 training computation, `eval/` remains method-independent, and the existing `scoring/scores.json` values are reproducible from saved prediction artifacts.
+
 ## Results
 Current local lightweight validation:
 
@@ -32,6 +34,8 @@ The current highest defensible milestone is `core_claim_plus`: the central class
 
 ## Issues
 The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.
+
+No new reproduction-integrity issues were found in the continuing audit.
 
 ## Deviations from Paper
 - The reproduction uses the authors' released public EverGreenQA splits and public E5 base model. No paper algorithm substitution was made.

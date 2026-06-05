@@ -5,4 +5,4 @@ action: done
 gpus: 1
 test: false
 milestone: core_claim_plus
-notes: "Reproduced the EG-E5 multilingual evergreen classification core claim and an additional E5-small setting; package validates with python validate.py --compare."
+notes: "Continuation audit restored core_claim_plus: EG-E5 method and independent evaluation are intact, saved scores validate with python validate.py --compare."

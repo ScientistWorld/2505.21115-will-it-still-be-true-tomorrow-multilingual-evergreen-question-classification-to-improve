@@ -13,6 +13,11 @@
 - Confirmed an additional EG-E5 encoder-size setting: `ege5_small` reached 0.8902 weighted F1 versus the paper's 0.836 small-model target.
 - `python validate.py --compare` passes, and both GPU job records show completed runs with return code 0.
 
+### [2026-06-05 08:39] - core_claim_plus
+- Continuing-agent audit restored the reset milestone after checking `method/`, `eval/`, scripts, scoring files, and saved prediction artifacts.
+- Standalone evaluation reads method-written predictions for `random_baseline`, `ege5_large`, and `ege5_small`; no paper scores are hardcoded into reproduced results.
+- `python validate.py --compare` passes with import-separation, output-contract, and reference-score checks.
+
 ## Stop Justification
 - Completed at milestone `core_claim_plus`.
 - Remaining secondary claims require substantially broader QA/self-knowledge/retrieval experiments beyond the packaged classifier gym.
