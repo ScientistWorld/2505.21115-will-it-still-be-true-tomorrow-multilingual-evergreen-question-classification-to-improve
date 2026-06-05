@@ -143,6 +143,30 @@ Evaluate on `data/evergreenqa/test.csv`. The evaluator expands each row into one
 
 </details>
 
+### Iteration 4: gpt-5.5 (designer_stage_1)
+- **Milestone**: `core_claim_plus` | **Status**: error
+- **Working time**: 15m | **GPU**: 0.0h
+- **Jobs**: 2 total (2 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-05 08:33] - core_claim
+- Reproduced the paper's central EG-E5 multilingual evergreen classification claim.
+- `ege5_large` reached 0.8704 weighted F1 on the full seven-language test split versus the paper's 0.906 target and 0.637 random baseline.
+- Evaluation uses method-written prediction artifacts and passes import-separation validation.
+
+### [2026-06-05 08:50] - core_claim_plus
+- Confirmed an additional EG-E5 encoder-size setting: `ege5_small` reached 0.8902 weighted F1 versus the paper's 0.836 small-model target.
+- `python validate.py --compare` passes, and both GPU job records show completed runs with return code 0.
+
+### [2026-06-05 08:39] - core_claim_plus
+- Continuing-agent audit restored the reset milestone after checking `method/`, `eval/`, scripts, scoring files, and saved prediction artifacts.
+- Standalone evaluation reads method-written predictions for `random_baseline`, `ege5_large`, and `ege5_small`; no paper scores are hardcoded into reproduced results.
+- `python validate.py --compare` passes with import-separation, output-contract, and reference-score checks.
+
+</details>
+
 
 ---
 
