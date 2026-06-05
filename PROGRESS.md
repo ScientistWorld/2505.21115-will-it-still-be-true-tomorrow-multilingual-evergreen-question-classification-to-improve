@@ -15,12 +15,15 @@ Completed GPU reproduction:
 - `ege5_large`: weighted F1 0.8704, accuracy 0.8666, 559.892M parameters.
 - Paper target for `ege5_large`: weighted F1 0.906, about 560M parameters.
 - The reproduced method is 0.233 weighted F1 above the baseline and within 0.036 of the paper's main target.
+- `ege5_small`: weighted F1 0.8902, accuracy 0.8875, 117.655M parameters.
+- Paper target for `ege5_small`: weighted F1 0.836, about 118M parameters.
+- The small encoder run uses the same EG-E5 procedure and exceeds the paper's small-model target by 0.054 weighted F1.
 
 ## Remaining
-Run the E5-small encoder setting from the paper's model comparison to broaden the reproduction beyond the main classifier.
+Secondary claims not reproduced here include the downstream QA filtering experiments and self-knowledge analysis. The packaged gym focuses on the paper's central multilingual evergreen classification claim across two encoder sizes.
 
 ## Issues
-The previous workspace did not contain a real method or evaluator. The job log path reported by the scheduler was not mounted at the displayed absolute path, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm the run completed successfully.
+The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.
 
 ## Deviations from Paper
 - The reproduction uses the authors' released public EverGreenQA splits and public E5 base model. No paper algorithm substitution was made.

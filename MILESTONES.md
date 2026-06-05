@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: core_claim_plus**
 
 ## Progress Log
 
@@ -14,5 +14,10 @@
 - Full EG-E5-large fine-tuning ran successfully on one GPU using the released EverGreenQA train plus synthetic splits.
 - Reproduced weighted F1 is 0.8704 versus the 0.6370 baseline and the paper's 0.906 target.
 - Model parameter count is 559.892M, matching the paper's lightweight classifier setting.
+
+### [2026-06-05 08:45] - core_claim_plus
+- Ran the same EG-E5 training and evaluation pipeline with the E5-small encoder setting.
+- Reproduced E5-small weighted F1 is 0.8902 versus the paper's 0.836 target and the 0.6370 majority baseline.
+- Added the small-model result to `scoring/scores.json`, covering a second model-size setting without changing the method or evaluator.
 
 ## Stop Justification
