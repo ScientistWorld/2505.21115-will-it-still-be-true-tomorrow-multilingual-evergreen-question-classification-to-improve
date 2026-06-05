@@ -21,3 +21,4 @@
 - Added the small-model result to `scoring/scores.json`, covering a second model-size setting without changing the method or evaluator.
 
 ## Stop Justification
+- Completed at milestone `core_claim_plus`.
