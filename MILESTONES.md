@@ -20,4 +20,3 @@
 
 ## Stop Justification
 - Completed at milestone `core_claim_plus`.
-- Remaining secondary claims require substantially broader QA/self-knowledge/retrieval experiments beyond the packaged classifier gym.
