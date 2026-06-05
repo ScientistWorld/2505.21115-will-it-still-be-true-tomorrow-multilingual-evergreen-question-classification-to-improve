@@ -99,12 +99,32 @@ Evaluate on `data/evergreenqa/test.csv`. The evaluator expands each row into one
 
 </details>
 
+### Iteration 2: gpt-5.5
+- **Milestone**: `core_claim_plus` | **Status**: done
+- **Working time**: 3m | **GPU**: 0.0h
+- **Jobs**: 2 total (2 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-05 08:33] - core_claim_plus
+- Continuing-agent audit confirmed the implementation is the paper's EG-E5 procedure, not a surrogate.
+- Verified `scripts/evaluate.sh` works standalone on saved predictions and `python validate.py --compare` passes.
+- Kept milestone at `core_claim_plus`; secondary claims would require new downstream QA/LLM-output experiments beyond the existing validated gym.
+
+### [2026-06-05 08:35] - core_claim_plus
+- Validated the packaged EG-E5 reproduction with `python validate.py --compare`.
+- Reproduced the paper's central multilingual evergreen classification claim with EG-E5-large and added an E5-small encoder setting.
+- Scores show EG-E5-large at 0.870 weighted F1 versus 0.637 baseline, and EG-E5-small at 0.890 weighted F1.
+
+</details>
+
 
 ---
 
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: core_claim_plus**
 
 ## Stop Justification
-- Completed at milestone `core_claim`.
+- Completed at milestone `core_claim_plus`.
