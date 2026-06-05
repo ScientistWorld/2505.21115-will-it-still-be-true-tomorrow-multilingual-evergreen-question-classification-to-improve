@@ -17,4 +17,5 @@ set -e
 
 cd /home/user
 
-# TODO: run baseline
+python baseline/majority.py --output-dir outputs/random_baseline "$@"
+bash scripts/evaluate.sh random_baseline outputs/random_baseline/predictions.csv

@@ -1,17 +1,10 @@
 # Problem Definition
 
-What problem does this paper address? Write this so that someone with no knowledge of the paper can understand what needs to be solved and how success is measured.
-
-Do NOT describe the paper's method or solution here — only the problem itself. Think about if a future scientist agent try to solve this problem from scratch without knowing what approach the paper took. If you leak the solution, you compromise the benchmark.
-
 ## Research Question
-
-<!-- What problem or challenge does this paper tackle? What gap in existing work does it address? -->
+Given a factual user question in one of several languages, predict whether its answer is temporally stable or likely to change over time. The label space is binary: evergreen questions have answers that almost never change, while mutable questions have answers that can change over several years or less.
 
 ## Why It Matters
-
-<!-- Why is this problem important? What would a good solution enable? Make it short -->
+Question-answering systems need to know when static knowledge is likely to be outdated. A reliable temporality classifier can flag questions that need retrieval, help curate QA benchmarks, and support fairer evaluation of model factuality.
 
 ## Success Criteria
-
-<!-- What would a successful solution look like? What properties should it have? This is about the goal, not the paper's specific approach. Make it short -->
+A successful system achieves high weighted F1 on the multilingual held-out EverGreenQA test split, works across all seven languages, and does so without relying on a very large generative model or test-label leakage.

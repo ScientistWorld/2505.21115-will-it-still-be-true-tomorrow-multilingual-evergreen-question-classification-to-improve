@@ -16,4 +16,16 @@
 
 set -e
 
-# uv pip install --system <packages>
+uv pip install --system \
+  torch --index-url https://download.pytorch.org/whl/cu121
+
+uv pip install --system \
+  transformers==4.52.4 \
+  datasets==3.6.0 \
+  accelerate==1.7.0 \
+  pandas==2.2.3 \
+  numpy==2.2.6 \
+  scikit-learn==1.6.1 \
+  pyyaml==6.0.2 \
+  safetensors==0.5.3 \
+  sentencepiece==0.2.0

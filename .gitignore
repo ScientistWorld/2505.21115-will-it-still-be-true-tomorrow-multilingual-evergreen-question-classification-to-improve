@@ -70,6 +70,7 @@ trajectory/
 .empty_*/
 outputs/
 logs/
+core.*
 .venv/
 venv/
 env/
@@ -80,6 +81,7 @@ shared/
 
 # Credentials — never commit
 .git-credentials
+.git-shims/
 .env
 .envrc
 .claude/

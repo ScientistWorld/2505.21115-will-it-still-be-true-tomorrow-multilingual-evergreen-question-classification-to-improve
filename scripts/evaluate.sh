@@ -15,8 +15,7 @@
 # This file is read by the system for automated comparison.
 #
 # Example usage:
-#   ./evaluate.sh <method_and_run_name>                             # evaluate with defaults
-#   ./evaluate.sh <method_and_run_name> checkpoints/epoch_10.pt     # evaluate a specific checkpoint
+#   bash scripts/evaluate.sh ege5_large outputs/ege5_large/predictions.csv
 #
 # Called from run.sh after training, or independently.
 
@@ -26,5 +25,10 @@ cd /home/user
 
 mkdir -p scoring
 
-# TODO: implement evaluation using code in eval/
-# Must write scoring/scores.json at the end
+METHOD_NAME="${1:-ege5_large}"
+PREDICTIONS="${2:-outputs/${METHOD_NAME}/predictions.csv}"
+
+python eval/score_evergreen.py \
+  --method-name "${METHOD_NAME}" \
+  --predictions "${PREDICTIONS}" \
+  --scores scoring/scores.json
