@@ -9,8 +9,8 @@
 #
 # Update the storage estimate below as you add downloads.
 #
-# Estimated total download size: 1.1 GB
-# Estimated disk usage after extraction/cache metadata: 3.2 GB
+# Estimated total download size: 1.6 GB
+# Estimated disk usage after extraction/cache metadata: 5.4 GB
 #
 # This script writes to workspace-local paths so a future user with just this
 # repository can fetch everything needed before submitting compute jobs.
@@ -22,7 +22,13 @@ cd "$(dirname "$0")/.."
 mkdir -p data/downloads
 
 if [ ! -e data/downloads/multilingual-e5-large-instruct ]; then
-  uvx --from "huggingface-hub[cli]" hf download \
+  uvx --from huggingface-hub hf download \
     intfloat/multilingual-e5-large-instruct \
     --local-dir data/downloads/multilingual-e5-large-instruct
+fi
+
+if [ ! -e data/downloads/multilingual-e5-small ]; then
+  uvx --from huggingface-hub hf download \
+    intfloat/multilingual-e5-small \
+    --local-dir data/downloads/multilingual-e5-small
 fi

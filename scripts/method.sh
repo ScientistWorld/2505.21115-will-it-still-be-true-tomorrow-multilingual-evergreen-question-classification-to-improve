@@ -10,9 +10,10 @@ set -e
 
 cd /home/user
 
+METHOD_KEY="${METHOD_KEY:-ege5_large}"
 MODEL_NAME="${MODEL_NAME:-data/downloads/multilingual-e5-large-instruct}"
-OUTPUT_DIR="${OUTPUT_DIR:-checkpoints/ege5_large}"
-PREDICTIONS="${PREDICTIONS:-outputs/ege5_large/predictions.csv}"
+OUTPUT_DIR="${OUTPUT_DIR:-checkpoints/${METHOD_KEY}}"
+PREDICTIONS="${PREDICTIONS:-outputs/${METHOD_KEY}/predictions.csv}"
 EPOCHS="${EPOCHS:-8}"
 BATCH_SIZE="${BATCH_SIZE:-16}"
 
@@ -24,4 +25,4 @@ python method/train_ege5.py \
   --batch-size "${BATCH_SIZE}" \
   --local-files-only
 
-bash scripts/evaluate.sh ege5_large "${PREDICTIONS}"
+bash scripts/evaluate.sh "${METHOD_KEY}" "${PREDICTIONS}"

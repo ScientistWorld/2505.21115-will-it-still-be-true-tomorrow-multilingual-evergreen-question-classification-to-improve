@@ -13,7 +13,12 @@ set -e
 
 cd /home/user
 
-rm -f scoring/scores.json
-bash scripts/baseline.sh
+# Expansion run: keep existing baseline and EG-E5-large scores, then add the
+# E5-small encoder ablation reported by the paper.
+METHOD_KEY=ege5_small \
+MODEL_NAME=data/downloads/multilingual-e5-small \
+OUTPUT_DIR=checkpoints/ege5_small \
+PREDICTIONS=outputs/ege5_small/predictions.csv \
 bash scripts/method.sh
+
 python validate.py --compare

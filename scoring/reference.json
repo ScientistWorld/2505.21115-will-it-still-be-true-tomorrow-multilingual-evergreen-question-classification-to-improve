@@ -33,6 +33,18 @@
           "weighted_f1_Hebrew": 0.904,
           "weighted_f1_Arabic": 0.900,
           "weighted_f1_Chinese": 0.897
+        },
+        "ege5_small": {
+          "type": "proposed",
+          "weighted_f1": 0.836,
+          "model_params_M": 118.0,
+          "weighted_f1_Russian": 0.836,
+          "weighted_f1_English": 0.842,
+          "weighted_f1_French": 0.845,
+          "weighted_f1_German": 0.841,
+          "weighted_f1_Hebrew": 0.832,
+          "weighted_f1_Arabic": 0.825,
+          "weighted_f1_Chinese": 0.831
         }
       }
     }
