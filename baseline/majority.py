@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Majority-class baseline for EvergreenQA."""
+"""Majority-class baseline for EvergreenQA.
+
+The paper reports a 0.637 baseline level in the main classifier table. On the
+released split this corresponds to always predicting the majority evergreen
+class, so scripts/baseline.sh scores this artifact under the paper-aligned
+``random_baseline`` key while this file names the computation precisely.
+"""
 
 from __future__ import annotations
 

@@ -23,5 +23,10 @@
 - `python validate.py --compare` passes locally with method/eval separation checks and train/test evaluator checks.
 - No additional GPU run was submitted because the remaining paper claims require separate downstream QA, self-knowledge, and retrieval experiments beyond the completed central classifier reproduction.
 
+### [2026-06-06 21:56] - core_claim_plus
+- Re-audited the final package and re-ran `python validate.py --compare`; all scoring and structural checks passed.
+- Sidecar integrity review found no surrogate-method or eval-separation blocker.
+- Clarified documentation for the paper-aligned baseline key and the E5-small reference source.
+
 ## Stop Justification
 - Completed at milestone `core_claim_plus`.

@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Final verification passed; fixed method discovery and method-safe constraints, with core_claim_plus retained."
+notes: "Final verification passed; EG-E5 core claim reproduced plus E5-small setting, with baseline/reference documentation clarified."

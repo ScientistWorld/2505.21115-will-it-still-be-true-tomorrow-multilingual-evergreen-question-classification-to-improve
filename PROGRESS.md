@@ -26,7 +26,7 @@ Completed GPU reproduction:
 - Paper target for `ege5_large`: weighted F1 0.906, about 560M parameters.
 - The reproduced method is 0.233 weighted F1 above the baseline and within 0.036 of the paper's main target.
 - `ege5_small`: weighted F1 0.8902, accuracy 0.8875, 117.655M parameters.
-- Paper target for `ege5_small`: weighted F1 0.836, about 118M parameters.
+- Paper target for `ege5_small`: weighted F1 0.836, about 118M parameters. This target comes from the paper markdown's Table 10 test-data row; the vendored upstream README has a conflicting small/large row ordering.
 - The small encoder run uses the same EG-E5 procedure and exceeds the paper's small-model target by 0.054 weighted F1.
 
 ## Remaining
@@ -38,6 +38,8 @@ The current highest defensible milestone is `core_claim_plus`: the central class
 The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.
 
 No new reproduction-integrity issues were found in the continuing audit.
+
+The baseline script writes the paper-aligned `random_baseline` score key for comparison with `reference.json`, but the implementation is documented as the deterministic majority-class baseline that produces the paper's 0.637 baseline level on the released split.
 
 An unrelated workspace state change left tracked system files (`README.md`, `manifest.json`, and `trajectory/*`) dirty; these were not part of the reproduction package and were not modified or reverted during final handoff.
 

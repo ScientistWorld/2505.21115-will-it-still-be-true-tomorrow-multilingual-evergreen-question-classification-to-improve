@@ -17,5 +17,9 @@ set -e
 
 cd /home/user
 
+# The paper reports a 0.637 "random baseline" for weighted F1. On the released
+# split this is the deterministic majority-class baseline level; keep the
+# reference method key for paper-score alignment but make the implementation
+# explicit in baseline/majority.py and metadata.
 python baseline/majority.py --output-dir outputs/random_baseline "$@"
 bash scripts/evaluate.sh random_baseline outputs/random_baseline/predictions.csv
