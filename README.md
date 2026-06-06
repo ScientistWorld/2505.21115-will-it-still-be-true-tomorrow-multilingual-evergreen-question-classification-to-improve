@@ -53,7 +53,7 @@ The primary metric is weighted F1 for binary evergreen-vs-mutable classification
 Accuracy is included as a secondary metric. Model parameter count in millions is reported as a resource constraint metric; lower is better for methods with comparable task quality.
 
 ## Baselines and Targets
-The paper reports a random-baseline weighted F1 of 0.637 and a proposed classifier average weighted F1 of 0.906 on the multilingual test split. The reported per-language proposed scores are 0.910 Russian, 0.913 English, 0.909 French, 0.910 German, 0.904 Hebrew, 0.900 Arabic, and 0.897 Chinese.
+The paper reports a random-baseline weighted F1 of 0.637 and a best-system average weighted F1 of 0.906 on the multilingual test split. The reported per-language best-system scores are 0.910 Russian, 0.913 English, 0.909 French, 0.910 German, 0.904 Hebrew, 0.900 Arabic, and 0.897 Chinese.
 
 ## Evaluation Protocol
 Evaluate on `data/evergreenqa/test.csv`. The evaluator expands each row into one example per language and expects method outputs in `predictions.csv` with `language`, `label`, and `prediction` columns. `scripts/evaluate.sh` writes `scoring/scores.json` and must not train a model or import from `method/`.
@@ -313,6 +313,40 @@ Evaluate on `data/evergreenqa/test.csv`. The evaluator expands each row into one
 - Final validation job completed successfully with return code 0.
 - `python validate.py --compare` passes locally with method/eval separation checks and train/test evaluator checks.
 - No additional GPU run was submitted because the remaining paper claims require separate downstream QA, self-knowledge, and retrieval experiments beyond the completed central classifier reproduction.
+
+</details>
+
+### Iteration 9: gpt-5.5 (verifier)
+- **Milestone**: `core_claim_plus` | **Status**: done
+- **Working time**: 9m | **GPU**: 0.0h
+- **Jobs**: 3 total (3 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-06-05 08:33] - core_claim
+- Reproduced the paper's central EG-E5 multilingual evergreen classification claim.
+- `ege5_large` reached 0.8704 weighted F1 on the full seven-language test split versus the paper's 0.906 target and 0.637 random baseline.
+- Evaluation uses method-written prediction artifacts and passes import-separation validation.
+
+### [2026-06-05 08:50] - core_claim_plus
+- Confirmed an additional EG-E5 encoder-size setting: `ege5_small` reached 0.8902 weighted F1 versus the paper's 0.836 small-model target.
+- `python validate.py --compare` passes, and both GPU job records show completed runs with return code 0.
+
+### [2026-06-05 08:39] - core_claim_plus
+- Continuing-agent audit restored the reset milestone after checking `method/`, `eval/`, scripts, scoring files, and saved prediction artifacts.
+- Standalone evaluation reads method-written predictions for `random_baseline`, `ege5_large`, and `ege5_small`; no paper scores are hardcoded into reproduced results.
+- `python validate.py --compare` passes with import-separation, output-contract, and reference-score checks.
+
+### [2026-06-06 22:00] - core_claim_plus
+- Final validation job completed successfully with return code 0.
+- `python validate.py --compare` passes locally with method/eval separation checks and train/test evaluator checks.
+- No additional GPU run was submitted because the remaining paper claims require separate downstream QA, self-knowledge, and retrieval experiments beyond the completed central classifier reproduction.
+
+### [2026-06-06 21:56] - core_claim_plus
+- Re-audited the final package and re-ran `python validate.py --compare`; all scoring and structural checks passed.
+- Sidecar integrity review found no surrogate-method or eval-separation blocker.
+- Clarified documentation for the paper-aligned baseline key and the E5-small reference source.
 
 </details>
 
