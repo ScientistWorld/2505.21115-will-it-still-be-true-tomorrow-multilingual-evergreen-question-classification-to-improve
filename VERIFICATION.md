@@ -1,25 +1,22 @@
 # Verification Report
 
 ## Initial Assessment
-The workspace started at `core_claim_plus`. The claimed milestone is justified: the method implements the paper's classifier training pipeline, saved predictions exist for the main multilingual classification task, and the reproduced scores clearly exceed the baseline while adding a second encoder-size setting.
+The workspace started at `core_claim_plus` with completed EG-E5 reproduction artifacts, full multilingual predictions for the baseline and two method settings, and passing validation from the prior iteration. The claimed milestone was justified: the paper's actual classifier-training procedure had been implemented and the central classification claim was reproduced above the reported baseline, with an additional smaller-model setting.
 
 ## Issues Found
-- **Critical: train/test method discovery filtered out future methods.** `eval/train/score.py` and `eval/test/score.py` intersected discovered method keys with `scoring/reference.json`, so a future scientist's new method name would not be scored.
-- **Minor: method-safe constraints leaked a specific base encoder.** `scoring/CONSTRAINTS.md` named the paper's encoder instead of expressing the intended compact-model constraint generically.
-- **Minor: stale ignored output artifact.** `outputs/majority` duplicated the canonical `outputs/random_baseline` baseline and could be picked up by generalized method discovery.
-- **Infrastructure limitation: root system files are dirty but read-only.** `README.md` and `manifest.json` are mounted as device files, and `trajectory/` is mounted read-only with deleted tracked logs. `git restore` cannot repair these paths from inside the workspace. They are not part of the reproduction package or gym interface.
+- **Minor:** `scoring/DIRECTION.md` used the phrase "allowed encoder", which was more architecture-specific than needed for method-safe guidance in from-scratch mode.
+- **Cosmetic:** `briefing/evaluation.md` referred to the paper's "proposed classifier" in a method-agnostic file. This did not reveal training details, but "best-system" is cleaner for from-scratch users.
+- **Pre-existing unrelated workspace dirt:** `README.md`, `manifest.json`, and deleted `trajectory/*` entries remain dirty from outside this verification pass. They are system/trajectory artifacts, not reproduction package files, and were not modified or reverted.
 
 ## Fixes Applied
-- Removed the `reference.json` method-key filter from `eval/train/score.py` and `eval/test/score.py`; both scripts now enumerate every method with a valid prediction artifact.
-- Rewrote the model constraint in `scoring/CONSTRAINTS.md` as a 560M-parameter budget without naming the paper's encoder.
-- Deleted the stale ignored `outputs/majority` artifact.
-- Verified HuggingFace model sources resolve with HTTP 200 responses.
-- Reran `scripts/evaluate_train.sh`, `scripts/evaluate_test.sh`, and `python validate.py --compare`; all checks passed.
+- Reworded `scoring/DIRECTION.md` to describe the allowed research direction without naming an encoder architecture or adaptation style.
+- Reworded `briefing/evaluation.md` so the method-agnostic evaluation target refers to the reported best system rather than the paper's specific solution.
+- Re-ran lightweight validation and script syntax checks after the edits.
 
 ## Final Judgment
-The workspace is ready to serve as a research gym. Improve-mode agents can run the packaged method and compare against `scores.json`; from-scratch agents can use the method-agnostic problem, data, and evaluator without importing from `method/`. The scoring rewards weighted F1 and cross-language robustness while keeping model size as a constraint.
+The workspace is ready to serve as a research gym. Problem/solution separation is clean: the problem, evaluation, data, and experiment overview files describe the task and scoring without exposing the paper's implementation. `eval/` reads prediction artifacts and does not import from `method/`. `scripts/evaluate.sh` works for any method that emits the documented prediction CSV, and the train/test evaluators discover all available methods rather than hardcoding one. `scripts/download.sh` is self-contained, uses verified HuggingFace model sources, and contains no `shared/` references.
 
 - Milestone: core_claim_plus
 - Ready for gym use: yes
 - Confidence: high
-- Key limitation: only the central multilingual evergreen classification claim is reproduced; downstream self-knowledge, QA filtering, and retrieval-behavior claims are not included.
+- Key limitation: Secondary QA/self-knowledge/retrieval claims are documented as out of scope for this gym; the benchmark focuses on the central multilingual evergreen-classification claim.
