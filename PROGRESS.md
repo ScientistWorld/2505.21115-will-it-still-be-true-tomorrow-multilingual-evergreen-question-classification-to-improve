@@ -13,6 +13,8 @@ Final audit on 2026-06-05 verified that `scripts/reproduce.sh` runs the baseline
 
 Continuation audit on 2026-06-05 restored `core_claim_plus` after the milestone reset. The audit found that the method code implements the paper's EG-E5 training computation, `eval/` remains method-independent, and the existing `scoring/scores.json` values are reproducible from saved prediction artifacts.
 
+Final check on 2026-06-06 ran `python validate.py --compare` successfully. The final CPU validation job also completed with return code 0 and confirmed that train/test evaluators score frozen method artifacts without importing from `method/`.
+
 ## Results
 Current local lightweight validation:
 
@@ -36,6 +38,8 @@ The current highest defensible milestone is `core_claim_plus`: the central class
 The previous workspace did not contain a real method or evaluator. The job log paths reported by the scheduler were not mounted at the displayed absolute paths, but local `logs/`, checkpoints, predictions, and `scoring/scores.json` confirm both GPU runs completed successfully.
 
 No new reproduction-integrity issues were found in the continuing audit.
+
+An unrelated workspace state change left tracked system files (`README.md`, `manifest.json`, and `trajectory/*`) dirty; these were not part of the reproduction package and were not modified or reverted during final handoff.
 
 ## Deviations from Paper
 - The reproduction uses the authors' released public EverGreenQA splits and public E5 base model. No paper algorithm substitution was made.

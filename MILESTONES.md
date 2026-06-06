@@ -18,5 +18,10 @@
 - Standalone evaluation reads method-written predictions for `random_baseline`, `ege5_large`, and `ege5_small`; no paper scores are hardcoded into reproduced results.
 - `python validate.py --compare` passes with import-separation, output-contract, and reference-score checks.
 
+### [2026-06-06 22:00] - core_claim_plus
+- Final validation job completed successfully with return code 0.
+- `python validate.py --compare` passes locally with method/eval separation checks and train/test evaluator checks.
+- No additional GPU run was submitted because the remaining paper claims require separate downstream QA, self-knowledge, and retrieval experiments beyond the completed central classifier reproduction.
+
 ## Stop Justification
 - Completed at milestone `core_claim_plus`.

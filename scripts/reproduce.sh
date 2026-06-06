@@ -20,5 +20,21 @@ cd /home/user
 
 rm -f scoring/scores.json
 bash scripts/baseline.sh
+
+METHOD_KEY=ege5_large \
+MODEL_NAME=data/downloads/multilingual-e5-large-instruct \
+OUTPUT_DIR=checkpoints/ege5_large \
+PREDICTIONS=outputs/ege5_large/predictions.csv \
+EPOCHS=8 \
+BATCH_SIZE=16 \
 bash scripts/method.sh
+
+METHOD_KEY=ege5_small \
+MODEL_NAME=data/downloads/multilingual-e5-small \
+OUTPUT_DIR=checkpoints/ege5_small \
+PREDICTIONS=outputs/ege5_small/predictions.csv \
+EPOCHS=8 \
+BATCH_SIZE=32 \
+bash scripts/method.sh
+
 python validate.py --compare
