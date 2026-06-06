@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Deterministic source-question split with independent train/test scorers; 30 train metrics, 30 test metrics; proposed weighted-F1 gaps are ege5_small 0.8944->0.8839 and ege5_large 0.8752->0.8632; validation passes."
+notes: "Verified public model fetches and aligned offline model/data path defaults for fresh-clone reproduction."
