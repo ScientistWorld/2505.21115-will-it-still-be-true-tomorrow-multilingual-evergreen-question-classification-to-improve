@@ -98,7 +98,12 @@ def score_rows(rows: list[dict[str, str]], metadata: dict) -> dict[str, float]:
     return scores
 
 
-def discover_methods(outputs_dir: Path, checkpoints_dir: Path, existing_scores: Path | None) -> list[str]:
+def reference_methods(path: Path) -> set[str]:
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return set(payload.get("experiments", {}).get(EXPERIMENT, {}).get("results", {}))
+
+
+def discover_methods(outputs_dir: Path, checkpoints_dir: Path, existing_scores: Path | None, reference: Path) -> list[str]:
     methods = {
         path.parent.name
         for root in [outputs_dir, checkpoints_dir]
@@ -109,6 +114,8 @@ def discover_methods(outputs_dir: Path, checkpoints_dir: Path, existing_scores: 
         payload = json.loads(existing_scores.read_text(encoding="utf-8"))
         results = payload.get("experiments", {}).get(EXPERIMENT, {}).get("results", {})
         methods.update(results)
+    if reference.exists():
+        methods &= reference_methods(reference)
     return sorted(methods)
 
 
@@ -136,12 +143,13 @@ def main() -> None:
     parser.add_argument("--checkpoints-dir", type=Path, default=Path("checkpoints"))
     parser.add_argument("--gold", type=Path, default=Path("eval/train/gold.csv"))
     parser.add_argument("--reference-scores", type=Path, default=Path("scoring/scores.json"))
+    parser.add_argument("--reference", type=Path, default=Path("scoring/reference.json"))
     parser.add_argument("--scores", type=Path, default=Path("scoring/scores_train.json"))
     args = parser.parse_args()
 
     gold = load_gold(args.gold)
     results = {}
-    for method in discover_methods(args.outputs_dir, args.checkpoints_dir, args.reference_scores):
+    for method in discover_methods(args.outputs_dir, args.checkpoints_dir, args.reference_scores, args.reference):
         results[method] = score_method(method, args.outputs_dir, args.checkpoints_dir, gold)
 
     payload = {"experiments": {EXPERIMENT: {"results": results}}}
