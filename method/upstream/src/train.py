@@ -308,7 +308,7 @@ def main():
         # Default configuration
         config = {
             'model': {
-                'name': 'intfloat/multilingual-e5-large-instruct',
+                'name': 'data/downloads/multilingual-e5-large-instruct',
                 'max_length': 64
             },
             'training': {
@@ -322,8 +322,8 @@ def main():
                 'seed': 42
             },
             'data': {
-                'train_path': 'data/datasets/train.csv',
-                'test_path': 'data/datasets/test.csv',
+                'train_path': 'data/evergreenqa/train.csv',
+                'test_path': 'data/evergreenqa/test.csv',
                 'languages': ["Russian", "English", "French", "German", 
                              "Hebrew", "Arabic", "Chinese"]
             }

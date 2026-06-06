@@ -141,7 +141,7 @@ def write_predictions(path: Path, test_dataset: Dataset, logits: np.ndarray) -> 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model-name", default="intfloat/multilingual-e5-large-instruct")
+    parser.add_argument("--model-name", default="data/downloads/multilingual-e5-large-instruct")
     parser.add_argument("--train", type=Path, default=Path("data/evergreenqa/train.csv"))
     parser.add_argument("--train-synth", type=Path, default=Path("data/evergreenqa/train_synth.csv"))
     parser.add_argument("--dev", type=Path, default=Path("data/evergreenqa/dev.csv"))

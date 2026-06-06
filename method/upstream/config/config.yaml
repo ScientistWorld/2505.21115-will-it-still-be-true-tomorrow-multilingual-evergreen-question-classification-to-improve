@@ -2,7 +2,7 @@
 
 # Model configuration
 model:
-  name: "intfloat/multilingual-e5-large-instruct"
+  name: "data/downloads/multilingual-e5-large-instruct"
   max_length: 128
   device_map: "auto"
 
@@ -30,10 +30,10 @@ loss:
 
 # Data configuration
 data:
-  train_path: "./datasets/train.csv"
-  train_synth_path: "./datasets/train_synth.csv"
-  val_path: "./datasets/dev.csv"
-  test_path: "./datasets/test.csv"
+  train_path: "data/evergreenqa/train.csv"
+  train_synth_path: "data/evergreenqa/train_synth.csv"
+  val_path: "data/evergreenqa/dev.csv"
+  test_path: "data/evergreenqa/test.csv"
   languages: 
     - "Russian"
     - "English" 
@@ -44,7 +44,7 @@ data:
     - "Chinese"
   # Optional: additional training data
   additional_data:
-    - "./datasets/train_synth.csv"
+    - "data/evergreenqa/train_synth.csv"
 
 # Generation/Evaluation configuration
 generation:
