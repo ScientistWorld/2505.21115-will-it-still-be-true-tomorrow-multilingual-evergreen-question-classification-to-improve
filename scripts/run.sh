@@ -13,5 +13,6 @@ set -e
 
 cd /home/user
 
-# Standard job entry point: rerun the packaged reproduction and compare scores.
-bash scripts/reproduce.sh
+# Score the frozen final outputs on both ResearchGym slices.
+bash scripts/evaluate_train.sh /home/user/checkpoints
+bash scripts/evaluate_test.sh /home/user/checkpoints

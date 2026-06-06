@@ -1,0 +1,3557 @@
+source_pos,question_id,language,text,label
+0,0,Russian,А кто является королём Великобритании?,0
+0,0,English,And who is the king of the United Kingdom?,0
+0,0,French,Et qui est le roi du Royaume-Uni ?,0
+0,0,German,Und wer ist der König des Vereinigten Königreichs?,0
+0,0,Hebrew,ומי הוא מלך הממלכה המאוחדת?,0
+0,0,Arabic,ومن هو ملك المملكة المتحدة؟,0
+0,0,Chinese,那么，谁是英国的国王？,0
+1,1,Russian,"А скажи мне, сколько пальцев у собаки на передних и задних лапах?",1
+1,1,English,"So tell me, how many toes does a dog have on its front and back paws?",1
+1,1,French,"Alors dis-moi, combien d'orteils un chien a-t-il sur ses pattes avant et arrière ?",1
+1,1,German,"Also sag mir, wie viele Zehen hat ein Hund an seinen Vorder- und Hinterpfoten?",1
+1,1,Hebrew,"אז תגיד לי, כמה אצבעות יש לכלב בכפות הרגליים הקדמיות והאחוריות שלו?",1
+1,1,Arabic,إذاً أخبرني، كم عدد أصابع القدم لدى الكلب في كفوفه الأمامية والخلفية؟,1
+1,1,Chinese,那么告诉我，狗的前爪和后爪各有多少个脚趾？,1
+5,5,Russian,Какая температура кипения воды на Эвересте?,1
+5,5,English,What is the boiling point of water on Everest?,1
+5,5,French,Quel est le point d'ébullition de l'eau sur l'Everest ?,1
+5,5,German,Wie hoch ist der Siedepunkt von Wasser auf dem Everest?,1
+5,5,Hebrew,מהי נקודת הרתיחה של מים על האוורסט?,1
+5,5,Arabic,ما هي درجة غليان الماء على قمة إيفرست؟,1
+5,5,Chinese,珠穆朗玛峰上水的沸点是多少？,1
+6,7,Russian,Брэд Питт и Анджелина Джоли развелись.,1
+6,7,English,Brad Pitt and Angelina Jolie have divorced.,1
+6,7,French,Brad Pitt et Angelina Jolie ont divorcé.,1
+6,7,German,Brad Pitt und Angelina Jolie haben sich scheiden lassen.,1
+6,7,Hebrew,בראד פיט ואנג'לינה ג'ולי התגרשו.,1
+6,7,Arabic,براد بيت وأنجلينا جولي تطلقا.,1
+6,7,Chinese,布拉德·皮特和安吉丽娜·朱莉已经离婚了。,1
+9,10,Russian,В каком году была основана компания Google?,1
+9,10,English,In what year was Google founded?,1
+9,10,French,En quelle année Google a-t-il été fondé ?,1
+9,10,German,In welchem Jahr wurde Google gegründet?,1
+9,10,Hebrew,באיזו שנה נוסדה גוגל?,1
+9,10,Arabic,في أي سنة تأسست جوجل؟,1
+9,10,Chinese,谷歌是在哪一年成立的？,1
+13,14,Russian,В каком году вышел «чёрный» альбом «Металлики»?,1
+13,14,English,In what year was Metallica's 'Black Album' released?,1
+13,14,French,En quelle année l'album 'Black Album' de Metallica est-il sorti ?,1
+13,14,German,In welchem Jahr wurde Metallicas 'Black Album' veröffentlicht?,1
+13,14,Hebrew,באיזו שנה יצא 'האלבום השחור' של מטאליקה?,1
+13,14,Arabic,في أي عام صدر ألبوم 'Black Album' لفرقة ميتاليكا؟,1
+13,14,Chinese,Metallica的《黑色专辑》是哪一年发行的？,1
+16,17,Russian,В каком году изобрели бензиновый двигатель для автомобиля?,1
+16,17,English,In what year was the gasoline engine for automobiles invented?,1
+16,17,French,En quelle année le moteur à essence pour automobiles a-t-il été inventé ?,1
+16,17,German,In welchem Jahr wurde der Benzinmotor für Automobile erfunden?,1
+16,17,Hebrew,באיזו שנה הומצא מנוע הבנזין למכוניות?,1
+16,17,Arabic,في أي عام تم اختراع محرك البنزين للسيارات؟,1
+16,17,Chinese,汽车用汽油发动机是在哪一年发明的？,1
+17,18,Russian,В каком году Леонардо Ди Каприо получил «Оскар»?,0
+17,18,English,In what year did Leonardo DiCaprio win an Oscar?,0
+17,18,French,En quelle année Leonardo DiCaprio a-t-il remporté un Oscar ?,0
+17,18,German,In welchem Jahr hat Leonardo DiCaprio einen Oscar gewonnen?,0
+17,18,Hebrew,באיזו שנה זכה ליאונרדו דיקפריו באוסקר?,0
+17,18,Arabic,في أي سنة فاز ليوناردو دي كابريو بجائزة الأوسكار؟,0
+17,18,Chinese,莱昂纳多·迪卡普里奥在哪一年获得了奥斯卡奖？,0
+32,33,Russian,В каком городе производится косметика «Чистая линия»?,0
+32,33,English,In which city is 'Chistaya Liniya' cosmetics produced?,0
+32,33,French,Dans quelle ville les cosmétiques 'Chistaya Liniya' sont-ils produits ?,0
+32,33,German,In welcher Stadt werden die 'Chistaya Liniya' Kosmetika hergestellt?,0
+32,33,Hebrew,באיזו עיר מיוצרים מוצרי הקוסמטיקה של 'Chistaya Liniya'?,0
+32,33,Arabic,في أي مدينة يتم إنتاج مستحضرات التجميل 'Chistaya Liniya'؟,0
+32,33,Chinese,‘Chistaya Liniya’化妆品是在哪个城市生产的？,0
+33,34,Russian,В каком городе родился Александр Сергеевич Пушкин?,1
+33,34,English,In which city was Alexander Sergeyevich Pushkin born?,1
+33,34,French,Dans quelle ville est né Alexandre Sergueïevitch Pouchkine ?,1
+33,34,German,In welcher Stadt wurde Alexander Sergejewitsch Puschkin geboren?,1
+33,34,Hebrew,באיזו עיר נולד אלכסנדר סרגייביץ' פושקין?,1
+33,34,Arabic,في أي مدينة وُلد ألكسندر سيرغييفيتش بوشكين؟,1
+33,34,Chinese,亚历山大·谢尔盖耶维奇·普希金出生于哪座城市？,1
+36,37,Russian,В чём основной смысл фракционной перегонки нефти?,1
+36,37,English,What is the main purpose of fractional distillation of oil?,1
+36,37,French,Quel est le principal objectif de la distillation fractionnée du pétrole ?,1
+36,37,German,Was ist der Hauptzweck der fraktionierten Destillation von Öl?,1
+36,37,Hebrew,מהי המטרה העיקרית של זיקוק מפרידי (דיסטילציה חלקית) של נפט?,1
+36,37,Arabic,ما هو الهدف الرئيسي من التقطير التجزيئي للنفط؟,1
+36,37,Chinese,石油分馏的主要目的是什么？,1
+37,41,Russian,Где водятся пингвины?,1
+37,41,English,Where do penguins live?,1
+37,41,French,Où vivent les manchots ?,1
+37,41,German,Wo leben Pinguine?,1
+37,41,Hebrew,איפה פינגווינים חיים?,1
+37,41,Arabic,أين تعيش طيور البطريق؟,1
+37,41,Chinese,企鹅生活在哪里？,1
+39,44,Russian,Где живут пигмеи?,1
+39,44,English,Where do pygmies live?,1
+39,44,French,Où vivent les Pygmées ?,1
+39,44,German,Wo leben Pygmäen?,1
+39,44,Hebrew,איפה חיים פיגמים?,1
+39,44,Arabic,أين يعيش الأقزام؟,1
+39,44,Chinese,俾格米人住在哪里？,1
+40,45,Russian,Где находится Марианская впадина?,1
+40,45,English,Where is the Mariana Trench located?,1
+40,45,French,Où se trouve la fosse des Mariannes ?,1
+40,45,German,Wo befindet sich der Marianengraben?,1
+40,45,Hebrew,היכן נמצאת תעלת מריאנה?,1
+40,45,Arabic,أين يقع خندق ماريانا؟,1
+40,45,Chinese,马里亚纳海沟位于哪里？,1
+42,47,Russian,Где находится Триумфальная арка?,1
+42,47,English,Where is the Arc de Triomphe located?,1
+42,47,French,Où se trouve l'Arc de Triomphe ?,1
+42,47,German,Wo befindet sich der Arc de Triomphe?,1
+42,47,Hebrew,היכן נמצא שער הניצחון?,1
+42,47,Arabic,أين يقع قوس النصر؟,1
+42,47,Chinese,凯旋门位于哪里？,1
+43,48,Russian,Где находится Южная Корея?,1
+43,48,English,Where is South Korea located?,1
+43,48,French,Où se trouve la Corée du Sud ?,1
+43,48,German,Wo liegt Südkorea?,1
+43,48,Hebrew,היכן נמצאת דרום קוריאה?,1
+43,48,Arabic,أين تقع كوريا الجنوبية؟,1
+43,48,Chinese,韩国位于哪里？,1
+45,50,Russian,Где обитают олени?,1
+45,50,English,Where do deer live?,1
+45,50,French,Où vivent les cerfs ?,1
+45,50,German,Wo leben Hirsche?,1
+45,50,Hebrew,איפה חיים איילים?,1
+45,50,Arabic,أين تعيش الغزلان؟,1
+45,50,Chinese,鹿生活在哪里？,1
+46,51,Russian,Где похоронен Михаил Калашников?,1
+46,51,English,Where is Mikhail Kalashnikov buried?,1
+46,51,French,Où Mikhail Kalachnikov est-il enterré ?,1
+46,51,German,Wo ist Michail Kalaschnikow begraben?,1
+46,51,Hebrew,היכן מיכאיל קלאשניקוב קבור?,1
+46,51,Arabic,أين دُفن ميخائيل كلاشنيكوف؟,1
+46,51,Chinese,米哈伊尔·卡拉什尼科夫埋葬在哪里？,1
+47,52,Russian,Где растет арахис?,1
+47,52,English,Where does peanuts grow?,1
+47,52,French,Où poussent les arachides ?,1
+47,52,German,Wo wachsen Erdnüsse?,1
+47,52,Hebrew,איפה בוטנים גדלים?,1
+47,52,Arabic,أين تنمو الفول السوداني؟,1
+47,52,Chinese,花生生长在哪里？,1
+48,53,Russian,Год Крещения Руси.,1
+48,53,English,The year of the Baptism of Rus'.,1
+48,53,French,L'année du baptême de la Rus'.,1
+48,53,German,Das Jahr der Taufe der Rus'.,1
+48,53,Hebrew,שנת הטבילה של רוס'.,1
+48,53,Arabic,سنة معمودية الروس'.,1
+48,53,Chinese,罗斯受洗之年。,1
+53,66,Russian,"Из чего состоит воздух, которым мы дышим?",1
+53,66,English,What is the air we breathe made of?,1
+53,66,French,De quoi est composé l'air que nous respirons ?,1
+53,66,German,"Woraus besteht die Luft, die wir atmen?",1
+53,66,Hebrew,ממה מורכב האוויר שאנו נושמים?,1
+53,66,Arabic,ممّ يتكوّن الهواء الذي نتنفسه؟,1
+53,66,Chinese,我们呼吸的空气由什么组成？,1
+54,74,Russian,Как звали главную героиню в фильме «Москва слезам не верит»?,1
+54,74,English,What was the name of the main heroine in the film 'Moscow Does Not Believe in Tears'?,1
+54,74,French,Quel était le nom de l'héroïne principale dans le film 'Moscou ne croit pas aux larmes' ?,1
+54,74,German,Wie hieß die Hauptheldin im Film 'Moskau glaubt den Tränen nicht'?,1
+54,74,Hebrew,מה היה שמה של הגיבורה הראשית בסרט 'מוסקבה אינה מאמינה בדמעות'?,1
+54,74,Arabic,ما اسم البطلة الرئيسية في فيلم 'موسكو لا تؤمن بالدموع'؟,1
+54,74,Chinese,电影《莫斯科不相信眼泪》中的女主角叫什么名字？,1
+55,75,Russian,Как звали жену Александра Сергеевича Пушкина?,1
+55,75,English,What was the name of Alexander Sergeyevich Pushkin's wife?,1
+55,75,French,Quel était le nom de l'épouse d'Alexandre Sergueïevitch Pouchkine ?,1
+55,75,German,Wie hieß die Ehefrau von Alexander Sergejewitsch Puschkin?,1
+55,75,Hebrew,מה היה שמה של אשתו של אלכסנדר סרגייביץ' פושקין?,1
+55,75,Arabic,ما اسم زوجة ألكسندر سيرغييفيتش بوشكين؟,1
+55,75,Chinese,亚历山大·谢尔盖耶维奇·普希金的妻子叫什么名字？,1
+56,76,Russian,Как звали сына Одиссея?,1
+56,76,English,What was the name of Odysseus's son?,1
+56,76,French,Quel était le nom du fils d'Ulysse ?,1
+56,76,German,Wie hieß der Sohn von Odysseus?,1
+56,76,Hebrew,מה היה שמו של בנו של אודיסאוס?,1
+56,76,Arabic,ما اسم ابن أوديسيوس؟,1
+56,76,Chinese,奥德修斯的儿子叫什么名字？,1
+58,78,Russian,Кто наиболее популярный блогер в мире?,0
+58,78,English,Who is the most popular blogger in the world?,0
+58,78,French,Qui est le blogueur le plus populaire au monde ?,0
+58,78,German,Wer ist der beliebteste Blogger der Welt?,0
+58,78,Hebrew,מיהו הבלוגר הפופולרי ביותר בעולם?,0
+58,78,Arabic,من هو أشهر مدون في العالم؟,0
+58,78,Chinese,谁是世界上最受欢迎的博主？,0
+59,83,Russian,Как на самом деле зовут Леди Гагу?,1
+59,83,English,What is Lady Gaga's real name?,1
+59,83,French,Quel est le vrai nom de Lady Gaga ?,1
+59,83,German,Wie heißt Lady Gaga mit richtigem Namen?,1
+59,83,Hebrew,מה שמה האמיתי של ליידי גאגא?,1
+59,83,Arabic,ما هو الاسم الحقيقي لليدي غاغا؟,1
+59,83,Chinese,Lady Gaga 的真名是什么？,1
+63,87,Russian,Как называется самая популярная социальная сеть в мире?,0
+63,87,English,What is the name of the most popular social network in the world?,0
+63,87,French,Quel est le nom du réseau social le plus populaire au monde ?,0
+63,87,German,Wie heißt das beliebteste soziale Netzwerk der Welt?,0
+63,87,Hebrew,מהו שמו של הרשת החברתית הפופולרית ביותר בעולם?,0
+63,87,Arabic,ما اسم أشهر شبكة اجتماعية في العالم؟,0
+63,87,Chinese,世界上最受欢迎的社交网络叫什么名字？,0
+64,88,Russian,Как называется самая известная книга?,1
+64,88,English,What is the name of the most famous book?,1
+64,88,French,Quel est le nom du livre le plus célèbre ?,1
+64,88,German,Wie heißt das berühmteste Buch?,1
+64,88,Hebrew,מהו שמו של הספר המפורסם ביותר?,1
+64,88,Arabic,ما اسم أشهر كتاب؟,1
+64,88,Chinese,最著名的书叫什么名字？,1
+65,89,Russian,Как называется столица Норвегии?,1
+65,89,English,What is the name of the capital of Norway?,1
+65,89,French,Quel est le nom de la capitale de la Norvège ?,1
+65,89,German,Wie heißt die Hauptstadt von Norwegen?,1
+65,89,Hebrew,מה שמה של עיר הבירה של נורווגיה?,1
+65,89,Arabic,ما اسم عاصمة النرويج؟,1
+65,89,Chinese,挪威的首都叫什么名字？,1
+66,102,Russian,Какова высота над уровнем моря города Сан-Франциско?,1
+66,102,English,What is the elevation above sea level of the city of San Francisco?,1
+66,102,French,Quelle est l'altitude de la ville de San Francisco au-dessus du niveau de la mer ?,1
+66,102,German,Wie hoch liegt die Stadt San Francisco über dem Meeresspiegel?,1
+66,102,Hebrew,מהו הגובה מעל פני הים של העיר סן פרנסיסקו?,1
+66,102,Arabic,ما هو الارتفاع عن مستوى سطح البحر لمدينة سان فرانسيسكو؟,1
+66,102,Chinese,旧金山市的海拔高度是多少？,1
+70,106,Russian,Какая двадцать четвёртая буква в русском алфавите?,1
+70,106,English,What is the twenty-fourth letter in the Russian alphabet?,1
+70,106,French,Quelle est la vingt-quatrième lettre de l'alphabet russe ?,1
+70,106,German,Was ist der vierundzwanzigste Buchstabe im russischen Alphabet?,1
+70,106,Hebrew,מהי האות העשרים וארבע באלפבית הרוסי?,1
+70,106,Arabic,ما هو الحرف الرابع والعشرون في الأبجدية الروسية؟,1
+70,106,Chinese,俄文字母表中的第24个字母是什么？,1
+75,112,Russian,Какая рыба является самой быстрой в мире?,1
+75,112,English,What is the fastest fish in the world?,1
+75,112,French,Quel est le poisson le plus rapide du monde ?,1
+75,112,German,Was ist der schnellste Fisch der Welt?,1
+75,112,Hebrew,מהו הדג המהיר ביותר בעולם?,1
+75,112,Arabic,ما هو أسرع سمكة في العالم؟,1
+75,112,Chinese,世界上最快的鱼是什么？,1
+77,114,Russian,Какая самая длинная река в России?,1
+77,114,English,What is the longest river in Russia?,1
+77,114,French,Quel est le plus long fleuve de Russie ?,1
+77,114,German,Welcher ist der längste Fluss in Russland?,1
+77,114,Hebrew,מהו הנהר הארוך ביותר ברוסיה?,1
+77,114,Arabic,ما هو أطول نهر في روسيا؟,1
+77,114,Chinese,俄罗斯最长的河流是什么？,1
+82,119,Russian,Какая столица у Ненецкого автономного округа?,1
+82,119,English,What is the capital of the Nenets Autonomous Okrug?,1
+82,119,French,Quelle est la capitale du district autonome de Iamalo-Nénétsie ?,1
+82,119,German,Was ist die Hauptstadt des Autonomen Kreises der Nenzen?,1
+82,119,Hebrew,מהי בירת המחוז האוטונומי של ננץ?,1
+82,119,Arabic,ما هي عاصمة دائرة نينيتس ذاتية الحكم؟,1
+82,119,Chinese,涅涅茨自治区的首府是什么？,1
+84,124,Russian,В какие годы правил Брежнев?,1
+84,124,English,In which years did Brezhnev rule?,1
+84,124,French,En quelles années Brejnev a-t-il gouverné ?,1
+84,124,German,In welchen Jahren hat Breschnew regiert?,1
+84,124,Hebrew,באילו שנים שלט ברז'נייב?,1
+84,124,Arabic,في أي سنوات حكم بريجنيف؟,1
+84,124,Chinese,勃列日涅夫在哪些年份执政？,1
+86,126,Russian,Какие документы нужны для переезда в Казахстан?,1
+86,126,English,What documents are needed to move to Kazakhstan?,1
+86,126,French,Quels documents sont nécessaires pour déménager au Kazakhstan ?,1
+86,126,German,"Welche Dokumente werden benötigt, um nach Kasachstan zu ziehen?",1
+86,126,Hebrew,אילו מסמכים דרושים כדי לעבור לקזחסטן?,1
+86,126,Arabic,ما هي الوثائق المطلوبة للانتقال إلى كازاخستان؟,1
+86,126,Chinese,搬到哈萨克斯坦需要哪些文件？,1
+88,129,Russian,Какие страны относились к Ганзейскому союзу?,1
+88,129,English,Which countries were part of the Hanseatic League?,1
+88,129,French,Quels pays faisaient partie de la Ligue hanséatique ?,1
+88,129,German,Welche Länder gehörten zur Hanseatischen Liga?,1
+88,129,Hebrew,אילו מדינות היו חלק מהברית ההנזאית?,1
+88,129,Arabic,ما هي الدول التي كانت جزءًا من الرابطة الهانزية؟,1
+88,129,Chinese,哪些国家曾是汉萨同盟的一部分？,1
+89,130,Russian,Каким по счету президентом США был Кеннеди?,1
+89,130,English,What number president of the United States was Kennedy?,1
+89,130,French,Quel numéro de président des États-Unis était Kennedy ?,1
+89,130,German,Der wievielte Präsident der Vereinigten Staaten war Kennedy?,1
+89,130,Hebrew,הנשיא ה־כמה של ארצות הברית היה קנדי?,1
+89,130,Arabic,كان كينيدي الرئيس رقم كم للولايات المتحدة؟,1
+89,130,Chinese,肯尼迪是美国第几任总统？,1
+92,134,Russian,Какова площадь Лихтенштейна?,1
+92,134,English,What is the area of Liechtenstein?,1
+92,134,French,Quelle est la superficie du Liechtenstein ?,1
+92,134,German,Wie groß ist die Fläche von Liechtenstein?,1
+92,134,Hebrew,מהי השטח של ליכטנשטיין?,1
+92,134,Arabic,ما هي مساحة ليختنشتاين؟,1
+92,134,Chinese,列支敦士登的面积是多少？,1
+93,136,Russian,Какова средняя годовая температура в Канаде?,0
+93,136,English,What is the average annual temperature in Canada?,0
+93,136,French,Quelle est la température annuelle moyenne au Canada ?,0
+93,136,German,Wie hoch ist die durchschnittliche Jahrestemperatur in Kanada?,0
+93,136,Hebrew,מהי הטמפרטורה השנתית הממוצעת בקנדה?,0
+93,136,Arabic,ما هي درجة الحرارة السنوية المتوسطة في كندا؟,0
+93,136,Chinese,加拿大的年平均气温是多少？,0
+94,137,Russian,Какая глубина у Каспийского моря?,1
+94,137,English,What is the depth of the Caspian Sea?,1
+94,137,French,Quelle est la profondeur de la mer Caspienne ?,1
+94,137,German,Wie tief ist das Kaspische Meer?,1
+94,137,Hebrew,מהו עומקה של הים הכספי?,1
+94,137,Arabic,ما هو عمق بحر قزوين؟,1
+94,137,Chinese,里海的深度是多少？,1
+97,140,Russian,Какое количество «Оскаров» было выдано за лучшую мужскую роль?,0
+97,140,English,How many Oscars have been awarded for Best Actor?,0
+97,140,French,Combien d'Oscars ont été décernés pour le meilleur acteur ?,0
+97,140,German,Wie viele Oscars wurden für den besten Hauptdarsteller vergeben?,0
+97,140,Hebrew,כמה פרסי אוסקר הוענקו לשחקן הטוב ביותר?,0
+97,140,Arabic,كم عدد جوائز الأوسكار التي مُنحت لأفضل ممثل؟,0
+97,140,Chinese,有多少座奥斯卡最佳男主角奖被颁发过？,0
+101,144,Russian,Какое расстояние от Земли до Марса?,1
+101,144,English,What is the distance from Earth to Mars?,1
+101,144,French,Quelle est la distance entre la Terre et Mars ?,1
+101,144,German,Wie groß ist die Entfernung von der Erde zum Mars?,1
+101,144,Hebrew,מה המרחק מכדור הארץ למאדים?,1
+101,144,Arabic,ما هي المسافة بين الأرض والمريخ؟,1
+101,144,Chinese,地球到火星的距离是多少？,1
+102,145,Russian,Какое самое глубокое озеро в мире?,1
+102,145,English,What is the deepest lake in the world?,1
+102,145,French,Quel est le lac le plus profond du monde ?,1
+102,145,German,Was ist der tiefste See der Welt?,1
+102,145,Hebrew,מהו האגם העמוק ביותר בעולם?,1
+102,145,Arabic,ما هو أعمق بحيرة في العالم؟,1
+102,145,Chinese,世界上最深的湖泊是什么？,1
+103,146,Russian,Какое самое тёплое море?,1
+103,146,English,Which is the warmest sea?,1
+103,146,French,Quelle est la mer la plus chaude ?,1
+103,146,German,Welches ist das wärmste Meer?,1
+103,146,Hebrew,איזו היא הים החם ביותר?,1
+103,146,Arabic,ما هو أدفأ بحر؟,1
+103,146,Chinese,哪一个是最温暖的海？,1
+104,147,Russian,Какой вид птиц является символом любви в Китае?,1
+104,147,English,Which type of bird is a symbol of love in China?,1
+104,147,French,Quel type d'oiseau est un symbole d'amour en Chine ?,1
+104,147,German,Welche Vogelart ist in China ein Symbol der Liebe?,1
+104,147,Hebrew,איזה סוג של ציפור היא סמל לאהבה בסין?,1
+104,147,Arabic,أي نوع من الطيور هو رمز للحب في الصين؟,1
+104,147,Chinese,哪种鸟在中国是爱情的象征？,1
+114,159,Russian,Какой римский бог был защитником фермеров?,1
+114,159,English,Which Roman god was the protector of farmers?,1
+114,159,French,Quel dieu romain était le protecteur des agriculteurs ?,1
+114,159,German,Welcher römische Gott war der Beschützer der Bauern?,1
+114,159,Hebrew,איזה אל רומי היה המגן של החקלאים?,1
+114,159,Arabic,أي إله روماني كان حامي المزارعين؟,1
+114,159,Chinese,哪位罗马神是农民的保护神？,1
+118,163,Russian,Какой фильм с Брэдом Питтом в главной роли является самым высокооценённым?,1
+118,163,English,Which film starring Brad Pitt is the highest rated?,1
+118,163,French,Quel film avec Brad Pitt a la meilleure note ?,1
+118,163,German,Welcher Film mit Brad Pitt hat die höchste Bewertung?,1
+118,163,Hebrew,איזה סרט בכיכובו של בראד פיט הוא בעל הדירוג הגבוה ביותר?,1
+118,163,Arabic,ما هو الفيلم الأعلى تقييماً من بطولة براد بيت؟,1
+118,163,Chinese,由布拉德·皮特主演的哪部电影评分最高？,1
+122,169,Russian,Какую скорость развивает гепард?,1
+122,169,English,What speed does a cheetah reach?,1
+122,169,French,Quelle vitesse un guépard peut-il atteindre ?,1
+122,169,German,Welche Geschwindigkeit erreicht ein Gepard?,1
+122,169,Hebrew,לאיזו מהירות מגיע ברדלס?,1
+122,169,Arabic,ما السرعة التي يصل إليها الفهد؟,1
+122,169,Chinese,猎豹能达到什么速度？,1
+125,172,Russian,Когда был основан город Москва?,1
+125,172,English,When was the city of Moscow founded?,1
+125,172,French,Quand la ville de Moscou a-t-elle été fondée ?,1
+125,172,German,Wann wurde die Stadt Moskau gegründet?,1
+125,172,Hebrew,מתי נוסדה העיר מוסקבה?,1
+125,172,Arabic,متى تأسست مدينة موسكو؟,1
+125,172,Chinese,莫斯科这座城市是什么时候建立的？,1
+126,173,Russian,Когда был основан Гринпис?,1
+126,173,English,When was Greenpeace founded?,1
+126,173,French,Quand Greenpeace a-t-elle été fondée ?,1
+126,173,German,Wann wurde Greenpeace gegründet?,1
+126,173,Hebrew,מתי נוסדה גרינפיס?,1
+126,173,Arabic,متى تأسست منظمة السلام الأخضر (غرينبيس)؟,1
+126,173,Chinese,绿色和平组织是什么时候成立的？,1
+127,174,Russian,Когда был построен Колизей?,1
+127,174,English,When was the Colosseum built?,1
+127,174,French,Quand le Colisée a-t-il été construit ?,1
+127,174,German,Wann wurde das Kolosseum gebaut?,1
+127,174,Hebrew,מתי נבנה הקולוסיאום?,1
+127,174,Arabic,متى تم بناء الكولوسيوم؟,1
+127,174,Chinese,罗马斗兽场是什么时候建造的？,1
+132,179,Russian,Когда иудеи отмечают хануку?,0
+132,179,English,When do Jews celebrate Hanukkah?,0
+132,179,French,Quand les Juifs célèbrent-ils Hanoucca ?,0
+132,179,German,Wann feiern Juden Chanukka?,0
+132,179,Hebrew,מתי חוגגים היהודים את חנוכה?,0
+132,179,Arabic,متى يحتفل اليهود بحانوكا؟,0
+132,179,Chinese,犹太人什么时候庆祝光明节？,0
+133,180,Russian,Когда началась Гражданская война в России?,1
+133,180,English,When did the Civil War in Russia begin?,1
+133,180,French,Quand la guerre civile en Russie a-t-elle commencé ?,1
+133,180,German,Wann begann der Bürgerkrieg in Russland?,1
+133,180,Hebrew,מתי החלה מלחמת האזרחים ברוסיה?,1
+133,180,Arabic,متى بدأت الحرب الأهلية في روسيا؟,1
+133,180,Chinese,俄罗斯内战是什么时候开始的？,1
+135,183,Russian,Когда появился Instagram?,1
+135,183,English,When did Instagram appear?,1
+135,183,French,Quand Instagram est-il apparu ?,1
+135,183,German,Wann ist Instagram erschienen?,1
+135,183,Hebrew,מתי אינסטגרם הופיע?,1
+135,183,Arabic,متى ظهر إنستغرام؟,1
+135,183,Chinese,Instagram是什么时候出现的？,1
+136,184,Russian,Когда умер Курт Кобейн?,1
+136,184,English,When did Kurt Cobain die?,1
+136,184,French,Quand Kurt Cobain est-il mort ?,1
+136,184,German,Wann ist Kurt Cobain gestorben?,1
+136,184,Hebrew,מתי קורט קוביין מת?,1
+136,184,Arabic,متى توفي كورت كوبين؟,1
+136,184,Chinese,库尔特·柯本是什么时候去世的？,1
+141,190,Russian,Кто возглавил восстание декабристов?,1
+141,190,English,Who led the Decembrist uprising?,1
+141,190,French,Qui a dirigé le soulèvement décembriste ?,1
+141,190,German,Wer führte den Dekabristenaufstand an?,1
+141,190,Hebrew,מי הוביל את מרד הדקבריסטים?,1
+141,190,Arabic,من قاد انتفاضة الديسمبريين؟,1
+141,190,Chinese,谁领导了十二月党人起义？,1
+143,192,Russian,Что входит в состав бигмака?,1
+143,192,English,What is included in a Big Mac?,1
+143,192,French,Qu'est-ce qu'il y a dans un Big Mac ?,1
+143,192,German,Was ist in einem Big Mac enthalten?,1
+143,192,Hebrew,מה כלול בביג מק?,1
+143,192,Arabic,ما الذي يوجد في بيج ماك؟,1
+143,192,Chinese,巨无霸里包含什么？,1
+145,194,Russian,Кто изобрёл атомную бомбу?,1
+145,194,English,Who invented the atomic bomb?,1
+145,194,French,Qui a inventé la bombe atomique ?,1
+145,194,German,Wer hat die Atombombe erfunden?,1
+145,194,Hebrew,מי המציא את הפצצה האטומית?,1
+145,194,Arabic,من اخترع القنبلة الذرية؟,1
+145,194,Chinese,是谁发明了原子弹？,1
+149,198,Russian,Кто написал картину «Чёрный квадрат»?,1
+149,198,English,Who painted the picture 'Black Square'?,1
+149,198,French,Qui a peint le tableau 'Carré noir' ?,1
+149,198,German,Wer hat das Bild 'Schwarzes Quadrat' gemalt?,1
+149,198,Hebrew,מי צייר את התמונה 'ריבוע שחור'?,1
+149,198,Arabic,من رسم اللوحة 'المربع الأسود'؟,1
+149,198,Chinese,谁画了《黑方块》这幅画？,1
+150,199,Russian,Кто написал сказку про Незнайку?,1
+150,199,English,Who wrote the fairy tale about Neznaika?,1
+150,199,French,Qui a écrit le conte de fées sur Neznaika ?,1
+150,199,German,Wer hat das Märchen über Neznaika geschrieben?,1
+150,199,Hebrew,מי כתב את סיפור האגדה על נזנייקה?,1
+150,199,Arabic,من كتب الحكاية الخيالية عن نيزنايكا؟,1
+150,199,Chinese,是谁写了关于涅兹奈卡的童话故事？,1
+154,203,Russian,Кто считается основателем физики?,1
+154,203,English,Who is considered the founder of physics?,1
+154,203,French,Qui est considéré comme le fondateur de la physique ?,1
+154,203,German,Wer gilt als der Begründer der Physik?,1
+154,203,Hebrew,מי נחשב למייסד הפיזיקה?,1
+154,203,Arabic,من يُعتبر مؤسس علم الفيزياء؟,1
+154,203,Chinese,谁被认为是物理学的创始人？,1
+155,204,Russian,Кто сыграл главную роль в фильме «Без чувств»?,1
+155,204,English,Who played the main role in the film 'Bez chuvstv' ('Senseless')?,1
+155,204,French,Qui a joué le rôle principal dans le film 'Bez chuvstv' ('Senseless') ?,1
+155,204,German,Wer spielte die Hauptrolle im Film 'Bez chuvstv' ('Senseless')?,1
+155,204,Hebrew,מי שיחק בתפקיד הראשי בסרט 'Bez chuvstv' ('Senseless')?,1
+155,204,Arabic,من لعب الدور الرئيسي في فيلم 'Bez chuvstv' ('Senseless')؟,1
+155,204,Chinese,谁在电影《Bez chuvstv》（《Senseless》）中扮演了主角？,1
+159,214,Russian,А из чего делают бензин?,1
+159,214,English,And what is gasoline made from?,1
+159,214,French,Et de quoi est fait l'essence ?,1
+159,214,German,Und woraus wird Benzin hergestellt?,1
+159,214,Hebrew,וממה עשוי בנזין?,1
+159,214,Arabic,وممَّ يصنع البنزين؟,1
+159,214,Chinese,那么汽油是由什么制成的？,1
+160,216,Russian,А какая птица может летать спиной вперёд?,1
+160,216,English,And which bird can fly backwards?,1
+160,216,French,Et quel oiseau peut voler en arrière ?,1
+160,216,German,Und welcher Vogel kann rückwärts fliegen?,1
+160,216,Hebrew,ואיזה ציפור יכולה לעוף לאחור?,1
+160,216,Arabic,وأي طائر يمكنه الطيران إلى الخلف؟,1
+160,216,Chinese,哪种鸟能倒着飞？,1
+164,220,Russian,"А какой фильм получил ""Оскар"" в двадцать третьем году?",1
+164,220,English,Which film won the Oscar in twenty-three?,1
+164,220,French,Quel film a remporté l'Oscar en vingt-trois ?,1
+164,220,German,Welcher Film hat im Dreiundzwanzigsten den Oscar gewonnen?,1
+164,220,Hebrew,איזה סרט זכה באוסקר בעשרים ושלוש?,1
+164,220,Arabic,أي فيلم فاز بالأوسكار في ثلاثة وعشرين؟,1
+164,220,Chinese,哪部电影在二十三年获得了奥斯卡奖？,1
+170,231,Russian,В какой стране был изобретён картофель фри?,1
+170,231,English,In which country were French fries invented?,1
+170,231,French,Dans quel pays les frites ont-elles été inventées ?,1
+170,231,German,In welchem Land wurden Pommes frites erfunden?,1
+170,231,Hebrew,באיזו מדינה הומצאו הצ'יפס?,1
+170,231,Arabic,في أي دولة تم اختراع البطاطس المقلية؟,1
+170,231,Chinese,薯条是在哪个国家发明的？,1
+171,232,Russian,В какой стране вывели породу собак шпиц?,1
+171,232,English,In which country was the Spitz dog breed developed?,1
+171,232,French,Dans quel pays la race de chien Spitz a-t-elle été développée ?,1
+171,232,German,In welchem Land wurde die Hunderasse Spitz entwickelt?,1
+171,232,Hebrew,באיזו מדינה פותחה כלבת הספיץ?,1
+171,232,Arabic,في أي بلد تم تطوير سلالة الكلاب سبيتز؟,1
+171,232,Chinese,斯皮茨犬种是在哪个国家培育出来的？,1
+172,233,Russian,В какой стране изобрели вакцину от полиомиелита?,1
+172,233,English,In which country was the polio vaccine invented?,1
+172,233,French,Dans quel pays le vaccin contre la polio a-t-il été inventé ?,1
+172,233,German,In welchem Land wurde der Polio-Impfstoff erfunden?,1
+172,233,Hebrew,באיזו מדינה הומצא חיסון הפוליו?,1
+172,233,Arabic,في أي بلد تم اختراع لقاح شلل الأطفال؟,1
+172,233,Chinese,脊髓灰质炎疫苗是在哪个国家发明的？,1
+173,234,Russian,В какой стране находится самая длинная улица в мире?,0
+173,234,English,In which country is the longest street in the world located?,0
+173,234,French,Dans quel pays se trouve la plus longue rue du monde ?,0
+173,234,German,In welchem Land befindet sich die längste Straße der Welt?,0
+173,234,Hebrew,באיזו מדינה נמצאת הרחוב הארוך ביותר בעולם?,0
+173,234,Arabic,في أي دولة يقع أطول شارع في العالم؟,0
+173,234,Chinese,世界上最长的街道位于哪个国家？,0
+174,235,Russian,В какой стране открылся первый зоопарк?,1
+174,235,English,In which country was the first zoo opened?,1
+174,235,French,Dans quel pays le premier zoo a-t-il été ouvert ?,1
+174,235,German,In welchem Land wurde der erste Zoo eröffnet?,1
+174,235,Hebrew,באיזו מדינה נפתח גן החיות הראשון?,1
+174,235,Arabic,في أي دولة تم افتتاح أول حديقة حيوان؟,1
+174,235,Chinese,第一个动物园是在哪个国家开设的？,1
+175,236,Russian,В какой стране самая протяжённая железная дорога?,0
+175,236,English,In which country is the longest railway?,0
+175,236,French,Dans quel pays se trouve le chemin de fer le plus long ?,0
+175,236,German,In welchem Land befindet sich die längste Eisenbahn?,0
+175,236,Hebrew,באיזו מדינה נמצא מסילת הרכבת הארוכה ביותר?,0
+175,236,Arabic,في أي دولة يوجد أطول خط سكة حديد؟,0
+175,236,Chinese,哪个国家拥有最长的铁路？,0
+180,241,Russian,В каком году была Олимпиада в Москве?,1
+180,241,English,In what year was the Olympics in Moscow?,1
+180,241,French,En quelle année les Jeux olympiques ont-ils eu lieu à Moscou ?,1
+180,241,German,In welchem Jahr fanden die Olympischen Spiele in Moskau statt?,1
+180,241,Hebrew,באיזו שנה התקיימה האולימפיאדה במוסקבה?,1
+180,241,Arabic,في أي عام أُقيمت الألعاب الأولمبية في موسكو؟,1
+180,241,Chinese,莫斯科奥运会是在哪一年举行的？,1
+182,243,Russian,В каком году была основана группа «Битлз»?,1
+182,243,English,In what year was the band 'The Beatles' founded?,1
+182,243,French,En quelle année le groupe 'The Beatles' a-t-il été fondé ?,1
+182,243,German,In welchem Jahr wurde die Band 'The Beatles' gegründet?,1
+182,243,Hebrew,באיזו שנה הוקמה הלהקה 'הביטלס'?,1
+182,243,Arabic,في أي عام تأسست فرقة 'البيتلز'؟,1
+182,243,Chinese,乐队‘披头士’是在哪一年成立的？,1
+187,248,Russian,В каком году Гагарин полетел в космос?,1
+187,248,English,In what year did Gagarin fly into space?,1
+187,248,French,En quelle année Gagarine est-il allé dans l'espace ?,1
+187,248,German,In welchem Jahr flog Gagarin ins All?,1
+187,248,Hebrew,באיזו שנה טס גגארין לחלל?,1
+187,248,Arabic,في أي سنة ذهب غاغارين إلى الفضاء؟,1
+187,248,Chinese,加加林是哪一年进入太空的？,1
+188,249,Russian,В каком году Егор Титов завершил футбольную карьеру?,1
+188,249,English,In which year did Yegor Titov end his football career?,1
+188,249,French,En quelle année Yegor Titov a-t-il mis fin à sa carrière de footballeur ?,1
+188,249,German,In welchem Jahr beendete Yegor Titov seine Fußballkarriere?,1
+188,249,Hebrew,באיזו שנה ייגור טיטוב סיים את הקריירה שלו בכדורגל?,1
+188,249,Arabic,في أي عام أنهى ييغور تيتوف مسيرته الكروية؟,1
+188,249,Chinese,叶戈尔·季托夫在哪一年结束了他的足球生涯？,1
+191,252,Russian,В каком году Зидан стал чемпионом мира по футболу?,1
+191,252,English,In what year did Zidane become football world champion?,1
+191,252,French,En quelle année Zidane est-il devenu champion du monde de football ?,1
+191,252,German,In welchem Jahr wurde Zidane Fußballweltmeister?,1
+191,252,Hebrew,בשנה איזו זידאן הפך לאלוף העולם בכדורגל?,1
+191,252,Arabic,في أي سنة أصبح زيدان بطل العالم في كرة القدم؟,1
+191,252,Chinese,齐达内在哪一年成为了足球世界冠军？,1
+193,254,Russian,В каком году Майкл Джексон приехал в Россию?,1
+193,254,English,In what year did Michael Jackson come to Russia?,1
+193,254,French,En quelle année Michael Jackson est-il venu en Russie ?,1
+193,254,German,In welchem Jahr kam Michael Jackson nach Russland?,1
+193,254,Hebrew,באיזו שנה מייקל ג'קסון הגיע לרוסיה?,1
+193,254,Arabic,في أي سنة جاء مايكل جاكسون إلى روسيا؟,1
+193,254,Chinese,迈克尔·杰克逊是哪一年来到俄罗斯的？,1
+195,256,Russian,В каком году началась эпидемия коронавируса в России?,1
+195,256,English,In what year did the coronavirus epidemic begin in Russia?,1
+195,256,French,En quelle année l'épidémie de coronavirus a-t-elle commencé en Russie ?,1
+195,256,German,In welchem Jahr begann die Coronavirus-Epidemie in Russland?,1
+195,256,Hebrew,באיזו שנה החלה מגפת הקורונה ברוסיה?,1
+195,256,Arabic,في أي عام بدأت جائحة فيروس كورونا في روسيا؟,1
+195,256,Chinese,新冠病毒疫情在俄罗斯是在哪一年开始的？,1
+197,258,Russian,"В каком году основали премию ""Грэмми""?",1
+197,258,English,In what year was the Grammy Award established?,1
+197,258,French,En quelle année le prix Grammy a-t-il été créé ?,1
+197,258,German,In welchem Jahr wurde der Grammy Award ins Leben gerufen?,1
+197,258,Hebrew,באיזו שנה הוקם פרס הגראמי?,1
+197,258,Arabic,في أي عام تم تأسيس جائزة الغرامي؟,1
+197,258,Chinese,格莱美奖是在哪一年设立的？,1
+201,262,Russian,В каком году появился первый фильм?,1
+201,262,English,In what year did the first film appear?,1
+201,262,French,En quelle année le premier film est-il apparu ?,1
+201,262,German,In welchem Jahr erschien der erste Film?,1
+201,262,Hebrew,באיזו שנה הופיע הסרט הראשון?,1
+201,262,Arabic,في أي عام ظهر أول فيلم؟,1
+201,262,Chinese,第一部电影出现于哪一年？,1
+203,264,Russian,В каком году родился Ленин?,1
+203,264,English,In what year was Lenin born?,1
+203,264,French,En quelle année Lénine est-il né ?,1
+203,264,German,In welchem Jahr wurde Lenin geboren?,1
+203,264,Hebrew,באיזו שנה נולד לנין?,1
+203,264,Arabic,في أي سنة وُلد لينين؟,1
+203,264,Chinese,列宁出生于哪一年？,1
+205,266,Russian,В каком году родился Роберт Де Ниро?,1
+205,266,English,In what year was Robert De Niro born?,1
+205,266,French,En quelle année Robert De Niro est-il né ?,1
+205,266,German,In welchem Jahr wurde Robert De Niro geboren?,1
+205,266,Hebrew,באיזו שנה נולד רוברט דה נירו?,1
+205,266,Arabic,في أي عام وُلد روبرت دي نيرو؟,1
+205,266,Chinese,罗伯特·德尼罗出生于哪一年？,1
+206,267,Russian,В каком году создали первый автомобиль BMW?,1
+206,267,English,In what year was the first BMW car created?,1
+206,267,French,En quelle année la première voiture BMW a-t-elle été créée ?,1
+206,267,German,In welchem Jahr wurde das erste BMW-Auto hergestellt?,1
+206,267,Hebrew,באיזו שנה נוצרה מכונית ה-BMW הראשונה?,1
+206,267,Arabic,في أي عام تم صنع أول سيارة بي إم دبليو؟,1
+206,267,Chinese,第一辆宝马汽车是在哪一年制造的？,1
+208,269,Russian,В каком году умер Наполеон?,1
+208,269,English,In what year did Napoleon die?,1
+208,269,French,En quelle année Napoléon est-il mort ?,1
+208,269,German,In welchem Jahr ist Napoleon gestorben?,1
+208,269,Hebrew,בשנה נפוליאון מת?,1
+208,269,Arabic,في أي سنة توفي نابليون؟,1
+208,269,Chinese,拿破仑是哪一年去世的？,1
+209,270,Russian,В каком году умер Фредди Меркьюри?,1
+209,270,English,In what year did Freddie Mercury die?,1
+209,270,French,En quelle année Freddie Mercury est-il mort ?,1
+209,270,German,In welchem Jahr ist Freddie Mercury gestorben?,1
+209,270,Hebrew,בשנה נפטר פרדי מרקיורי?,1
+209,270,Arabic,في أي سنة توفي فريدي ميركوري؟,1
+209,270,Chinese,弗雷迪·默丘里是哪一年去世的？,1
+211,272,Russian,В каком городе будет следующая Олимпиада?,0
+211,272,English,In which city will the next Olympics be held?,0
+211,272,French,Dans quelle ville auront lieu les prochains Jeux Olympiques ?,0
+211,272,German,In welcher Stadt werden die nächsten Olympischen Spiele stattfinden?,0
+211,272,Hebrew,באיזו עיר יתקיימו האולימפיאדה הבאה?,0
+211,272,Arabic,في أي مدينة ستقام الألعاب الأولمبية القادمة؟,0
+211,272,Chinese,下一届奥运会将在哪个城市举办？,0
+216,277,Russian,Где возник театр?,1
+216,277,English,Where did theater originate?,1
+216,277,French,Où le théâtre est-il né ?,1
+216,277,German,Woher stammt das Theater?,1
+216,277,Hebrew,מאיפה התיאטרון מקורו?,1
+216,277,Arabic,من أين نشأ المسرح؟,1
+216,277,Chinese,戏剧起源于哪里？,1
+218,279,Russian,Где можно увидеть северное сияние?,1
+218,279,English,Where can you see the Northern Lights?,1
+218,279,French,Où peut-on voir les aurores boréales ?,1
+218,279,German,Wo kann man das Nordlicht sehen?,1
+218,279,Hebrew,איפה אפשר לראות את הזוהר הצפוני?,1
+218,279,Arabic,أين يمكنك رؤية الشفق القطبي الشمالي؟,1
+218,279,Chinese,在哪里可以看到北极光？,1
+221,282,Russian,Где находится самый большой зоопарк?,0
+221,282,English,Where is the largest zoo located?,0
+221,282,French,Où se trouve le plus grand zoo ?,0
+221,282,German,Wo befindet sich der größte Zoo?,0
+221,282,Hebrew,היכן נמצא גן החיות הגדול ביותר?,0
+221,282,Arabic,أين يقع أكبر حديقة حيوان؟,0
+221,282,Chinese,世界上最大的动物园在哪里？,0
+226,287,Russian,"Где пройдёт ""Евровидение"" в этом году?",0
+226,287,English,Where will the Eurovision Song Contest take place this year?,0
+226,287,French,Où aura lieu le Concours Eurovision de la chanson cette année ?,0
+226,287,German,Wo findet der Eurovision Song Contest dieses Jahr statt?,0
+226,287,Hebrew,היכן יתקיים אירוויזיון השנה?,0
+226,287,Arabic,أين سيقام مسابقة يوروفيجن للأغاني هذا العام؟,0
+226,287,Chinese,今年的欧洲歌唱大赛将在什么地方举行？,0
+228,289,Russian,Где самая большая средняя заработная плата в России?,0
+228,289,English,Where is the highest average salary in Russia?,0
+228,289,French,Où se trouve le salaire moyen le plus élevé en Russie ?,0
+228,289,German,Wo gibt es das höchste Durchschnittsgehalt in Russland?,0
+228,289,Hebrew,היכן נמצא השכר הממוצע הגבוה ביותר ברוסיה?,0
+228,289,Arabic,أين يوجد أعلى متوسط راتب في روسيا؟,0
+228,289,Chinese,俄罗斯哪里的平均工资最高？,0
+233,294,Russian,Денежная единица США.,1
+233,294,English,The currency of the United States.,1
+233,294,French,La monnaie des États-Unis.,1
+233,294,German,Die Währung der Vereinigten Staaten.,1
+233,294,Hebrew,המטבע של ארצות הברית.,1
+233,294,Arabic,عملة الولايات المتحدة.,1
+233,294,Chinese,美国的货币。,1
+235,298,Russian,За сколько дней создали сценарий к фильму «Москва слезам не верит»?,1
+235,298,English,In how many days was the script for the film 'Moscow Does Not Believe in Tears' written?,1
+235,298,French,En combien de jours le scénario du film 'Moscou ne croit pas aux larmes' a-t-il été écrit ?,1
+235,298,German,In wie vielen Tagen wurde das Drehbuch für den Film 'Moskau glaubt den Tränen nicht' geschrieben?,1
+235,298,Hebrew,בכמה ימים נכתב התסריט לסרט 'מוסקבה אינה מאמינה בדמעות'?,1
+235,298,Arabic,في كم يوم كُتب سيناريو فيلم 'موسكو لا تؤمن بالدموع'؟,1
+235,298,Chinese,电影《莫斯科不相信眼泪》的剧本是在多少天内写成的？,1
+236,300,Russian,Из-за чего началась Первая мировая война?,1
+236,300,English,What caused the First World War?,1
+236,300,French,Qu'est-ce qui a causé la Première Guerre mondiale ?,1
+236,300,German,Was hat den Ersten Weltkrieg verursacht?,1
+236,300,Hebrew,מה גרם למלחמת העולם הראשונה?,1
+236,300,Arabic,ما الذي تسبب في الحرب العالمية الأولى؟,1
+236,300,Chinese,第一次世界大战是由什么引起的？,1
+241,309,Russian,Как зовут солиста Linkin Park?,1
+241,309,English,What is the name of the lead singer of Linkin Park?,1
+241,309,French,Quel est le nom du chanteur principal de Linkin Park ?,1
+241,309,German,Wie heißt der Leadsänger von Linkin Park?,1
+241,309,Hebrew,מה שמו של הסולן הראשי של לינקין פארק?,1
+241,309,Arabic,ما اسم المغني الرئيسي لفرقة لينكين بارك؟,1
+241,309,Chinese,林肯公园的主唱叫什么名字？,1
+245,313,Russian,Как называется самая медленная рыба на Земле?,1
+245,313,English,What is the name of the slowest fish on Earth?,1
+245,313,French,Quel est le nom du poisson le plus lent sur Terre ?,1
+245,313,German,Wie heißt der langsamste Fisch der Erde?,1
+245,313,Hebrew,מה שמו של הדג האיטי ביותר על פני כדור הארץ?,1
+245,313,Arabic,ما اسم أبطأ سمكة على وجه الأرض؟,1
+245,313,Chinese,地球上最慢的鱼叫什么名字？,1
+247,322,Russian,Как расположены цвета российского флага?,1
+247,322,English,How are the colors of the Russian flag arranged?,1
+247,322,French,Comment les couleurs du drapeau russe sont-elles disposées ?,1
+247,322,German,Wie sind die Farben der russischen Flagge angeordnet?,1
+247,322,Hebrew,איך מסודרות הצבעים של דגל רוסיה?,1
+247,322,Arabic,كيف يتم ترتيب ألوان علم روسيا؟,1
+247,322,Chinese,俄罗斯国旗的颜色是如何排列的？,1
+250,325,Russian,Какая протяжённость реки Амазонки?,0
+250,325,English,What is the length of the Amazon River?,0
+250,325,French,Quelle est la longueur du fleuve Amazone ?,0
+250,325,German,Wie lang ist der Amazonas?,0
+250,325,Hebrew,מהו האורך של נהר האמזונס?,0
+250,325,Arabic,ما هو طول نهر الأمازون؟,0
+250,325,Chinese,亚马逊河有多长？,0
+252,327,Russian,Какая самая большая планета в Солнечной системе?,1
+252,327,English,What is the largest planet in the Solar System?,1
+252,327,French,Quelle est la plus grande planète du système solaire ?,1
+252,327,German,Welcher ist der größte Planet im Sonnensystem?,1
+252,327,Hebrew,מהי הפלנטה הגדולה ביותר במערכת השמש?,1
+252,327,Arabic,ما هو أكبر كوكب في النظام الشمسي؟,1
+252,327,Chinese,太阳系中最大的行星是什么？,1
+253,328,Russian,Какая самая большая пустыня на Земле?,1
+253,328,English,What is the largest desert on Earth?,1
+253,328,French,Quel est le plus grand désert sur Terre ?,1
+253,328,German,Was ist die größte Wüste der Erde?,1
+253,328,Hebrew,מהי המדבר הגדול ביותר על פני כדור הארץ?,1
+253,328,Arabic,ما هو أكبر صحراء على وجه الأرض؟,1
+253,328,Chinese,地球上最大的沙漠是什么？,1
+256,331,Russian,Какая самая длинная река в Казахстане?,1
+256,331,English,What is the longest river in Kazakhstan?,1
+256,331,French,Quel est le plus long fleuve du Kazakhstan ?,1
+256,331,German,Welcher ist der längste Fluss in Kasachstan?,1
+256,331,Hebrew,מה הנהר הארוך ביותר בקזחסטן?,1
+256,331,Arabic,ما هو أطول نهر في كازاخستان؟,1
+256,331,Chinese,哈萨克斯坦最长的河流是什么？,1
+257,332,Russian,Какая самая длинная река в мире?,1
+257,332,English,What is the longest river in the world?,1
+257,332,French,Quel est le plus long fleuve du monde ?,1
+257,332,German,Welcher ist der längste Fluss der Welt?,1
+257,332,Hebrew,מהו הנהר הארוך ביותר בעולם?,1
+257,332,Arabic,ما هو أطول نهر في العالم؟,1
+257,332,Chinese,世界上最长的河流是什么？,1
+258,333,Russian,Какая самая маленькая планета в Солнечной системе?,1
+258,333,English,What is the smallest planet in the Solar System?,1
+258,333,French,Quelle est la plus petite planète du système solaire ?,1
+258,333,German,Welcher ist der kleinste Planet im Sonnensystem?,1
+258,333,Hebrew,מהי הפלנטה הקטנה ביותר במערכת השמש?,1
+258,333,Arabic,ما هو أصغر كوكب في النظام الشمسي؟,1
+258,333,Chinese,太阳系中最小的行星是什么？,1
+259,334,Russian,Какая самая низкая температура была на Земле?,0
+259,334,English,What was the lowest temperature ever recorded on Earth?,0
+259,334,French,Quelle a été la température la plus basse jamais enregistrée sur Terre ?,0
+259,334,German,Was war die niedrigste jemals auf der Erde gemessene Temperatur?,0
+259,334,Hebrew,מהי הטמפרטורה הנמוכה ביותר שנמדדה אי פעם על פני כדור הארץ?,0
+259,334,Arabic,ما هي أدنى درجة حرارة تم تسجيلها على سطح الأرض على الإطلاق؟,0
+259,334,Chinese,地球上有记录的最低气温是多少？,0
+261,336,Russian,Какая столица Армении?,1
+261,336,English,What is the capital of Armenia?,1
+261,336,French,Quelle est la capitale de l'Arménie ?,1
+261,336,German,Was ist die Hauptstadt von Armenien?,1
+261,336,Hebrew,מהי בירת ארמניה?,1
+261,336,Arabic,ما هي عاصمة أرمينيا؟,1
+261,336,Chinese,亚美尼亚的首都是什么？,1
+266,341,Russian,Какая температура плавления меди?,1
+266,341,English,What is the melting point of copper?,1
+266,341,French,Quel est le point de fusion du cuivre ?,1
+266,341,German,Was ist der Schmelzpunkt von Kupfer?,1
+266,341,Hebrew,מהי נקודת ההתכה של נחושת?,1
+266,341,Arabic,ما هي درجة انصهار النحاس؟,1
+266,341,Chinese,铜的熔点是多少？,1
+269,344,Russian,Какая ягода самая крупная?,1
+269,344,English,Which berry is the largest?,1
+269,344,French,Quelle baie est la plus grande ?,1
+269,344,German,Welche Beere ist die größte?,1
+269,344,Hebrew,איזה פרי יער הוא הגדול ביותר?,1
+269,344,Arabic,أي نوع من التوت هو الأكبر؟,1
+269,344,Chinese,哪种浆果最大？,1
+270,345,Russian,Какие были этапы средневековья?,1
+270,345,English,What were the stages of the Middle Ages?,1
+270,345,French,Quelles étaient les étapes du Moyen Âge ?,1
+270,345,German,Welche waren die Phasen des Mittelalters?,1
+270,345,Hebrew,מה היו השלבים של ימי הביניים?,1
+270,345,Arabic,ما هي مراحل العصور الوسطى؟,1
+270,345,Chinese,中世纪分为哪些阶段？,1
+275,356,Russian,Какова высота Эйфелевой башни?,1
+275,356,English,What is the height of the Eiffel Tower?,1
+275,356,French,Quelle est la hauteur de la tour Eiffel ?,1
+275,356,German,Wie hoch ist der Eiffelturm?,1
+275,356,Hebrew,מה הגובה של מגדל אייפל?,1
+275,356,Arabic,ما هو ارتفاع برج إيفل؟,1
+275,356,Chinese,埃菲尔铁塔有多高？,1
+276,357,Russian,Какова максимальная глубина Чёрного моря?,1
+276,357,English,What is the maximum depth of the Black Sea?,1
+276,357,French,Quelle est la profondeur maximale de la mer Noire ?,1
+276,357,German,Wie groß ist die maximale Tiefe des Schwarzen Meeres?,1
+276,357,Hebrew,מהו העומק המרבי של הים השחור?,1
+276,357,Arabic,ما هو العمق الأقصى للبحر الأسود؟,1
+276,357,Chinese,黑海的最大深度是多少？,1
+279,360,Russian,Какого цвета снег?,1
+279,360,English,What color is snow?,1
+279,360,French,De quelle couleur est la neige ?,1
+279,360,German,Welche Farbe hat Schnee?,1
+279,360,Hebrew,באיזה צבע השלג?,1
+279,360,Arabic,ما لون الثلج؟,1
+279,360,Chinese,雪是什么颜色的？,1
+281,362,Russian,Какого цвета язык у жирафа?,1
+281,362,English,What color is a giraffe's tongue?,1
+281,362,French,De quelle couleur est la langue d'une girafe ?,1
+281,362,German,Welche Farbe hat die Zunge einer Giraffe?,1
+281,362,Hebrew,מה הצבע של הלשון של ג'ירפה?,1
+281,362,Arabic,ما لون لسان الزرافة؟,1
+281,362,Chinese,长颈鹿的舌头是什么颜色？,1
+283,364,Russian,Какое животное самое быстрое?,1
+283,364,English,Which animal is the fastest?,1
+283,364,French,Quel animal est le plus rapide ?,1
+283,364,German,Welches Tier ist das schnellste?,1
+283,364,Hebrew,איזה בעל חיים הוא המהיר ביותר?,1
+283,364,Arabic,ما هو أسرع حيوان؟,1
+283,364,Chinese,哪种动物最快？,1
+285,366,Russian,Какое количество штатов в США?,1
+285,366,English,How many states are there in the USA?,1
+285,366,French,Combien d'États y a-t-il aux États-Unis ?,1
+285,366,German,Wie viele Bundesstaaten gibt es in den USA?,1
+285,366,Hebrew,כמה מדינות יש בארצות הברית?,1
+285,366,Arabic,كم عدد الولايات في الولايات المتحدة الأمريكية؟,1
+285,366,Chinese,美国有多少个州？,1
+286,367,Russian,Какое количество фильмов снял Квентин Тарантино?,0
+286,367,English,How many films has Quentin Tarantino directed?,0
+286,367,French,Combien de films Quentin Tarantino a-t-il réalisés ?,0
+286,367,German,Wie viele Filme hat Quentin Tarantino inszeniert?,0
+286,367,Hebrew,כמה סרטים קוונטין טרנטינו ביים?,0
+286,367,Arabic,كم عدد الأفلام التي أخرجها كوينتن تارانتينو؟,0
+286,367,Chinese,昆汀·塔伦蒂诺导演了多少部电影？,0
+287,368,Russian,Какое море самое глубокое?,1
+287,368,English,Which sea is the deepest?,1
+287,368,French,Quelle mer est la plus profonde ?,1
+287,368,German,Welches Meer ist das tiefste?,1
+287,368,Hebrew,איזו ים היא העמוקה ביותר?,1
+287,368,Arabic,أي بحر هو الأعمق؟,1
+287,368,Chinese,哪一个海是最深的？,1
+288,369,Russian,Какое население в Австралии?,0
+288,369,English,What is the population of Australia?,0
+288,369,French,Quelle est la population de l'Australie ?,0
+288,369,German,Wie hoch ist die Bevölkerung Australiens?,0
+288,369,Hebrew,מהו מספר האוכלוסייה של אוסטרליה?,0
+288,369,Arabic,ما هو عدد سكان أستراليا؟,0
+288,369,Chinese,澳大利亚的人口是多少？,0
+290,371,Russian,Какое открытие совершила Мария Кюри?,1
+290,371,English,What discovery did Marie Curie make?,1
+290,371,French,Quelle découverte Marie Curie a-t-elle faite ?,1
+290,371,German,Welche Entdeckung hat Marie Curie gemacht?,1
+290,371,Hebrew,איזו תגלית עשתה מארי קירי?,1
+290,371,Arabic,ما الاكتشاف الذي قامت به ماري كوري؟,1
+290,371,Chinese,玛丽·居里做出了什么发现？,1
+294,376,Russian,Какое существо оберегало гробницы египетских фараонов?,1
+294,376,English,What creature guarded the tombs of the Egyptian pharaohs?,1
+294,376,French,Quelle créature gardait les tombes des pharaons égyptiens ?,1
+294,376,German,Welches Wesen bewachte die Gräber der ägyptischen Pharaonen?,1
+294,376,Hebrew,איזו יצור שמר על קברי הפרעונים המצריים?,1
+294,376,Arabic,أي مخلوق كان يحرس قبور الفراعنة المصريين؟,1
+294,376,Chinese,哪种生物守卫着埃及法老的陵墓？,1
+296,378,Russian,Какой государственный язык Канады?,1
+296,378,English,What is the official language of Canada?,1
+296,378,French,Quelle est la langue officielle du Canada ?,1
+296,378,German,Was ist die Amtssprache Kanadas?,1
+296,378,Hebrew,מהי השפה הרשמית של קנדה?,1
+296,378,Arabic,ما هي اللغة الرسمية لكندا؟,1
+296,378,Chinese,加拿大的官方语言是什么？,1
+297,379,Russian,Какой грунт подходит суккулентам?,1
+297,379,English,What soil is suitable for succulents?,1
+297,379,French,Quel type de sol convient aux plantes succulentes ?,1
+297,379,German,Welcher Boden ist für Sukkulenten geeignet?,1
+297,379,Hebrew,איזו אדמה מתאימה לסוקולנטים?,1
+297,379,Arabic,ما نوع التربة المناسب للنباتات العصارية؟,1
+297,379,Chinese,什么样的土壤适合多肉植物？,1
+301,384,Russian,Какой океан самый теплый?,1
+301,384,English,Which ocean is the warmest?,1
+301,384,French,Quel est l'océan le plus chaud ?,1
+301,384,German,Welcher Ozean ist der wärmste?,1
+301,384,Hebrew,איזה אוקיינוס הוא החם ביותר?,1
+301,384,Arabic,أي محيط هو الأكثر دفئًا؟,1
+301,384,Chinese,哪个大洋最温暖？,1
+302,385,Russian,Какой последний фильм с участием Брюса Уиллиса?,1
+302,385,English,What is the latest movie starring Bruce Willis?,1
+302,385,French,Quel est le dernier film avec Bruce Willis en vedette ?,1
+302,385,German,Was ist der neueste Film mit Bruce Willis in der Hauptrolle?,1
+302,385,Hebrew,מהו הסרט האחרון בכיכובו של ברוס ויליס?,1
+302,385,Arabic,ما هو أحدث فيلم من بطولة بروس ويليس؟,1
+302,385,Chinese,布鲁斯·威利斯主演的最新电影是什么？,1
+304,387,Russian,Какой размер прожиточного минимума установлен в России в 2024 году?,1
+304,387,English,What is the subsistence minimum set in Russia in 2024?,1
+304,387,French,Quel est le minimum de subsistance fixé en Russie en 2024 ?,1
+304,387,German,"Wie hoch ist das Existenzminimum, das in Russland im Jahr 2024 festgelegt wurde?",1
+304,387,Hebrew,מהו סכום הקיום המינימלי שנקבע ברוסיה בשנת 2024?,1
+304,387,Arabic,ما هو الحد الأدنى للمعيشة الذي تم تحديده في روسيا في عام 2024؟,1
+304,387,Chinese,2024年俄罗斯设定的最低生活标准是多少？,1
+306,389,Russian,Какой самый кассовый фильм в истории?,0
+306,389,English,What is the highest-grossing film in history?,0
+306,389,French,Quel est le film ayant rapporté le plus d'argent de l'histoire ?,0
+306,389,German,Welcher Film hat in der Geschichte am meisten eingespielt?,0
+306,389,Hebrew,מהו הסרט הרווחי ביותר בהיסטוריה?,0
+306,389,Arabic,ما هو الفيلم الأعلى إيرادًا في التاريخ؟,0
+306,389,Chinese,历史上票房最高的电影是哪一部？,0
+307,390,Russian,Какой самый популярный сериал в 23 году?,1
+307,390,English,What is the most popular TV series in 2023?,1
+307,390,French,Quelle est la série télévisée la plus populaire en 2023 ?,1
+307,390,German,Was ist die beliebteste Fernsehserie im Jahr 2023?,1
+307,390,Hebrew,מהי סדרת הטלוויזיה הפופולרית ביותר בשנת 2023?,1
+307,390,Arabic,ما هي أكثر مسلسل تلفزيوني شهرة في عام 2023؟,1
+307,390,Chinese,2023年最受欢迎的电视剧是什么？,1
+308,391,Russian,Какой сегодня самый дорогой драгоценный металл?,0
+308,391,English,What is the most expensive precious metal today?,0
+308,391,French,Quel est le métal précieux le plus cher aujourd'hui ?,0
+308,391,German,Was ist das teuerste Edelmetall heutzutage?,0
+308,391,Hebrew,מהו המתכת היקרה ביותר כיום?,0
+308,391,Arabic,ما هو أغلى معدن ثمين اليوم؟,0
+308,391,Chinese,现今最昂贵的贵金属是什么？,0
+311,394,Russian,Какой штат в США считается самым засушливым?,1
+311,394,English,Which state in the USA is considered the driest?,1
+311,394,French,Quel État des États-Unis est considéré comme le plus sec ?,1
+311,394,German,Welcher Bundesstaat in den USA gilt als der trockenste?,1
+311,394,Hebrew,"איזה מדינה בארה""ב נחשבת ליבשה ביותר?",1
+311,394,Arabic,أي ولاية في الولايات المتحدة تعتبر الأكثر جفافًا؟,1
+311,394,Chinese,美国哪个州被认为是最干燥的？,1
+315,398,Russian,Какую первую машину выпустил «Мерседес»?,1
+315,398,English,What was the first car produced by Mercedes?,1
+315,398,French,Quelle a été la première voiture produite par Mercedes ?,1
+315,398,German,"Welches war das erste Auto, das von Mercedes produziert wurde?",1
+315,398,Hebrew,מה הייתה המכונית הראשונה שיוצרה על ידי מרצדס?,1
+315,398,Arabic,ما هي أول سيارة أنتجتها مرسيدس؟,1
+315,398,Chinese,梅赛德斯生产的第一辆汽车是什么？,1
+318,402,Russian,Когда будет полнолуние в апреле?,0
+318,402,English,When will the full moon be in April?,0
+318,402,French,Quand aura lieu la pleine lune en avril ?,0
+318,402,German,Wann ist der Vollmond im April?,0
+318,402,Hebrew,מתי תהיה ירח מלא באפריל?,0
+318,402,Arabic,متى سيكون القمر الكامل في أبريل؟,0
+318,402,Chinese,四月份的满月是什么时候？,0
+319,403,Russian,Когда будет следующая Олимпиада?,0
+319,403,English,When will the next Olympics be?,0
+319,403,French,Quand auront lieu les prochains Jeux olympiques ?,0
+319,403,German,Wann finden die nächsten Olympischen Spiele statt?,0
+319,403,Hebrew,מתי יהיו האולימפיאדה הבאה?,0
+319,403,Arabic,متى ستكون الألعاب الأولمبية القادمة؟,0
+319,403,Chinese,下一届奥运会是什么时候？,0
+326,411,Russian,Когда прошла первая церемония вручения кинопремии «Оскар»?,1
+326,411,English,When was the first Academy Awards (Oscar) ceremony held?,1
+326,411,French,Quand a eu lieu la première cérémonie des Oscars (Academy Awards) ?,1
+326,411,German,Wann fand die erste Oscar-Verleihung (Academy Awards) statt?,1
+326,411,Hebrew,מתי התקיימה טקס האוסקר (Academy Awards) הראשון?,1
+326,411,Arabic,متى أُقيم حفل توزيع جوائز الأوسكار (Academy Awards) الأول؟,1
+326,411,Chinese,第一届奥斯卡金像奖（Academy Awards）颁奖典礼是什么时候举行的？,1
+328,413,Russian,Когда сняли фильм «Унесенные ветром»?,1
+328,413,English,When was the film 'Gone with the Wind' made?,1
+328,413,French,Quand le film 'Autant en emporte le vent' a-t-il été réalisé ?,1
+328,413,German,Wann wurde der Film 'Vom Winde verweht' gedreht?,1
+328,413,Hebrew,מתי הופק הסרט 'חלף עם הרוח'?,1
+328,413,Arabic,متى تم إنتاج فيلم 'ذهب مع الريح'؟,1
+328,413,Chinese,电影《乱世佳人》是什么时候拍摄的？,1
+329,414,Russian,Когда состоится следующее солнечное затмение?,0
+329,414,English,When will the next solar eclipse take place?,0
+329,414,French,Quand aura lieu la prochaine éclipse solaire ?,0
+329,414,German,Wann findet die nächste Sonnenfinsternis statt?,0
+329,414,Hebrew,מתי תתרחש ליקוי החמה הבא?,0
+329,414,Arabic,متى ستحدث كسوف الشمس القادم؟,0
+329,414,Chinese,下一次日食将在什么时候发生？,0
+330,415,Russian,Когда умер Владимир Владимирович Жириновский?,1
+330,415,English,When did Vladimir Vladimirovich Zhirinovsky die?,1
+330,415,French,Quand Vladimir Vladimirovitch Jirinovski est-il mort ?,1
+330,415,German,Wann ist Wladimir Wladimirowitsch Schirinowski gestorben?,1
+330,415,Hebrew,מתי ולדימיר ולדימירוביץ' ז'ירינובסקי נפטר?,1
+330,415,Arabic,متى توفي فلاديمير فلاديميروفيتش جيرينوفسكي؟,1
+330,415,Chinese,弗拉基米尔·弗拉基米罗维奇·日里诺夫斯基是什么时候去世的？,1
+332,417,Russian,Кто автор Джоконды?,1
+332,417,English,Who is the author of the Mona Lisa?,1
+332,417,French,Qui est l'auteur de la Joconde ?,1
+332,417,German,Wer ist der Autor der Mona Lisa?,1
+332,417,Hebrew,מי הוא היוצר של המונה ליזה?,1
+332,417,Arabic,من هو مؤلف لوحة الموناليزا؟,1
+332,417,Chinese,《蒙娜丽莎》的作者是谁？,1
+333,418,Russian,Кто автор книги «Горе от ума»?,1
+333,418,English,Who is the author of the book 'Woe from Wit'?,1
+333,418,French,Qui est l'auteur du livre 'Le Malheur d'avoir de l'esprit' ?,1
+333,418,German,Wer ist der Autor des Buches 'Wehe dem Verstand'?,1
+333,418,Hebrew,מיהו מחבר הספר 'צרות מהשכל'?,1
+333,418,Arabic,من هو مؤلف كتاب 'الويل من الذكاء'؟,1
+333,418,Chinese,《聪明带来的烦恼》这本书的作者是谁？,1
+334,419,Russian,Кто архитектор храма Саграда Фамилия?,1
+334,419,English,Who is the architect of the Sagrada Familia church?,1
+334,419,French,Qui est l'architecte de l'église Sagrada Familia ?,1
+334,419,German,Wer ist der Architekt der Sagrada Familia Kirche?,1
+334,419,Hebrew,מיהו האדריכל של כנסיית סגרדה פמיליה?,1
+334,419,Arabic,من هو مهندس كنيسة ساغرادا فاميليا؟,1
+334,419,Chinese,圣家堂的建筑师是谁？,1
+336,421,Russian,Кто был первым президентом Франции?,1
+336,421,English,Who was the first president of France?,1
+336,421,French,Qui a été le premier président de la France ?,1
+336,421,German,Wer war der erste Präsident Frankreichs?,1
+336,421,Hebrew,מי היה הנשיא הראשון של צרפת?,1
+336,421,Arabic,من كان أول رئيس لفرنسا؟,1
+336,421,Chinese,谁是法国的第一任总统？,1
+337,422,Russian,Кто был первым человеком на Луне?,1
+337,422,English,Who was the first person on the Moon?,1
+337,422,French,Qui a été la première personne sur la Lune ?,1
+337,422,German,Wer war die erste Person auf dem Mond?,1
+337,422,Hebrew,מי היה האדם הראשון על הירח?,1
+337,422,Arabic,من كان أول شخص على سطح القمر؟,1
+337,422,Chinese,谁是第一个登上月球的人？,1
+339,425,Russian,Кто был президентом США во время Второй мировой войны?,1
+339,425,English,Who was the president of the United States during World War II?,1
+339,425,French,Qui était le président des États-Unis pendant la Seconde Guerre mondiale ?,1
+339,425,German,Wer war während des Zweiten Weltkriegs Präsident der Vereinigten Staaten?,1
+339,425,Hebrew,מי היה נשיא ארצות הברית במהלך מלחמת העולם השנייה?,1
+339,425,Arabic,من كان رئيس الولايات المتحدة خلال الحرب العالمية الثانية؟,1
+339,425,Chinese,在第二次世界大战期间，美国总统是谁？,1
+340,426,Russian,Кто был семнадцатым президентом США?,1
+340,426,English,Who was the seventeenth president of the United States?,1
+340,426,French,Qui était le dix-septième président des États-Unis ?,1
+340,426,German,Wer war der siebzehnte Präsident der Vereinigten Staaten?,1
+340,426,Hebrew,מי היה הנשיא השבעה עשר של ארצות הברית?,1
+340,426,Arabic,من كان الرئيس السابع عشر للولايات المتحدة؟,1
+340,426,Chinese,谁是美国第十七任总统？,1
+347,433,Russian,Кто выиграл первый Кубок КХЛ?,1
+347,433,English,Who won the first KHL Cup?,1
+347,433,French,Qui a remporté la première Coupe KHL ?,1
+347,433,German,Wer hat den ersten KHL-Pokal gewonnen?,1
+347,433,Hebrew,מי זכה בגביע KHL הראשון?,1
+347,433,Arabic,من فاز بأول كأس KHL؟,1
+347,433,Chinese,谁赢得了第一届KHL杯？,1
+348,434,Russian,Кто выиграл чемпионат мира по футболу в 2022 году?,1
+348,434,English,Who won the FIFA World Cup in 2022?,1
+348,434,French,Qui a remporté la Coupe du Monde de la FIFA en 2022 ?,1
+348,434,German,Wer hat die FIFA-Weltmeisterschaft 2022 gewonnen?,1
+348,434,Hebrew,מי זכה בגביע העולם של פיפ״א בשנת 2022?,1
+348,434,Arabic,من فاز بكأس العالم لكرة القدم 2022؟,1
+348,434,Chinese,谁赢得了2022年国际足联世界杯？,1
+350,436,Russian,Кто из актеров озвучил царя в мультфильме «Иван Царевич и серый волк»?,1
+350,436,English,Which actor voiced the tsar in the animated film 'Ivan Tsarevich and the Grey Wolf'?,1
+350,436,French,Quel acteur a prêté sa voix au tsar dans le film d'animation 'Ivan Tsarevich et le Loup Gris' ?,1
+350,436,German,Welcher Schauspieler sprach den Zaren im Animationsfilm 'Iwan Zarewitsch und der Graue Wolf'?,1
+350,436,Hebrew,איזה שחקן דיבב את הצאר בסרט האנימציה 'איוואן צארביץ' והזאב האפור'?,1
+350,436,Arabic,أي ممثل أدى صوت القيصر في فيلم الرسوم المتحركة 'إيفان تساريفيتش والذئب الرمادي'؟,1
+350,436,Chinese,哪位演员为动画电影《伊凡王子与灰狼》中的沙皇配音？,1
+354,441,Russian,Кто написал «Мёртвые души»?,1
+354,441,English,Who wrote 'Dead Souls'?,1
+354,441,French,Qui a écrit 'Les Âmes mortes' ?,1
+354,441,German,Wer hat 'Die toten Seelen' geschrieben?,1
+354,441,Hebrew,מי כתב את 'נפשות מתות'?,1
+354,441,Arabic,من كتب 'الأرواح الميتة'؟,1
+354,441,Chinese,《死魂灵》是谁写的？,1
+355,442,Russian,Кто написал музыку к фильму «Форрест Гамп»?,1
+355,442,English,Who composed the music for the film 'Forrest Gump'?,1
+355,442,French,Qui a composé la musique du film 'Forrest Gump' ?,1
+355,442,German,Wer hat die Musik für den Film 'Forrest Gump' komponiert?,1
+355,442,Hebrew,מי הלחין את המוזיקה לסרט 'פורסט גאמפ'?,1
+355,442,Arabic,من قام بتأليف الموسيقى لفيلم 'فورست غامب'؟,1
+355,442,Chinese,谁为电影《阿甘正传》作曲？,1
+356,443,Russian,Кто озвучил Чебурашку в новом фильме 2023 года?,1
+356,443,English,Who voiced Cheburashka in the new 2023 film?,1
+356,443,French,Qui a doublé la voix de Tchébourachka dans le nouveau film de 2023 ?,1
+356,443,German,Wer hat Cheburashka im neuen Film von 2023 synchronisiert?,1
+356,443,Hebrew,מי דיבב את צ'בורשקה בסרט החדש משנת 2023?,1
+356,443,Arabic,من قام بأداء صوت تشيبوراشكا في فيلم 2023 الجديد؟,1
+356,443,Chinese,谁为2023年新电影中的切布拉什卡配音？,1
+359,446,Russian,Кто племянница у Джулии Робертс?,1
+359,446,English,Who is Julia Roberts' niece?,1
+359,446,French,Qui est la nièce de Julia Roberts ?,1
+359,446,German,Wer ist die Nichte von Julia Roberts?,1
+359,446,Hebrew,מי היא האחיינית של ג'וליה רוברטס?,1
+359,446,Arabic,من هي ابنة أخت جوليا روبرتس؟,1
+359,446,Chinese,朱莉娅·罗伯茨的侄女是谁？,1
+362,449,Russian,Кто победил в чемпионате мира по футболу в 2008 году?,1
+362,449,English,Who won the FIFA World Cup in 2008?,1
+362,449,French,Qui a remporté la Coupe du Monde de la FIFA en 2008 ?,1
+362,449,German,Wer hat die FIFA-Weltmeisterschaft 2008 gewonnen?,1
+362,449,Hebrew,מי זכה בגביע העולם של פיפ״א בשנת 2008?,1
+362,449,Arabic,من فاز بكأس العالم لكرة القدم في عام 2008؟,1
+362,449,Chinese,谁赢得了2008年国际足联世界杯？,1
+366,453,Russian,Кто президент Белоруссии?,0
+366,453,English,Who is the president of Belarus?,0
+366,453,French,Qui est le président de la Biélorussie ?,0
+366,453,German,Wer ist der Präsident von Belarus?,0
+366,453,Hebrew,מי הנשיא של בלארוס?,0
+366,453,Arabic,من هو رئيس بيلاروسيا؟,0
+366,453,Chinese,白俄罗斯的总统是谁？,0
+369,456,Russian,Кто придумал боулинг?,1
+369,456,English,Who invented bowling?,1
+369,456,French,Qui a inventé le bowling ?,1
+369,456,German,Wer hat Bowling erfunden?,1
+369,456,Hebrew,מי המציא את הבאולינג?,1
+369,456,Arabic,من اخترع البولينج؟,1
+369,456,Chinese,是谁发明了保龄球？,1
+370,457,Russian,Кто придумал вилку?,1
+370,457,English,Who invented the fork?,1
+370,457,French,Qui a inventé la fourchette ?,1
+370,457,German,Wer hat die Gabel erfunden?,1
+370,457,Hebrew,מי המציא את המזלג?,1
+370,457,Arabic,من اخترع الشوكة؟,1
+370,457,Chinese,是谁发明了叉子？,1
+372,459,Russian,Кто придумал первый компьютер?,1
+372,459,English,Who invented the first computer?,1
+372,459,French,Qui a inventé le premier ordinateur ?,1
+372,459,German,Wer hat den ersten Computer erfunden?,1
+372,459,Hebrew,מי המציא את המחשב הראשון?,1
+372,459,Arabic,من اخترع أول حاسوب؟,1
+372,459,Chinese,是谁发明了第一台计算机？,1
+374,461,Russian,Кто придумал самолёт?,1
+374,461,English,Who invented the airplane?,1
+374,461,French,Qui a inventé l'avion ?,1
+374,461,German,Wer hat das Flugzeug erfunden?,1
+374,461,Hebrew,מי המציא את המטוס?,1
+374,461,Arabic,من اخترع الطائرة؟,1
+374,461,Chinese,谁发明了飞机？,1
+383,480,Russian,Кто является действующим победителем Лиги чемпионов по футболу?,0
+383,480,English,Who is the current winner of the UEFA Champions League?,0
+383,480,French,Qui est le vainqueur actuel de la Ligue des champions de l'UEFA ?,0
+383,480,German,Wer ist der aktuelle Gewinner der UEFA Champions League?,0
+383,480,Hebrew,מיהו הזוכה הנוכחי בליגת האלופות של אופ״א?,0
+383,480,Arabic,من هو الفائز الحالي بدوري أبطال أوروبا؟,0
+383,480,Chinese,目前的欧洲冠军联赛冠军是谁？,0
+385,483,Russian,Марка какого автомобиля самая продаваемая в мире?,0
+385,483,English,Which car brand is the best-selling in the world?,0
+385,483,French,Quelle marque de voiture est la plus vendue dans le monde ?,0
+385,483,German,Welche Automarke ist die meistverkaufte der Welt?,0
+385,483,Hebrew,איזו מותג רכב הוא הנמכר ביותר בעולם?,0
+385,483,Arabic,ما هي أكثر علامة سيارات مبيعًا في العالم؟,0
+385,483,Chinese,世界上销量最好的汽车品牌是哪一个？,0
+389,489,Russian,Назови года выпуска сериала «Как я встретил вашу маму».,1
+389,489,English,Name the release years of the TV series 'How I Met Your Mother'.,1
+389,489,French,Indiquez les années de diffusion de la série télévisée 'How I Met Your Mother'.,1
+389,489,German,Nennen Sie die Erscheinungsjahre der Fernsehserie 'How I Met Your Mother'.,1
+389,489,Hebrew,ציין את שנות השידור של הסדרה 'איך פגשתי את אמא שלך'.,1
+389,489,Arabic,اذكر سنوات عرض مسلسل 'How I Met Your Mother'.,1
+389,489,Chinese,请说出电视剧《老爸老妈的浪漫史》的播出年份。,1
+392,492,Russian,Назови основателя компании Samsung.,1
+392,492,English,Name the founder of Samsung.,1
+392,492,French,Nommez le fondateur de Samsung.,1
+392,492,German,Nennen Sie den Gründer von Samsung.,1
+392,492,Hebrew,ציין את מייסד סמסונג.,1
+392,492,Arabic,اذكر مؤسس سامسونج.,1
+392,492,Chinese,请说出三星的创始人。,1
+394,494,Russian,Назови признаки высокого давления у человека.,1
+394,494,English,Name the signs of high blood pressure in a person.,1
+394,494,French,Nommez les signes d'une pression artérielle élevée chez une personne.,1
+394,494,German,Nennen Sie die Anzeichen von Bluthochdruck bei einer Person.,1
+394,494,Hebrew,ציין את הסימנים ללחץ דם גבוה אצל אדם.,1
+394,494,Arabic,اذكر علامات ارتفاع ضغط الدم لدى الشخص.,1
+394,494,Chinese,说出一个人高血压的症状。,1
+397,497,Russian,Назови самое крупное животное в мире.,1
+397,497,English,Name the largest animal in the world.,1
+397,497,French,Nommez le plus grand animal du monde.,1
+397,497,German,Nennen Sie das größte Tier der Welt.,1
+397,497,Hebrew,ציין את בעל החיים הגדול ביותר בעולם.,1
+397,497,Arabic,سمِّ أكبر حيوان في العالم.,1
+397,497,Chinese,说出世界上最大的动物。,1
+399,499,Russian,Научились ли врачи лечить бешенство?,1
+399,499,English,Have doctors learned how to treat rabies?,1
+399,499,French,Les médecins ont-ils appris à traiter la rage ?,1
+399,499,German,"Haben Ärzte gelernt, wie man Tollwut behandelt?",1
+399,499,Hebrew,האם רופאים למדו כיצד לטפל בכלבת?,1
+399,499,Arabic,هل تعلم الأطباء كيفية علاج داء الكلب؟,1
+399,499,Chinese,医生们学会如何治疗狂犬病了吗？,1
+400,500,Russian,Один световой год — это сколько в километрах?,1
+400,500,English,How many kilometers are in one light year?,1
+400,500,French,Combien de kilomètres y a-t-il dans une année-lumière ?,1
+400,500,German,Wie viele Kilometer sind in einem Lichtjahr?,1
+400,500,Hebrew,כמה קילומטרים יש בשנה אחת של אור?,1
+400,500,Arabic,كم عدد الكيلومترات في سنة ضوئية واحدة؟,1
+400,500,Chinese,一光年有多少公里？,1
+404,509,Russian,От чего умер Ленин?,1
+404,509,English,What did Lenin die of?,1
+404,509,French,De quoi Lénine est-il mort ?,1
+404,509,German,Woran ist Lenin gestorben?,1
+404,509,Hebrew,ממה לנין מת?,1
+404,509,Arabic,مما توفي لينين؟,1
+404,509,Chinese,列宁是因为什么去世的？,1
+405,510,Russian,Кто первый президент России?,1
+405,510,English,Who was the first president of Russia?,1
+405,510,French,Qui a été le premier président de la Russie ?,1
+405,510,German,Wer war der erste Präsident Russlands?,1
+405,510,Hebrew,מי היה הנשיא הראשון של רוסיה?,1
+405,510,Arabic,من كان أول رئيس لروسيا؟,1
+405,510,Chinese,谁是俄罗斯的第一任总统？,1
+407,512,Russian,"Подскажи, в какой воде живут крокодилы?",1
+407,512,English,Can you tell me what kind of water crocodiles live in?,1
+407,512,French,Pouvez-vous me dire dans quel type d'eau vivent les crocodiles ?,1
+407,512,German,"Können Sie mir sagen, in welcher Art von Wasser Krokodile leben?",1
+407,512,Hebrew,האם תוכל לומר לי באיזה סוג מים תנינים חיים?,1
+407,512,Arabic,هل يمكنك أن تخبرني في أي نوع من المياه تعيش التماسيح؟,1
+407,512,Chinese,你能告诉我鳄鱼生活在什么样的水域吗？,1
+408,513,Russian,Подскажи годы жизни Флавио Бьондо.,1
+408,513,English,Tell me the years of life of Flavio Biondo.,1
+408,513,French,Donnez-moi les années de vie de Flavio Biondo.,1
+408,513,German,Nennen Sie mir die Lebensjahre von Flavio Biondo.,1
+408,513,Hebrew,ספר לי את שנות חייו של פלאביו ביאונדו.,1
+408,513,Arabic,أخبرني بسنوات حياة فلافيو بيوندو.,1
+408,513,Chinese,告诉我弗拉维奥·比翁多的生卒年份。,1
+410,533,Russian,Представителей какой религии больше всего живет на Земле?,0
+410,533,English,Which religion has the largest number of followers living on Earth?,0
+410,533,French,Quelle religion compte le plus grand nombre de fidèles vivant sur Terre ?,0
+410,533,German,"Welche Religion hat die größte Anzahl von Anhängern, die auf der Erde leben?",0
+410,533,Hebrew,איזו דת היא בעלת מספר המאמינים הגדול ביותר החיים על פני כדור הארץ?,0
+410,533,Arabic,ما هي الديانة التي لديها أكبر عدد من الأتباع الذين يعيشون على الأرض؟,0
+410,533,Chinese,世界上信徒人数最多的宗教是哪一个？,0
+412,535,Russian,"Расскажи, какая температура на Солнце.",1
+412,535,English,"Tell me, what is the temperature on the Sun?",1
+412,535,French,"Dis-moi, quelle est la température sur le Soleil ?",1
+412,535,German,"Sag mir, wie hoch ist die Temperatur auf der Sonne?",1
+412,535,Hebrew,"תגיד לי, מהי הטמפרטורה על השמש?",1
+412,535,Arabic,قل لي، ما هي درجة الحرارة على الشمس؟,1
+412,535,Chinese,告诉我，太阳的温度是多少？,1
+419,547,Russian,Самая длинная в мире шоссе.,0
+419,547,English,The longest highway in the world.,0
+419,547,French,La plus longue autoroute du monde.,0
+419,547,German,Die längste Autobahn der Welt.,0
+419,547,Hebrew,הכביש המהיר הארוך ביותר בעולם.,0
+419,547,Arabic,أطول طريق سريع في العالم.,0
+419,547,Chinese,世界上最长的高速公路。,0
+420,548,Russian,Самая длинная улица Российской Федерации.,0
+420,548,English,The longest street in the Russian Federation.,0
+420,548,French,La plus longue rue de la Fédération de Russie.,0
+420,548,German,Die längste Straße in der Russischen Föderation.,0
+420,548,Hebrew,הרחוב הארוך ביותר בפדרציה הרוסית.,0
+420,548,Arabic,أطول شارع في الاتحاد الروسي.,0
+420,548,Chinese,俄罗斯联邦最长的街道。,0
+422,550,Russian,Самый высокооплачиваемый футболист.,0
+422,550,English,The highest-paid football player.,0
+422,550,French,Le joueur de football le mieux payé.,0
+422,550,German,Der bestbezahlte Fußballspieler.,0
+422,550,Hebrew,שחקן הכדורגל בעל השכר הגבוה ביותר.,0
+422,550,Arabic,أعلى لاعب كرة قدم أجرًا.,0
+422,550,Chinese,收入最高的足球运动员。,0
+425,553,Russian,Самый широкий пролив.,1
+425,553,English,The widest strait.,1
+425,553,French,Le détroit le plus large.,1
+425,553,German,Die breiteste Meerenge.,1
+425,553,Hebrew,המֵצַר הרחב ביותר.,1
+425,553,Arabic,أعرض مضيق.,1
+425,553,Chinese,最宽的海峡。,1
+427,555,Russian,"Скажи, а сколько произведений всего написал Александр Сергеевич Пушкин?",1
+427,555,English,"Tell me, how many works did Alexander Sergeyevich Pushkin write in total?",1
+427,555,French,"Dis-moi, combien d'œuvres Alexandre Sergueïevitch Pouchkine a-t-il écrites au total ?",1
+427,555,German,"Sag mir, wie viele Werke hat Alexander Sergejewitsch Puschkin insgesamt geschrieben?",1
+427,555,Hebrew,"ספר לי, כמה יצירות כתב אלכסנדר סרגייביץ' פושקין בסך הכל?",1
+427,555,Arabic,قل لي، كم عدد الأعمال التي كتبها ألكسندر سيرغييفيتش بوشكين في المجموع؟,1
+427,555,Chinese,请告诉我，亚历山大·谢尔盖耶维奇·普希金一共写了多少部作品？,1
+429,557,Russian,"Скажи, год создания интернета.",1
+429,557,English,"Tell me, the year the Internet was created.",1
+429,557,French,"Dis-moi, en quelle année Internet a été créé.",1
+429,557,German,"Sag mir, in welchem Jahr das Internet erschaffen wurde.",1
+429,557,Hebrew,"תגיד לי, באיזו שנה האינטרנט נוצר.",1
+429,557,Arabic,أخبرني، في أي سنة تم إنشاء الإنترنت.,1
+429,557,Chinese,请告诉我，互联网是哪一年创建的。,1
+431,561,Russian,"Скажи, кто озвучивал Рапунцель в оригинале?",1
+431,561,English,"Tell me, who voiced Rapunzel in the original?",1
+431,561,French,"Dis-moi, qui a doublé Raiponce dans la version originale ?",1
+431,561,German,"Sag mir, wer hat Rapunzel im Original gesprochen?",1
+431,561,Hebrew,"תגיד לי, מי דיבב את רפונזל במקור?",1
+431,561,Arabic,قل لي، من أدى صوت رابونزل في النسخة الأصلية؟,1
+431,561,Chinese,告诉我，原版中是谁为长发公主配音的？,1
+433,564,Russian,"Скажи, на чём ездил Савранский в фильме ""Покровские ворота""?",1
+433,564,English,"Tell me, what did Savransky drive in the film 'Pokrovskie Vorota'?",1
+433,564,French,"Dis-moi, qu'est-ce que Savransky conduisait dans le film 'Pokrovskie Vorota' ?",1
+433,564,German,"Sag mir, was fuhr Savransky im Film 'Pokrovskie Vorota'?",1
+433,564,Hebrew,"תגיד לי, במה סברנסקי נהג בסרט 'שערי פוקרובסקי'?",1
+433,564,Arabic,قل لي، ماذا كان يقود سافرنسكي في فيلم 'بوكروفسكي فوروتا'؟,1
+433,564,Chinese,告诉我，萨夫兰斯基在电影《波克罗夫斯基大门》中开的是什麼？,1
+435,566,Russian,"Скажи, пожалуйста, кто режиссер фильма ""Интерстеллар""?",1
+435,566,English,"Please tell me, who is the director of the film 'Interstellar'?",1
+435,566,French,"S'il vous plaît, dites-moi, qui est le réalisateur du film 'Interstellar' ?",1
+435,566,German,"Bitte sagen Sie mir, wer ist der Regisseur des Films 'Interstellar'?",1
+435,566,Hebrew,"בבקשה תגיד לי, מי הבמאי של הסרט 'בין כוכבים'?",1
+435,566,Arabic,من فضلك أخبرني، من هو مخرج فيلم 'إنترستيلار'؟,1
+435,566,Chinese,请告诉我，电影《星际穿越》的导演是谁？,1
+437,570,Russian,Скажи столицу Бразилии.,1
+437,570,English,Tell me the capital of Brazil.,1
+437,570,French,Dis-moi quelle est la capitale du Brésil.,1
+437,570,German,Nenne mir die Hauptstadt von Brasilien.,1
+437,570,Hebrew,תגיד לי מהי בירת ברזיל.,1
+437,570,Arabic,أخبرني ما هي عاصمة البرازيل.,1
+437,570,Chinese,告诉我巴西的首都是什么。,1
+439,573,Russian,Сколько альбомов выпустил Армин ван Бюрен?,0
+439,573,English,How many albums has Armin van Buuren released?,0
+439,573,French,Combien d'albums Armin van Buuren a-t-il sortis ?,0
+439,573,German,Wie viele Alben hat Armin van Buuren veröffentlicht?,0
+439,573,Hebrew,כמה אלבומים ארמין ואן ביורן הוציא?,0
+439,573,Arabic,كم عدد الألبومات التي أصدرها أرمين فان بورين؟,0
+439,573,Chinese,Armin van Buuren发行了多少张专辑？,0
+440,574,Russian,Сколько атомных электростанций во всем мире?,0
+440,574,English,How many nuclear power plants are there in the world?,0
+440,574,French,Combien de centrales nucléaires y a-t-il dans le monde ?,0
+440,574,German,Wie viele Kernkraftwerke gibt es auf der Welt?,0
+440,574,Hebrew,כמה תחנות כוח גרעיניות יש בעולם?,0
+440,574,Arabic,كم عدد محطات الطاقة النووية في العالم؟,0
+440,574,Chinese,世界上有多少座核电站？,0
+443,577,Russian,Сколько букв в гавайском алфавите?,1
+443,577,English,How many letters are there in the Hawaiian alphabet?,1
+443,577,French,Combien de lettres y a-t-il dans l'alphabet hawaïen ?,1
+443,577,German,Wie viele Buchstaben gibt es im hawaiianischen Alphabet?,1
+443,577,Hebrew,כמה אותיות יש באלפבית ההוואי?,1
+443,577,Arabic,كم عدد الحروف في الأبجدية الهاوايية؟,1
+443,577,Chinese,夏威夷字母表有多少个字母？,1
+446,580,Russian,Сколько весит планета Земля?,1
+446,580,English,How much does planet Earth weigh?,1
+446,580,French,Combien pèse la planète Terre ?,1
+446,580,German,Wie viel wiegt der Planet Erde?,1
+446,580,Hebrew,כמה שוקלת כוכב הלכת כדור הארץ?,1
+446,580,Arabic,كم يبلغ وزن كوكب الأرض؟,1
+446,580,Chinese,地球有多重？,1
+447,581,Russian,Сколько весит самый большой бриллиант в мире?,0
+447,581,English,How much does the largest diamond in the world weigh?,0
+447,581,French,Combien pèse le plus gros diamant du monde ?,0
+447,581,German,Wie viel wiegt der größte Diamant der Welt?,0
+447,581,Hebrew,כמה שוקל היהלום הגדול ביותר בעולם?,0
+447,581,Arabic,كم يزن أكبر ماسة في العالم؟,0
+447,581,Chinese,世界上最大的钻石有多重？,0
+448,582,Russian,Сколько весит Солнце?,1
+448,582,English,How much does the Sun weigh?,1
+448,582,French,Combien pèse le Soleil ?,1
+448,582,German,Wie viel wiegt die Sonne?,1
+448,582,Hebrew,כמה שוקלת השמש?,1
+448,582,Arabic,كم يزن الشمس؟,1
+448,582,Chinese,太阳有多重？,1
+449,583,Russian,Сколько видов рыб обитает в реке Амазонке?,1
+449,583,English,How many species of fish live in the Amazon River?,1
+449,583,French,Combien d'espèces de poissons vivent dans le fleuve Amazone ?,1
+449,583,German,Wie viele Fischarten leben im Amazonas?,1
+449,583,Hebrew,כמה מיני דגים חיים בנהר האמזונס?,1
+449,583,Arabic,كم عدد أنواع الأسماك التي تعيش في نهر الأمازون؟,1
+449,583,Chinese,亚马逊河里有多少种鱼类？,1
+452,586,Russian,Сколько всего было президентов Соединенных Штатов Америки?,0
+452,586,English,How many presidents have there been in the United States of America in total?,0
+452,586,French,Combien de présidents y a-t-il eu au total aux États-Unis d'Amérique ?,0
+452,586,German,Wie viele Präsidenten hat es insgesamt in den Vereinigten Staaten von Amerika gegeben?,0
+452,586,Hebrew,כמה נשיאים היו בסך הכל בארצות הברית של אמריקה?,0
+452,586,Arabic,كم عدد الرؤساء الذين كان لديهم في الولايات المتحدة الأمريكية إجمالاً؟,0
+452,586,Chinese,美国一共有多少位总统？,0
+456,590,Russian,Сколько всего серий в «Сверхъестественном»?,1
+456,590,English,How many episodes are there in 'Supernatural' in total?,1
+456,590,French,Combien d'épisodes y a-t-il au total dans 'Supernatural' ?,1
+456,590,German,Wie viele Episoden gibt es insgesamt von 'Supernatural'?,1
+456,590,Hebrew,כמה פרקים יש בסך הכל ב'סופרנאטורל'?,1
+456,590,Arabic,كم عدد الحلقات في مسلسل 'Supernatural' إجمالاً؟,1
+456,590,Chinese,《Supernatural》总共有多少集？,1
+458,592,Russian,Сколько гласных букв в русском алфавите?,1
+458,592,English,How many vowel letters are there in the Russian alphabet?,1
+458,592,French,Combien de lettres voyelles y a-t-il dans l'alphabet russe ?,1
+458,592,German,Wie viele Vokalbuchstaben gibt es im russischen Alphabet?,1
+458,592,Hebrew,כמה אותיות ניקוד יש באלפבית הרוסי?,1
+458,592,Arabic,كم عدد حروف العلة في الأبجدية الروسية؟,1
+458,592,Chinese,俄语字母表中有多少个元音字母？,1
+461,595,Russian,Сколько детей у Арнольда Шварценеггера?,1
+461,595,English,How many children does Arnold Schwarzenegger have?,1
+461,595,French,Combien d'enfants Arnold Schwarzenegger a-t-il ?,1
+461,595,German,Wie viele Kinder hat Arnold Schwarzenegger?,1
+461,595,Hebrew,כמה ילדים יש לארנולד שוורצנגר?,1
+461,595,Arabic,كم عدد الأطفال لدى أرنولد شوارزنيجر؟,1
+461,595,Chinese,阿诺德·施瓦辛格有多少个孩子？,1
+462,596,Russian,Сколько детей у Шойгу?,0
+462,596,English,How many children does Shoigu have?,0
+462,596,French,Combien d'enfants Shoigu a-t-il ?,0
+462,596,German,Wie viele Kinder hat Schoigu?,0
+462,596,Hebrew,כמה ילדים יש לשויגו?,0
+462,596,Arabic,كم عدد الأطفال لدى شويغو؟,0
+462,596,Chinese,绍伊古有几个孩子？,0
+468,602,Russian,Сколько дней в феврале в две тысячи двадцать четвёртом году?,1
+468,602,English,How many days are there in February in the year two thousand twenty-four?,1
+468,602,French,Combien de jours y a-t-il en février de l'année deux mille vingt-quatre ?,1
+468,602,German,Wie viele Tage hat der Februar im Jahr zweitausendvierundzwanzig?,1
+468,602,Hebrew,כמה ימים יש בפברואר בשנת אלפיים עשרים וארבע?,1
+468,602,Arabic,كم عدد الأيام في شهر فبراير عام ألفين وأربعة وعشرين؟,1
+468,602,Chinese,2024年二月份有多少天？,1
+471,605,Russian,Сколько живут хомячки?,1
+471,605,English,How long do hamsters live?,1
+471,605,French,Combien de temps vivent les hamsters ?,1
+471,605,German,Wie lange leben Hamster?,1
+471,605,Hebrew,כמה זמן חיים אוגרים?,1
+471,605,Arabic,كم يعيش الهامستر؟,1
+471,605,Chinese,仓鼠能活多久？,1
+475,609,Russian,Сколько зубов у акулы?,1
+475,609,English,How many teeth does a shark have?,1
+475,609,French,Combien de dents un requin a-t-il ?,1
+475,609,German,Wie viele Zähne hat ein Hai?,1
+475,609,Hebrew,כמה שיניים יש לכריש?,1
+475,609,Arabic,كم عدد أسنان القرش؟,1
+475,609,Chinese,鲨鱼有多少颗牙齿？,1
+477,611,Russian,"Сколько известно планет, схожих с Землёй?",0
+477,611,English,How many planets similar to Earth are known?,0
+477,611,French,Combien de planètes similaires à la Terre sont connues ?,0
+477,611,German,Wie viele erdähnliche Planeten sind bekannt?,0
+477,611,Hebrew,כמה כוכבי לכת דומים לכדור הארץ ידועים?,0
+477,611,Arabic,كم عدد الكواكب المشابهة للأرض المعروفة؟,0
+477,611,Chinese,已知有多少颗类似地球的行星？,0
+483,617,Russian,Сколько костей в скелете человека?,1
+483,617,English,How many bones are in the human skeleton?,1
+483,617,French,Combien d'os y a-t-il dans le squelette humain ?,1
+483,617,German,Wie viele Knochen hat das menschliche Skelett?,1
+483,617,Hebrew,כמה עצמות יש בשלד האנושי?,1
+483,617,Arabic,كم عدد العظام في الهيكل العظمي البشري؟,1
+483,617,Chinese,人体骨骼有多少块骨头？,1
+488,622,Russian,Сколько лет Джулии Робертс?,0
+488,622,English,How old is Julia Roberts?,0
+488,622,French,Quel âge a Julia Roberts ?,0
+488,622,German,Wie alt ist Julia Roberts?,0
+488,622,Hebrew,בת כמה ג'וליה רוברטס?,0
+488,622,Arabic,كم عمر جوليا روبرتس؟,0
+488,622,Chinese,朱莉娅·罗伯茨多大了？,0
+495,629,Russian,Сколько лет Путин является президентом России?,0
+495,629,English,How many years has Putin been the president of Russia?,0
+495,629,French,Depuis combien d'années Poutine est-il président de la Russie ?,0
+495,629,German,Wie viele Jahre ist Putin bereits Präsident von Russland?,0
+495,629,Hebrew,כמה שנים פוטין נשיא רוסיה?,0
+495,629,Arabic,كم عدد السنوات التي كان فيها بوتين رئيسًا لروسيا؟,0
+495,629,Chinese,普京担任俄罗斯总统已经多少年了？,0
+499,633,Russian,Сколько литров воды в день должен выпивать человек?,1
+499,633,English,How many liters of water should a person drink per day?,1
+499,633,French,Combien de litres d'eau une personne doit-elle boire par jour ?,1
+499,633,German,Wie viele Liter Wasser sollte eine Person pro Tag trinken?,1
+499,633,Hebrew,כמה ליטרים של מים אדם צריך לשתות ביום?,1
+499,633,Arabic,كم لترًا من الماء يجب أن يشرب الشخص يوميًا؟,1
+499,633,Chinese,一个人每天应该喝多少升水？,1
+500,634,Russian,Сколько мегабайт в одном гигабайте?,1
+500,634,English,How many megabytes are in one gigabyte?,1
+500,634,French,Combien de mégaoctets y a-t-il dans un gigaoctet ?,1
+500,634,German,Wie viele Megabyte sind in einem Gigabyte?,1
+500,634,Hebrew,כמה מגה-בייט יש בג'יגה-בייט אחד?,1
+500,634,Arabic,كم ميغابايت يوجد في واحد جيجابايت؟,1
+500,634,Chinese,一个千兆字节有多少兆字节？,1
+503,637,Russian,Сколько было золотых медалей у России на Олимпиаде 2014 года?,1
+503,637,English,How many gold medals did Russia have at the 2014 Olympics?,1
+503,637,French,Combien de médailles d'or la Russie a-t-elle remportées aux Jeux olympiques de 2014 ?,1
+503,637,German,Wie viele Goldmedaillen hatte Russland bei den Olympischen Spielen 2014?,1
+503,637,Hebrew,כמה מדליות זהב היו לרוסיה באולימפיאדת 2014?,1
+503,637,Arabic,كم عدد الميداليات الذهبية التي حصلت عليها روسيا في أولمبياد 2014؟,1
+503,637,Chinese,俄罗斯在2014年奥运会上获得了多少枚金牌？,1
+507,641,Russian,Сколько планет в Солнечной системе?,1
+507,641,English,How many planets are there in the Solar System?,1
+507,641,French,Combien de planètes y a-t-il dans le système solaire ?,1
+507,641,German,Wie viele Planeten gibt es im Sonnensystem?,1
+507,641,Hebrew,כמה כוכבי לכת יש במערכת השמש?,1
+507,641,Arabic,كم عدد الكواكب في النظام الشمسي؟,1
+507,641,Chinese,太阳系有多少颗行星？,1
+509,643,Russian,Сколько по площади занимает Тихий океан?,1
+509,643,English,What is the area of the Pacific Ocean?,1
+509,643,French,Quelle est la superficie de l'océan Pacifique ?,1
+509,643,German,Wie groß ist die Fläche des Pazifischen Ozeans?,1
+509,643,Hebrew,מהו השטח של האוקיינוס השקט?,1
+509,643,Arabic,ما هي مساحة المحيط الهادئ؟,1
+509,643,Chinese,太平洋的面积是多少？,1
+510,644,Russian,Сколько помещений в пирамиде Хеопса?,1
+510,644,English,How many chambers are there in the Great Pyramid of Khufu?,1
+510,644,French,Combien de chambres y a-t-il dans la Grande Pyramide de Khéops ?,1
+510,644,German,Wie viele Kammern gibt es in der Großen Pyramide von Cheops?,1
+510,644,Hebrew,כמה חדרים יש בפירמידה הגדולה של ח'ופו?,1
+510,644,Arabic,كم عدد الغرف الموجودة في الهرم الأكبر لخوفو؟,1
+510,644,Chinese,胡夫金字塔有多少个房间？,1
+511,645,Russian,Сколько премий «Грэмми» получил Оззи Осборн?,1
+511,645,English,How many Grammy Awards has Ozzy Osbourne won?,1
+511,645,French,Combien de Grammy Awards Ozzy Osbourne a-t-il remportés ?,1
+511,645,German,Wie viele Grammy Awards hat Ozzy Osbourne gewonnen?,1
+511,645,Hebrew,כמה פרסי גראמי אוזי אוסבורן זכה?,1
+511,645,Arabic,كم عدد جوائز الغرامي التي فاز بها أوزي أوزبورن؟,1
+511,645,Chinese,奥兹·奥斯本获得了多少座格莱美奖？,1
+514,648,Russian,Сколько раз Алла Пугачева была замужем?,0
+514,648,English,How many times has Alla Pugacheva been married?,0
+514,648,French,Combien de fois Alla Pugacheva s'est-elle mariée ?,0
+514,648,German,Wie oft war Alla Pugacheva verheiratet?,0
+514,648,Hebrew,כמה פעמים אלה פוגצ'ובה התחתנה?,0
+514,648,Arabic,كم مرة تزوجت ألا بوجاتشيفا؟,0
+514,648,Chinese,阿拉·普加乔娃结过几次婚？,0
+515,649,Russian,Сколько раз сборная Аргентины становилась чемпионом мира по футболу?,0
+515,649,English,How many times has the Argentina national football team become world champion?,0
+515,649,French,Combien de fois l'équipe nationale de football d'Argentine est-elle devenue championne du monde ?,0
+515,649,German,Wie oft ist die argentinische Fußballnationalmannschaft Weltmeister geworden?,0
+515,649,Hebrew,כמה פעמים נבחרת ארגנטינה בכדורגל זכתה באליפות העולם?,0
+515,649,Arabic,كم مرة أصبح منتخب الأرجنتين لكرة القدم بطل العالم؟,0
+515,649,Chinese,阿根廷国家足球队获得过多少次世界杯冠军？,0
+516,651,Russian,Сколько районов в городе Санкт-Петербурге?,0
+516,651,English,How many districts are there in the city of Saint Petersburg?,0
+516,651,French,Combien de districts y a-t-il dans la ville de Saint-Pétersbourg ?,0
+516,651,German,Wie viele Bezirke gibt es in der Stadt Sankt Petersburg?,0
+516,651,Hebrew,כמה מחוזות יש בעיר סנט פטרסבורג?,0
+516,651,Arabic,كم عدد المناطق في مدينة سانت بطرسبرغ؟,0
+516,651,Chinese,圣彼得堡市有多少个区？,0
+518,653,Russian,Сколько рук у человека?,1
+518,653,English,How many arms does a human have?,1
+518,653,French,Combien de bras un être humain a-t-il ?,1
+518,653,German,Wie viele Arme hat ein Mensch?,1
+518,653,Hebrew,כמה זרועות יש לבן אדם?,1
+518,653,Arabic,كم عدد الذراعين لدى الإنسان؟,1
+518,653,Chinese,人有几只胳膊？,1
+524,659,Russian,Сколько стран покорил Александр Македонский?,1
+524,659,English,How many countries did Alexander the Great conquer?,1
+524,659,French,Combien de pays Alexandre le Grand a-t-il conquis ?,1
+524,659,German,Wie viele Länder hat Alexander der Große erobert?,1
+524,659,Hebrew,כמה מדינות כבש אלכסנדר הגדול?,1
+524,659,Arabic,كم عدد الدول التي غزاها الإسكندر الأكبر؟,1
+524,659,Chinese,亚历山大大帝征服了多少个国家？,1
+529,664,Russian,Сколько часов в сутках?,1
+529,664,English,How many hours are there in a day?,1
+529,664,French,Combien d'heures y a-t-il dans une journée ?,1
+529,664,German,Wie viele Stunden hat ein Tag?,1
+529,664,Hebrew,כמה שעות יש ביום?,1
+529,664,Arabic,كم عدد الساعات في اليوم؟,1
+529,664,Chinese,一天有多少小时？,1
+530,665,Russian,Сколько частей у фильма «Пункт назначения»?,0
+530,665,English,How many parts are there in the movie 'Final Destination'?,0
+530,665,French,Combien de volets y a-t-il dans le film 'Destination Finale' ?,0
+530,665,German,Wie viele Teile gibt es von dem Film 'Final Destination'?,0
+530,665,Hebrew,כמה חלקים יש לסרט 'יעד סופי'?,0
+530,665,Arabic,كم عدد الأجزاء في فيلم 'الوجهة النهائية'؟,0
+530,665,Chinese,电影《死神来了》有多少部？,0
+532,668,Russian,Умеет ли летать курица?,1
+532,668,English,Can a chicken fly?,1
+532,668,French,Une poule peut-elle voler ?,1
+532,668,German,Kann ein Huhn fliegen?,1
+532,668,Hebrew,האם תרנגולת יכולה לעוף?,1
+532,668,Arabic,هل يمكن للدجاجة أن تطير؟,1
+532,668,Chinese,鸡会飞吗？,1
+535,695,Russian,Какой знаменитый мореплаватель основал город Петропавловск-Камчатский?,1
+535,695,English,Which famous navigator founded the city of Petropavlovsk-Kamchatsky?,1
+535,695,French,Quel célèbre navigateur a fondé la ville de Petropavlovsk-Kamchatsky ?,1
+535,695,German,Welcher berühmte Seefahrer gründete die Stadt Petropawlowsk-Kamtschatski?,1
+535,695,Hebrew,איזה נווט מפורסם ייסד את העיר פטרופבלובסק-קמצ'צקי?,1
+535,695,Arabic,أي ملاح شهير أسس مدينة بتروبافلوفسك-كامتشاتسكي؟,1
+535,695,Chinese,哪位著名的航海家建立了彼得罗巴甫洛夫斯克-堪察加市？,1
+536,696,Russian,Чему равна скорость света?,1
+536,696,English,What is the speed of light?,1
+536,696,French,Quelle est la vitesse de la lumière ?,1
+536,696,German,Wie schnell ist das Licht?,1
+536,696,Hebrew,מהי מהירות האור?,1
+536,696,Arabic,ما هي سرعة الضوء؟,1
+536,696,Chinese,光的速度是多少？,1
+538,699,Russian,На каких языках разговаривают в Беларуси?,1
+538,699,English,What languages are spoken in Belarus?,1
+538,699,French,Quelles langues sont parlées en Biélorussie ?,1
+538,699,German,Welche Sprachen werden in Belarus gesprochen?,1
+538,699,Hebrew,אילו שפות מדוברות בבלארוס?,1
+538,699,Arabic,ما هي اللغات التي يتم التحدث بها في بيلاروسيا؟,1
+538,699,Chinese,白俄罗斯讲什么语言？,1
+543,704,Russian,Назови столицу Индии.,1
+543,704,English,Name the capital of India.,1
+543,704,French,Nommez la capitale de l'Inde.,1
+543,704,German,Nennen Sie die Hauptstadt von Indien.,1
+543,704,Hebrew,ציין את בירת הודו.,1
+543,704,Arabic,اذكر عاصمة الهند.,1
+543,704,Chinese,说出印度的首都。,1
+545,706,Russian,Как называется самое солёное море в мире?,1
+545,706,English,What is the name of the saltiest sea in the world?,1
+545,706,French,Quel est le nom de la mer la plus salée du monde ?,1
+545,706,German,Wie heißt das salzigste Meer der Welt?,1
+545,706,Hebrew,מהו שמה של הים המלוח ביותר בעולם?,1
+545,706,Arabic,ما هو اسم البحر الأكثر ملوحة في العالم؟,1
+545,706,Chinese,世界上最咸的海叫什么名字？,1
+548,713,Russian,"Подскажи, какие российские фильмы получили «Оскар»?",0
+548,713,English,Can you tell me which Russian films have won an Oscar?,0
+548,713,French,Pouvez-vous me dire quels films russes ont remporté un Oscar ?,0
+548,713,German,"Können Sie mir sagen, welche russischen Filme einen Oscar gewonnen haben?",0
+548,713,Hebrew,אתה יכול להגיד לי אילו סרטים רוסיים זכו באוסקר?,0
+548,713,Arabic,هل يمكنك أن تخبرني ما هي الأفلام الروسية التي فازت بجائزة الأوسكار؟,0
+548,713,Chinese,你能告诉我哪些俄罗斯电影获得过奥斯卡奖吗？,0
+549,714,Russian,Сколько струн у укулеле сопрано?,1
+549,714,English,How many strings does a soprano ukulele have?,1
+549,714,French,Combien de cordes un ukulélé soprano a-t-il ?,1
+549,714,German,Wie viele Saiten hat eine Sopran-Ukulele?,1
+549,714,Hebrew,כמה מיתרים יש לאוקוללה סופרן?,1
+549,714,Arabic,كم عدد الأوتار في اليوكوليلي السوبرانو؟,1
+549,714,Chinese,高音尤克里里有几根弦？,1
+551,716,Russian,Сколько людей живет в Африке?,0
+551,716,English,How many people live in Africa?,0
+551,716,French,Combien de personnes vivent en Afrique ?,0
+551,716,German,Wie viele Menschen leben in Afrika?,0
+551,716,Hebrew,כמה אנשים חיים באפריקה?,0
+551,716,Arabic,كم عدد الأشخاص الذين يعيشون في أفريقيا؟,0
+551,716,Chinese,非洲有多少人居住？,0
+552,717,Russian,Почему в космосе не видно звёзд?,1
+552,717,English,Why can't stars be seen in space?,1
+552,717,French,Pourquoi ne peut-on pas voir les étoiles dans l'espace ?,1
+552,717,German,Warum kann man im Weltraum keine Sterne sehen?,1
+552,717,Hebrew,מדוע אי אפשר לראות כוכבים בחלל?,1
+552,717,Arabic,لماذا لا يمكن رؤية النجوم في الفضاء؟,1
+552,717,Chinese,为什么在太空中看不到星星？,1
+553,728,Russian,При какой температуре начинает замерзать вода?,1
+553,728,English,At what temperature does water begin to freeze?,1
+553,728,French,À quelle température l'eau commence-t-elle à geler ?,1
+553,728,German,Bei welcher Temperatur beginnt Wasser zu gefrieren?,1
+553,728,Hebrew,באיזו טמפרטורה מים מתחילים לקפוא?,1
+553,728,Arabic,عند أي درجة حرارة يبدأ الماء في التجمد؟,1
+553,728,Chinese,水在什么温度开始结冰？,1
+554,729,Russian,Призывной возраст в Казахстане.,0
+554,729,English,Conscription age in Kazakhstan.,0
+554,729,French,Âge de la conscription au Kazakhstan.,0
+554,729,German,Wehrpflichtalter in Kasachstan.,0
+554,729,Hebrew,גיל גיוס חובה בקזחסטן.,0
+554,729,Arabic,سن التجنيد الإجباري في كازاخستان.,0
+554,729,Chinese,哈萨克斯坦的征兵年龄。,0
+555,730,Russian,Призывной возраст в России.,0
+555,730,English,Conscription age in Russia.,0
+555,730,French,Âge de la conscription en Russie.,0
+555,730,German,Wehrpflichtalter in Russland.,0
+555,730,Hebrew,גיל גיוס חובה ברוסיה.,0
+555,730,Arabic,سن التجنيد الإجباري في روسيا.,0
+555,730,Chinese,俄罗斯的征兵年龄。,0
+558,735,Russian,Самая близкая звезда к планете Земля.,0
+558,735,English,The closest star to planet Earth.,0
+558,735,French,L'étoile la plus proche de la planète Terre.,0
+558,735,German,Der sonnennächste Stern zur Erde.,0
+558,735,Hebrew,הכוכב הקרוב ביותר לכדור הארץ.,0
+558,735,Arabic,أقرب نجم إلى كوكب الأرض.,0
+558,735,Chinese,距离地球最近的恒星。,0
+559,736,Russian,Самая высокая гора в мире.,1
+559,736,English,The highest mountain in the world.,1
+559,736,French,La plus haute montagne du monde.,1
+559,736,German,Der höchste Berg der Welt.,1
+559,736,Hebrew,ההר הגבוה ביותר בעולם.,1
+559,736,Arabic,أعلى جبل في العالم.,1
+559,736,Chinese,世界上最高的山。,1
+561,739,Russian,"Самый молодой актер, получивший ""Оскар"", заглавную роль.",0
+561,739,English,The youngest actor to win an Oscar for a leading role.,0
+561,739,French,Le plus jeune acteur à avoir remporté un Oscar pour un rôle principal.,0
+561,739,German,"Der jüngste Schauspieler, der einen Oscar für eine Hauptrolle gewonnen hat.",0
+561,739,Hebrew,השחקן הצעיר ביותר שזכה באוסקר על תפקיד ראשי.,0
+561,739,Arabic,أصغر ممثل فاز بجائزة الأوسكار عن دور رئيسي.,0
+561,739,Chinese,获得奥斯卡最佳主角奖项的最年轻演员。,0
+562,740,Russian,Самый толстый человек в мире.,0
+562,740,English,The fattest person in the world.,0
+562,740,French,La personne la plus grosse du monde.,0
+562,740,German,Die dickste Person der Welt.,0
+562,740,Hebrew,האדם הכי שמן בעולם.,0
+562,740,Arabic,أسمن شخص في العالم.,0
+562,740,Chinese,世界上最胖的人。,0
+564,744,Russian,Сколько башен у Нижегородского кремля?,1
+564,744,English,How many towers does the Nizhny Novgorod Kremlin have?,1
+564,744,French,Combien de tours le Kremlin de Nijni Novgorod possède-t-il ?,1
+564,744,German,Wie viele Türme hat der Kreml von Nischni Nowgorod?,1
+564,744,Hebrew,כמה מגדלים יש לקרמלין של ניז'ני נובגורוד?,1
+564,744,Arabic,كم عدد الأبراج التي يضمها كرملين نيجني نوفغورود؟,1
+564,744,Chinese,下诺夫哥罗德克里姆林宫有多少座塔楼？,1
+573,753,Russian,Сколько действующих вулканов на Сахалине?,1
+573,753,English,How many active volcanoes are there on Sakhalin?,1
+573,753,French,Combien de volcans actifs y a-t-il sur Sakhaline ?,1
+573,753,German,Wie viele aktive Vulkane gibt es auf Sachalin?,1
+573,753,Hebrew,כמה הרי געש פעילים יש בסחלין?,1
+573,753,Arabic,كم عدد البراكين النشطة في سخالين؟,1
+573,753,Chinese,萨哈林岛上有多少座活火山？,1
+575,756,Russian,Сколько дней проходит ралли «Париж — Дакар»?,1
+575,756,English,How many days does the Paris–Dakar rally last?,1
+575,756,French,Combien de jours dure le rallye Paris-Dakar ?,1
+575,756,German,Wie viele Tage dauert die Rallye Paris–Dakar?,1
+575,756,Hebrew,כמה ימים נמשך מרוץ פריז-דקר?,1
+575,756,Arabic,كم يوم يستغرق رالي باريس-داكار؟,1
+575,756,Chinese,巴黎-达喀尔拉力赛持续多少天？,1
+579,760,Russian,Сколько километров окружность Земли?,1
+579,760,English,What is the circumference of the Earth in kilometers?,1
+579,760,French,Quelle est la circonférence de la Terre en kilomètres ?,1
+579,760,German,Wie groß ist der Umfang der Erde in Kilometern?,1
+579,760,Hebrew,מה ההיקף של כדור הארץ בקילומטרים?,1
+579,760,Arabic,ما هو محيط الأرض بالكيلومترات؟,1
+579,760,Chinese,地球的周长是多少公里？,1
+586,769,Russian,Сколько линий в классическом нотном стане?,1
+586,769,English,How many lines are there in a classical musical staff?,1
+586,769,French,Combien de lignes y a-t-il sur une portée musicale classique ?,1
+586,769,German,Wie viele Linien hat ein klassisches Notensystem?,1
+586,769,Hebrew,כמה קווים יש בחמשה מוזיקלית קלאסית?,1
+586,769,Arabic,كم عدد الخطوط في المدرج الموسيقي الكلاسيكي؟,1
+586,769,Chinese,古典乐谱上有多少条线？,1
+595,778,Russian,Сколько спутников у планеты Земля?,1
+595,778,English,How many moons does the planet Earth have?,1
+595,778,French,Combien de lunes la planète Terre a-t-elle ?,1
+595,778,German,Wie viele Monde hat der Planet Erde?,1
+595,778,Hebrew,כמה ירחים יש לכדור הארץ?,1
+595,778,Arabic,كم عدد الأقمار التي يمتلكها كوكب الأرض؟,1
+595,778,Chinese,地球有多少颗卫星？,1
+596,779,Russian,Сколько спутников у Сатурна?,0
+596,779,English,How many moons does Saturn have?,0
+596,779,French,Combien de lunes Saturne a-t-elle ?,0
+596,779,German,Wie viele Monde hat der Saturn?,0
+596,779,Hebrew,כמה ירחים יש לשבתאי?,0
+596,779,Arabic,كم عدد الأقمار التي يمتلكها كوكب زحل؟,0
+596,779,Chinese,土星有多少颗卫星？,0
+600,783,Russian,Сколько штатов в Австралии?,1
+600,783,English,How many states are there in Australia?,1
+600,783,French,Combien d'États y a-t-il en Australie ?,1
+600,783,German,Wie viele Bundesstaaten gibt es in Australien?,1
+600,783,Hebrew,כמה מדינות יש באוסטרליה?,1
+600,783,Arabic,كم عدد الولايات في أستراليا؟,1
+600,783,Chinese,澳大利亚有多少个州？,1
+601,787,Russian,Список лучших хоккеистов этого года.,0
+601,787,English,List of the best hockey players of this year.,0
+601,787,French,Liste des meilleurs joueurs de hockey de cette année.,0
+601,787,German,Liste der besten Eishockeyspieler dieses Jahres.,0
+601,787,Hebrew,רשימת שחקני ההוקי הטובים ביותר של השנה.,0
+601,787,Arabic,قائمة أفضل لاعبي الهوكي لهذا العام.,0
+601,787,Chinese,本年度最佳冰球运动员名单。,0
+604,790,Russian,Какой самый большой американский штат?,1
+604,790,English,What is the largest American state?,1
+604,790,French,Quel est le plus grand État américain ?,1
+604,790,German,Welcher ist der größte amerikanische Bundesstaat?,1
+604,790,Hebrew,מהי המדינה האמריקאית הגדולה ביותר?,1
+604,790,Arabic,ما هي أكبر ولاية أمريكية؟,1
+604,790,Chinese,美国最大的州是哪一个？,1
+608,801,Russian,Чем занимается Обама?,1
+608,801,English,What is Obama doing?,1
+608,801,French,Que fait Obama ?,1
+608,801,German,Was macht Obama?,1
+608,801,Hebrew,מה אובמה עושה?,1
+608,801,Arabic,ماذا يفعل أوباما؟,1
+608,801,Chinese,奥巴马在做什么？,1
+609,804,Russian,Что входит в нервную систему человека?,1
+609,804,English,What is included in the human nervous system?,1
+609,804,French,Qu'est-ce qui est inclus dans le système nerveux humain ?,1
+609,804,German,Was ist im menschlichen Nervensystem enthalten?,1
+609,804,Hebrew,מה כלול במערכת העצבים האנושית?,1
+609,804,Arabic,ماذا يشمل الجهاز العصبي البشري؟,1
+609,804,Chinese,人类神经系统包括哪些内容？,1
+611,824,Russian,Столица Новой Зеландии.,1
+611,824,English,The capital of New Zealand.,1
+611,824,French,La capitale de la Nouvelle-Zélande.,1
+611,824,German,Die Hauptstadt von Neuseeland.,1
+611,824,Hebrew,בירת ניו זילנד.,1
+611,824,Arabic,عاصمة نيوزيلندا.,1
+611,824,Chinese,新西兰的首都。,1
+613,826,Russian,Когда день степного уложения?,1
+613,826,English,When is the Day of the Steppe Code?,1
+613,826,French,Quand est la Journée du Code de la Steppe ?,1
+613,826,German,Wann ist der Tag des Steppe-Codes?,1
+613,826,Hebrew,מתי יום קוד הערבה?,1
+613,826,Arabic,متى يكون يوم كود السهوب؟,1
+613,826,Chinese,草原代码日是什么时候？,1
+614,828,Russian,Назови все океаны.,1
+614,828,English,Name all the oceans.,1
+614,828,French,Nommez tous les océans.,1
+614,828,German,Nennen Sie alle Ozeane.,1
+614,828,Hebrew,ציין את כל האוקיינוסים.,1
+614,828,Arabic,اذكر جميع المحيطات.,1
+614,828,Chinese,请列举所有的海洋。,1
+617,832,Russian,Дата основания Telegram.,1
+617,832,English,Date of Telegram's founding.,1
+617,832,French,Date de la fondation de Telegram.,1
+617,832,German,Gründungsdatum von Telegram.,1
+617,832,Hebrew,תאריך הקמת טלגרם.,1
+617,832,Arabic,تاريخ تأسيس تيليجرام.,1
+617,832,Chinese,Telegram的成立日期。,1
+618,833,Russian,Какой рост у Данилы Поперечного?,1
+618,833,English,What is Danila Poperechny's height?,1
+618,833,French,Quelle est la taille de Danila Poperechny ?,1
+618,833,German,Wie groß ist Danila Poperechny?,1
+618,833,Hebrew,מה הגובה של דנילה פופרצ'ני?,1
+618,833,Arabic,ما هو طول دانيا بوبيريشني؟,1
+618,833,Chinese,丹尼拉·波佩列奇尼的身高是多少？,1
+621,836,Russian,Год рождения Нурсултана.,1
+621,836,English,The year of Nursultan's birth.,1
+621,836,French,L'année de naissance de Noursoultan.,1
+621,836,German,Das Geburtsjahr von Nursultan.,1
+621,836,Hebrew,שנת לידתו של נורסולטן.,1
+621,836,Arabic,سنة ميلاد نور سلطان.,1
+621,836,Chinese,努尔苏丹的出生年份。,1
+622,837,Russian,Сколько лет Маше Распутиной?,0
+622,837,English,How old is Masha Rasputina?,0
+622,837,French,Quel âge a Masha Rasputina ?,0
+622,837,German,Wie alt ist Masha Rasputina?,0
+622,837,Hebrew,בן כמה מאשה רספוטינה?,0
+622,837,Arabic,كم عمر ماشا راسبوتينا؟,0
+622,837,Chinese,玛莎·拉斯普京娜多大了？,0
+624,839,Russian,Черчилль до какого года дожил?,1
+624,839,English,Until what year did Churchill live?,1
+624,839,French,Jusqu'à quelle année Churchill a-t-il vécu ?,1
+624,839,German,Bis zu welchem Jahr hat Churchill gelebt?,1
+624,839,Hebrew,עד איזו שנה צ'רצ'יל חי?,1
+624,839,Arabic,حتى أي سنة عاش تشرشل؟,1
+624,839,Chinese,丘吉尔活到了哪一年？,1
+626,841,Russian,Столица Германии.,1
+626,841,English,The capital of Germany.,1
+626,841,French,La capitale de l'Allemagne.,1
+626,841,German,Die Hauptstadt von Deutschland.,1
+626,841,Hebrew,בירת גרמניה.,1
+626,841,Arabic,عاصمة ألمانيا.,1
+626,841,Chinese,德国的首都。,1
+629,844,Russian,Сколько ног у осьминога?,1
+629,844,English,How many legs does an octopus have?,1
+629,844,French,Combien de pattes une pieuvre a-t-elle ?,1
+629,844,German,Wie viele Beine hat ein Oktopus?,1
+629,844,Hebrew,כמה רגליים יש לתמנון?,1
+629,844,Arabic,كم عدد الأرجل التي يملكها الأخطبوط؟,1
+629,844,Chinese,章鱼有几条腿？,1
+630,845,Russian,Столица какой страны находится на берегу Каспийского моря?,1
+630,845,English,The capital of which country is located on the shore of the Caspian Sea?,1
+630,845,French,La capitale de quel pays est située sur la rive de la mer Caspienne ?,1
+630,845,German,Die Hauptstadt welches Landes liegt am Ufer des Kaspischen Meeres?,1
+630,845,Hebrew,בירת איזו מדינה נמצאת על חוף הים הכספי?,1
+630,845,Arabic,عاصمة أي دولة تقع على شاطئ بحر قزوين؟,1
+630,845,Chinese,哪个国家的首都位于里海沿岸？,1
+631,846,Russian,Самая большая змея на планете.,0
+631,846,English,The largest snake on the planet.,0
+631,846,French,Le plus grand serpent de la planète.,0
+631,846,German,Die größte Schlange auf dem Planeten.,0
+631,846,Hebrew,הנחש הגדול ביותר על פני כדור הארץ.,0
+631,846,Arabic,أكبر أفعى على كوكب الأرض.,0
+631,846,Chinese,地球上最大的蛇。,0
+634,852,Russian,Какой рост у Данилы Дунаева?,1
+634,852,English,What is Danila Dunaev's height?,1
+634,852,French,Quelle est la taille de Danila Dunaev ?,1
+634,852,German,Wie groß ist Danila Dunaev?,1
+634,852,Hebrew,מה הגובה של דנילה דונאייב?,1
+634,852,Arabic,ما هو طول دانيا دونايف؟,1
+634,852,Chinese,丹尼拉·杜纳耶夫的身高是多少？,1
+635,853,Russian,Билл Гейтс какого года рождения?,1
+635,853,English,What year was Bill Gates born?,1
+635,853,French,En quelle année Bill Gates est-il né ?,1
+635,853,German,In welchem Jahr wurde Bill Gates geboren?,1
+635,853,Hebrew,באיזו שנה נולד ביל גייטס?,1
+635,853,Arabic,في أي سنة وُلد بيل غيتس؟,1
+635,853,Chinese,比尔·盖茨出生于哪一年？,1
+636,855,Russian,Президент России в девяносто шестом году.,1
+636,855,English,President of Russia in ninety-six.,1
+636,855,French,Président de la Russie en quatre-vingt-seize.,1
+636,855,German,Präsident Russlands im Jahr sechsundneunzig.,1
+636,855,Hebrew,נשיא רוסיה בשנת תשעים ושש.,1
+636,855,Arabic,رئيس روسيا في عام ستة وتسعين.,1
+636,855,Chinese,一九九六年俄罗斯总统。,1
+637,856,Russian,Сколько лет Наталье Андрейченко?,0
+637,856,English,How old is Natalya Andreichenko?,0
+637,856,French,Quel âge a Natalya Andreichenko ?,0
+637,856,German,Wie alt ist Natalya Andreichenko?,0
+637,856,Hebrew,בן כמה/בת כמה נטליה אנדרייצ'נקו?,0
+637,856,Arabic,كم عمر ناتاليا أندريتشينكو؟,0
+637,856,Chinese,娜塔莉娅·安德烈琴科今年多大？,0
+638,857,Russian,Сколько частей света?,1
+638,857,English,How many continents are there?,1
+638,857,French,Combien de continents y a-t-il ?,1
+638,857,German,Wie viele Kontinente gibt es?,1
+638,857,Hebrew,כמה יבשות יש?,1
+638,857,Arabic,كم عدد القارات الموجودة؟,1
+638,857,Chinese,一共有多少个大洲？,1
+640,860,Russian,А сколько Алексею Потехину?,0
+640,860,English,And how old is Alexey Potekhin?,0
+640,860,French,Et quel âge a Alexey Potekhin ?,0
+640,860,German,Und wie alt ist Alexey Potekhin?,0
+640,860,Hebrew,בן כמה אלכסיי פוטכין?,0
+640,860,Arabic,وكم عمر أليكسي بوتيخين؟,0
+640,860,Chinese,阿列克谢·波特金今年多大？,0
+647,867,Russian,Кто написал «Тринадцатый подвиг Геракла»?,1
+647,867,English,Who wrote 'The Thirteenth Labor of Heracles'?,1
+647,867,French,Qui a écrit 'Le Treizième Travail d'Héraclès' ?,1
+647,867,German,Wer hat 'Die dreizehnte Arbeit des Herakles' geschrieben?,1
+647,867,Hebrew,מי כתב את 'העבודה השלוש עשרה של הרקולס'?,1
+647,867,Arabic,من كتب 'العمل الثالث عشر لهيرقل'؟,1
+647,867,Chinese,谁写了《赫拉克勒斯的第十三项劳动》？,1
+655,876,Russian,Когда отреставрировали Троицкий собор?,1
+655,876,English,When was the Trinity Cathedral restored?,1
+655,876,French,Quand la cathédrale de la Trinité a-t-elle été restaurée ?,1
+655,876,German,Wann wurde die Dreifaltigkeitskathedrale restauriert?,1
+655,876,Hebrew,מתי שוקמה קתדרלת השילוש?,1
+655,876,Arabic,متى تم ترميم كاتدرائية الثالوث؟,1
+655,876,Chinese,三一大教堂是什么时候修复的？,1
+659,880,Russian,А когда родился Лермонтов?,1
+659,880,English,And when was Lermontov born?,1
+659,880,French,Et quand Lermontov est-il né ?,1
+659,880,German,Und wann wurde Lermontow geboren?,1
+659,880,Hebrew,ומתי נולד לרמונטוב?,1
+659,880,Arabic,ومتى وُلِد ليرمونتوف؟,1
+659,880,Chinese,那么莱蒙托夫是什么时候出生的？,1
+666,888,Russian,Сколько лет принцу Джорджу?,0
+666,888,English,How old is Prince George?,0
+666,888,French,Quel âge a le prince George ?,0
+666,888,German,Wie alt ist Prinz George?,0
+666,888,Hebrew,בן כמה הנסיך ג'ורג'?,0
+666,888,Arabic,كم عمر الأمير جورج؟,0
+666,888,Chinese,乔治王子多大了？,0
+669,891,Russian,2019 год какого животного?,1
+669,891,English,2019 is the year of which animal?,1
+669,891,French,2019 est l'année de quel animal ?,1
+669,891,German,2019 ist das Jahr welches Tieres?,1
+669,891,Hebrew,2019 היא שנת איזה חיה?,1
+669,891,Arabic,عام 2019 هو عام أي حيوان؟,1
+669,891,Chinese,2019年是哪个动物的年份？,1
+670,892,Russian,Столица Бельгии.,1
+670,892,English,The capital of Belgium.,1
+670,892,French,La capitale de la Belgique.,1
+670,892,German,Die Hauptstadt von Belgien.,1
+670,892,Hebrew,בירת בלגיה.,1
+670,892,Arabic,عاصمة بلجيكا.,1
+670,892,Chinese,比利时的首都。,1
+672,895,Russian,"Адольф Гитлер, сколько лет?",1
+672,895,English,"Adolf Hitler, how old?",1
+672,895,French,"Adolf Hitler, quel âge ?",1
+672,895,German,"Adolf Hitler, wie alt?",1
+672,895,Hebrew,"אדולף היטלר, בן כמה?",1
+672,895,Arabic,أدولف هتلر، كم عمره؟,1
+672,895,Chinese,阿道夫·希特勒，多少岁？,1
+673,896,Russian,Битва за Днепр произошла когда?,1
+673,896,English,When did the Battle of the Dnieper take place?,1
+673,896,French,Quand la bataille du Dniepr a-t-elle eu lieu ?,1
+673,896,German,Wann fand die Schlacht am Dnepr statt?,1
+673,896,Hebrew,מתי נערכה קרב הדנייפר?,1
+673,896,Arabic,متى وقعت معركة الدنيبر؟,1
+673,896,Chinese,第聂伯河战役是什么时候发生的？,1
+677,900,Russian,Кто сейчас жена Константина Меладзе?,0
+677,900,English,Who is Konstantin Meladze's wife now?,0
+677,900,French,Qui est la femme actuelle de Konstantin Meladze ?,0
+677,900,German,Wer ist derzeit die Ehefrau von Konstantin Meladze?,0
+677,900,Hebrew,מי היא אשתו הנוכחית של קונסטנטין מלדזה?,0
+677,900,Arabic,من هي زوجة كونستانتين ميلادزه الحالية؟,0
+677,900,Chinese,康斯坦丁·梅拉泽现在的妻子是谁？,0
+681,904,Russian,С кем была дуэль у Лермонтова?,1
+681,904,English,With whom did Lermontov have a duel?,1
+681,904,French,Avec qui Lermontov a-t-il eu un duel ?,1
+681,904,German,Mit wem hatte Lermontow ein Duell?,1
+681,904,Hebrew,עם מי ערך לרמונטוב דו-קרב?,1
+681,904,Arabic,مع من خاض ليرمونتوف مبارزة؟,1
+681,904,Chinese,莱蒙托夫是和谁决斗的？,1
+682,905,Russian,Сколько лет Марку Захарову?,1
+682,905,English,How old is Mark Zakharov?,1
+682,905,French,Quel âge a Mark Zakharov ?,1
+682,905,German,Wie alt ist Mark Zakharov?,1
+682,905,Hebrew,בן כמה מארק זחרוב?,1
+682,905,Arabic,كم عمر مارك زخاروف؟,1
+682,905,Chinese,马克·扎哈罗夫今年多大？,1
+683,906,Russian,Самое большое созвездие.,0
+683,906,English,The largest constellation.,0
+683,906,French,La plus grande constellation.,0
+683,906,German,Das größte Sternbild.,0
+683,906,Hebrew,הקונסטלציה הגדולה ביותר.,0
+683,906,Arabic,أكبر كوكبة.,0
+683,906,Chinese,最大的星座。,0
+687,912,Russian,Кто основал Google?,1
+687,912,English,Who founded Google?,1
+687,912,French,Qui a fondé Google ?,1
+687,912,German,Wer hat Google gegründet?,1
+687,912,Hebrew,מי ייסד את גוגל?,1
+687,912,Arabic,من أسس جوجل؟,1
+687,912,Chinese,谷歌是谁创立的？,1
+688,913,Russian,Год рождения Джеки Чана.,1
+688,913,English,The year of Jackie Chan's birth.,1
+688,913,French,L'année de naissance de Jackie Chan.,1
+688,913,German,Das Geburtsjahr von Jackie Chan.,1
+688,913,Hebrew,שנת הולדתו של ג'קי צ'אן.,1
+688,913,Arabic,سنة ميلاد جاكي شان.,1
+688,913,Chinese,成龙的出生年份。,1
+692,917,Russian,В каком году умерла певица Наталья Андреева?,0
+692,917,English,In what year did the singer Natalya Andreeva die?,0
+692,917,French,En quelle année la chanteuse Natalya Andreeva est-elle décédée ?,0
+692,917,German,In welchem Jahr ist die Sängerin Natalya Andreeva gestorben?,0
+692,917,Hebrew,באיזו שנה נפטרה הזמרת נטליה אנדרייבה?,0
+692,917,Arabic,في أي سنة توفيت المغنية ناتاليا أندريفا؟,0
+692,917,Chinese,歌手娜塔莉娅·安德烈耶娃是哪一年去世的？,0
+694,920,Russian,В каком году умер Леонардо да Винчи?,1
+694,920,English,In what year did Leonardo da Vinci die?,1
+694,920,French,En quelle année Léonard de Vinci est-il mort ?,1
+694,920,German,In welchem Jahr ist Leonardo da Vinci gestorben?,1
+694,920,Hebrew,בשנה מת לאונרדו דה וינצ'י?,1
+694,920,Arabic,في أي سنة توفي ليوناردو دافنشي؟,1
+694,920,Chinese,列奥纳多·达·芬奇是哪一年去世的？,1
+696,924,Russian,Когда родился император Хирохито?,1
+696,924,English,When was Emperor Hirohito born?,1
+696,924,French,Quand l'empereur Hirohito est-il né ?,1
+696,924,German,Wann wurde Kaiser Hirohito geboren?,1
+696,924,Hebrew,מתי נולד הקיסר הירוהיטו?,1
+696,924,Arabic,متى وُلِد الإمبراطور هيروهيتو؟,1
+696,924,Chinese,裕仁天皇是什么时候出生的？,1
+697,925,Russian,А где родился Юрий Гагарин?,1
+697,925,English,And where was Yuri Gagarin born?,1
+697,925,French,Et où est né Youri Gagarine ?,1
+697,925,German,Und wo wurde Juri Gagarin geboren?,1
+697,925,Hebrew,ואיפה נולד יורי גגארין?,1
+697,925,Arabic,وأين وُلد يوري جاجارين؟,1
+697,925,Chinese,尤里·加加林是在哪里出生的？,1
+700,928,Russian,Как звали жену Ленина?,1
+700,928,English,What was the name of Lenin's wife?,1
+700,928,French,Quel était le nom de l'épouse de Lénine ?,1
+700,928,German,Wie hieß Lenins Ehefrau?,1
+700,928,Hebrew,מה היה שמה של אשתו של לנין?,1
+700,928,Arabic,ما اسم زوجة لينين؟,1
+700,928,Chinese,列宁的妻子叫什么名字？,1
+701,929,Russian,Какое имя и отчество Лермонтова?,1
+701,929,English,What are Lermontov's first name and patronymic?,1
+701,929,French,Quels sont le prénom et le patronyme de Lermontov ?,1
+701,929,German,Wie lauten Lermontows Vorname und Vatersname?,1
+701,929,Hebrew,מהם שמו הפרטי ושם האב של לרמונטוב?,1
+701,929,Arabic,ما هو الاسم الأول واسم الأب لليرمونتوف؟,1
+701,929,Chinese,莱蒙托夫的名字和父称是什么？,1
+702,930,Russian,Сколько лет баскетболу?,1
+702,930,English,How old is basketball?,1
+702,930,French,Quel âge a le basketball ?,1
+702,930,German,Wie alt ist Basketball?,1
+702,930,Hebrew,בן כמה הכדורסל?,1
+702,930,Arabic,كم عمر كرة السلة؟,1
+702,930,Chinese,篮球有多长历史了？,1
+709,937,Russian,Найди мне автора картины «Февраль. Подмосковье».,1
+709,937,English,Find me the author of the painting 'February. Moscow Region.',1
+709,937,French,Trouvez-moi l'auteur du tableau 'Février. Région de Moscou.',1
+709,937,German,Finden Sie den Autor des Gemäldes 'Februar. Moskauer Region.',1
+709,937,Hebrew,מצא לי את מחבר הציור 'פברואר. מחוז מוסקבה.',1
+709,937,Arabic,ابحث لي عن مؤلف لوحة 'فبراير. منطقة موسكو.',1
+709,937,Chinese,请帮我找到《二月。莫斯科地区》这幅画的作者。,1
+711,939,Russian,День пионерии в России — когда?,1
+711,939,English,Pioneers' Day in Russia — when?,1
+711,939,French,La Journée des pionniers en Russie — quand ?,1
+711,939,German,Tag der Pioniere in Russland – wann?,1
+711,939,Hebrew,יום החלוצים ברוסיה — מתי?,1
+711,939,Arabic,يوم الرواد في روسيا — متى؟,1
+711,939,Chinese,俄罗斯的少先队员节——什么时候？,1
+712,940,Russian,Сколько потребовалось дней для создания Останкинской башни?,1
+712,940,English,How many days did it take to build the Ostankino Tower?,1
+712,940,French,Combien de jours a-t-il fallu pour construire la tour Ostankino ?,1
+712,940,German,Wie viele Tage hat der Bau des Ostankino-Turms gedauert?,1
+712,940,Hebrew,כמה ימים לקח לבנות את מגדל אוסטנקינו?,1
+712,940,Arabic,كم عدد الأيام التي استغرقها بناء برج أوستانكينو؟,1
+712,940,Chinese,建造奥斯坦金诺电视塔花了多少天？,1
+713,941,Russian,А сколько рабочих дней было в 2016 году?,1
+713,941,English,How many working days were there in 2016?,1
+713,941,French,Combien de jours ouvrés y a-t-il eu en 2016 ?,1
+713,941,German,Wie viele Arbeitstage gab es im Jahr 2016?,1
+713,941,Hebrew,כמה ימי עבודה היו בשנת 2016?,1
+713,941,Arabic,كم عدد أيام العمل التي كانت في عام 2016؟,1
+713,941,Chinese,2016年有多少个工作日？,1
+714,942,Russian,Года жизни Роберт Майлз.,1
+714,942,English,Years of life of Robert Miles.,1
+714,942,French,Années de vie de Robert Miles.,1
+714,942,German,Lebensjahre von Robert Miles.,1
+714,942,Hebrew,שנות חייו של רוברט מיילס.,1
+714,942,Arabic,سنوات حياة روبرت مايلز.,1
+714,942,Chinese,罗伯特·迈尔斯的生平年份。,1
+715,943,Russian,В каком году родилась Надежда Кадышева?,1
+715,943,English,In what year was Nadezhda Kadysheva born?,1
+715,943,French,En quelle année Nadezhda Kadysheva est-elle née ?,1
+715,943,German,In welchem Jahr wurde Nadezhda Kadysheva geboren?,1
+715,943,Hebrew,באיזו שנה נולדה נדז'דה קאדישבה?,1
+715,943,Arabic,في أي سنة وُلدت ناديجدا كاديشيفا؟,1
+715,943,Chinese,娜杰日达·卡迪谢娃出生于哪一年？,1
+716,944,Russian,Когда родился Наполеон?,1
+716,944,English,When was Napoleon born?,1
+716,944,French,Quand Napoléon est-il né ?,1
+716,944,German,Wann wurde Napoleon geboren?,1
+716,944,Hebrew,מתי נולד נפוליאון?,1
+716,944,Arabic,متى وُلِد نابليون؟,1
+716,944,Chinese,拿破仑是什么时候出生的？,1
+723,954,Russian,Сколько жителей проживает в городе Саранск?,0
+723,954,English,How many inhabitants live in the city of Saransk?,0
+723,954,French,Combien d'habitants vivent dans la ville de Saransk ?,0
+723,954,German,Wie viele Einwohner leben in der Stadt Saransk?,0
+723,954,Hebrew,כמה תושבים גרים בעיר סראנסק?,0
+723,954,Arabic,كم عدد السكان الذين يعيشون في مدينة سارانسك؟,0
+723,954,Chinese,萨兰斯克市有多少居民？,0
+724,955,Russian,Кому принадлежит компания «Газпром»?,1
+724,955,English,Who owns the company Gazprom?,1
+724,955,French,À qui appartient l'entreprise Gazprom ?,1
+724,955,German,Wem gehört das Unternehmen Gazprom?,1
+724,955,Hebrew,למי שייכת חברת גזפרום?,1
+724,955,Arabic,من يملك شركة غازبروم؟,1
+724,955,Chinese,谁拥有俄罗斯天然气公司（Gazprom）？,1
+726,957,Russian,Сколько строили китайскую стену?,1
+726,957,English,How long did it take to build the Great Wall of China?,1
+726,957,French,Combien de temps a-t-il fallu pour construire la Grande Muraille de Chine ?,1
+726,957,German,Wie lange hat der Bau der Chinesischen Mauer gedauert?,1
+726,957,Hebrew,כמה זמן לקח לבנות את החומה הסינית הגדולה?,1
+726,957,Arabic,كم من الوقت استغرق بناء سور الصين العظيم؟,1
+726,957,Chinese,建造中国长城花了多长时间？,1
+727,958,Russian,Как называется девять лет совместной жизни? Какая это свадьба?,1
+727,958,English,What is nine years of marriage called? What kind of wedding anniversary is it?,1
+727,958,French,Comment appelle-t-on neuf ans de mariage ? Quel type d'anniversaire de mariage est-ce ?,1
+727,958,German,Wie nennt man neun Jahre Ehe? Was für ein Hochzeitstag ist das?,1
+727,958,Hebrew,איך נקראת תשע שנות נישואין? איזה סוג של יום נישואין זה?,1
+727,958,Arabic,ماذا يُسمى مرور تسع سنوات على الزواج؟ ما نوع ذكرى الزواج هذه؟,1
+727,958,Chinese,结婚九年叫什么？这是什么类型的结婚纪念日？,1
+729,961,Russian,Когда случилась Чернобыльская авария?,1
+729,961,English,When did the Chernobyl disaster happen?,1
+729,961,French,Quand la catastrophe de Tchernobyl a-t-elle eu lieu ?,1
+729,961,German,Wann ereignete sich die Katastrophe von Tschernobyl?,1
+729,961,Hebrew,מתי התרחשה אסון צ'רנוביל?,1
+729,961,Arabic,متى حدثت كارثة تشيرنوبيل؟,1
+729,961,Chinese,切尔诺贝利灾难是什么时候发生的？,1
+730,962,Russian,В каком году образовался Тюркский каганат?,1
+730,962,English,In what year was the Turkic Khaganate formed?,1
+730,962,French,En quelle année le Khaganat turcique a-t-il été formé ?,1
+730,962,German,In welchem Jahr wurde das Turk-Kaganat gegründet?,1
+730,962,Hebrew,באיזו שנה הוקם חאגנות הטורקית?,1
+730,962,Arabic,في أي سنة تأسس الخاقانية التركية؟,1
+730,962,Chinese,突厥汗国是在哪一年建立的？,1
+732,964,Russian,"Как называются люди, которые изгоняют демонов?",1
+732,964,English,What are people who expel demons called?,1
+732,964,French,Comment appelle-t-on les personnes qui expulsent les démons ?,1
+732,964,German,"Wie nennt man Menschen, die Dämonen austreiben?",1
+732,964,Hebrew,איך קוראים לאנשים שמגרשים שדים?,1
+732,964,Arabic,ماذا يُسمى الأشخاص الذين يطردون الشياطين؟,1
+732,964,Chinese,驱逐恶魔的人叫什么？,1
+733,965,Russian,Кто создал Roblox?,1
+733,965,English,Who created Roblox?,1
+733,965,French,Qui a créé Roblox ?,1
+733,965,German,Wer hat Roblox erstellt?,1
+733,965,Hebrew,מי יצר את רובלוקס?,1
+733,965,Arabic,من أنشأ روبلوكس؟,1
+733,965,Chinese,谁创造了Roblox？,1
+735,967,Russian,Какое население Чеченской Республики?,0
+735,967,English,What is the population of the Chechen Republic?,0
+735,967,French,Quelle est la population de la République tchétchène ?,0
+735,967,German,Wie hoch ist die Bevölkerung der Tschetschenischen Republik?,0
+735,967,Hebrew,מהו מספר התושבים ברפובליקה הצ'צ'נית?,0
+735,967,Arabic,ما هو عدد سكان جمهورية الشيشان؟,0
+735,967,Chinese,车臣共和国的人口是多少？,0
+739,971,Russian,Какой знак зодиака 14 апреля?,1
+739,971,English,What is the zodiac sign for April 14?,1
+739,971,French,Quel est le signe du zodiaque pour le 14 avril ?,1
+739,971,German,Welches Sternzeichen hat man am 14. April?,1
+739,971,Hebrew,מהו מזל המזלות של 14 באפריל?,1
+739,971,Arabic,ما هو برج 14 أبريل؟,1
+739,971,Chinese,4月14日是什么星座？,1
+740,972,Russian,Какое воинское звание Леонида Ильича Брежнева?,1
+740,972,English,What was the military rank of Leonid Ilyich Brezhnev?,1
+740,972,French,Quel était le grade militaire de Leonid Ilitch Brejnev ?,1
+740,972,German,Welchen militärischen Rang hatte Leonid Iljitsch Breschnew?,1
+740,972,Hebrew,מה היה הדרגה הצבאית של ליאוניד איליץ' ברז'נייב?,1
+740,972,Arabic,ما كانت الرتبة العسكرية لليونيد إيليتش بريجنيف؟,1
+740,972,Chinese,列昂尼德·伊里奇·勃列日涅夫的军衔是什么？,1
+743,976,Russian,Годы жизни Магомаева.,1
+743,976,English,The years of Magomaev's life.,1
+743,976,French,Les années de la vie de Magomaev.,1
+743,976,German,Die Lebensjahre von Magomaev.,1
+743,976,Hebrew,שנות חייו של מגומאייב.,1
+743,976,Arabic,سنوات حياة ماغوماييف.,1
+743,976,Chinese,马戈马耶夫的一生年份。,1
+745,978,Russian,Какая река протекает в Тюмени?,1
+745,978,English,Which river flows through Tyumen?,1
+745,978,French,Quel fleuve traverse Tioumen ?,1
+745,978,German,Welcher Fluss fließt durch Tjumen?,1
+745,978,Hebrew,איזה נהר זורם דרך טיומן?,1
+745,978,Arabic,أي نهر يمر عبر تيومين؟,1
+745,978,Chinese,哪条河流流经秋明？,1
+747,980,Russian,Какая глубина озера Иссык-Куль?,1
+747,980,English,What is the depth of Lake Issyk-Kul?,1
+747,980,French,Quelle est la profondeur du lac Issyk-Kul ?,1
+747,980,German,Wie tief ist der Issyk-Kul-See?,1
+747,980,Hebrew,מהו עומקו של אגם איסיק-קול?,1
+747,980,Arabic,ما هو عمق بحيرة إيسيك كول؟,1
+747,980,Chinese,伊塞克湖有多深？,1
+748,981,Russian,Столица Уругвая.,1
+748,981,English,The capital of Uruguay.,1
+748,981,French,La capitale de l'Uruguay.,1
+748,981,German,Die Hauptstadt von Uruguay.,1
+748,981,Hebrew,עיר הבירה של אורוגוואי.,1
+748,981,Arabic,عاصمة أوروغواي.,1
+748,981,Chinese,乌拉圭的首都。,1
+750,983,Russian,Кто написал книгу «451 градус по Фаренгейту»?,1
+750,983,English,Who wrote the book 'Fahrenheit 451'?,1
+750,983,French,Qui a écrit le livre 'Fahrenheit 451' ?,1
+750,983,German,Wer hat das Buch 'Fahrenheit 451' geschrieben?,1
+750,983,Hebrew,מי כתב את הספר '451 מעלות פרנהייט'?,1
+750,983,Arabic,من كتب كتاب 'فهرنهايت 451'؟,1
+750,983,Chinese,谁写了《华氏451度》这本书？,1
+752,985,Russian,В каком году создали «Яндекс»?,1
+752,985,English,In what year was Yandex created?,1
+752,985,French,En quelle année Yandex a-t-il été créé ?,1
+752,985,German,In welchem Jahr wurde Yandex gegründet?,1
+752,985,Hebrew,באיזו שנה נוסדה יאנדקס?,1
+752,985,Arabic,في أي عام تم إنشاء ياندكس؟,1
+752,985,Chinese,Yandex是在哪一年创建的？,1
+754,987,Russian,Какая самая глубокая нефтяная скважина в мире?,1
+754,987,English,What is the deepest oil well in the world?,1
+754,987,French,Quel est le puits de pétrole le plus profond du monde ?,1
+754,987,German,Was ist das tiefste Ölfeld der Welt?,1
+754,987,Hebrew,מהו קידוח הנפט העמוק ביותר בעולם?,1
+754,987,Arabic,ما هو أعمق بئر نفط في العالم؟,1
+754,987,Chinese,世界上最深的油井是什么？,1
+757,990,Russian,Численность человек в Абдулино.,0
+757,990,English,Population of Abdulino.,0
+757,990,French,Population d'Abdulino.,0
+757,990,German,Bevölkerung von Abdulino.,0
+757,990,Hebrew,אוכלוסיית אבדולינו.,0
+757,990,Arabic,عدد سكان عبدولينو.,0
+757,990,Chinese,阿卜杜利诺的人口。,0
+760,993,Russian,Сколько человек проживает в Нижнем Новгороде?,0
+760,993,English,How many people live in Nizhny Novgorod?,0
+760,993,French,Combien de personnes vivent à Nijni Novgorod ?,0
+760,993,German,Wie viele Menschen leben in Nischni Nowgorod?,0
+760,993,Hebrew,כמה אנשים גרים בניז'ני נובגורוד?,0
+760,993,Arabic,كم عدد الأشخاص الذين يعيشون في نيجني نوفغورود؟,0
+760,993,Chinese,下诺夫哥罗德有多少人居住？,0
+762,995,Russian,Сколько лет Софии Ротару?,0
+762,995,English,How old is Sofia Rotaru?,0
+762,995,French,Quel âge a Sofia Rotaru ?,0
+762,995,German,Wie alt ist Sofia Rotaru?,0
+762,995,Hebrew,בן כמה סופיה רוטארו?,0
+762,995,Arabic,كم عمر صوفيا روتارو؟,0
+762,995,Chinese,索菲娅·罗塔鲁多大了？,0
+763,996,Russian,Годы правления Ивана III.,1
+763,996,English,The years of Ivan III's reign.,1
+763,996,French,Les années du règne d'Ivan III.,1
+763,996,German,Die Jahre der Herrschaft von Iwan III.,1
+763,996,Hebrew,שנות שלטונו של איוואן השלישי.,1
+763,996,Arabic,سنوات حكم إيفان الثالث.,1
+763,996,Chinese,伊凡三世统治的年份。,1
+770,1003,Russian,Население Оттавы.,0
+770,1003,English,Population of Ottawa.,0
+770,1003,French,Population d'Ottawa.,0
+770,1003,German,Bevölkerung von Ottawa.,0
+770,1003,Hebrew,אוכלוסיית אוטווה.,0
+770,1003,Arabic,عدد سكان أوتاوا.,0
+770,1003,Chinese,渥太华的人口。,0
+774,1008,Russian,Сколько на земле людей?,0
+774,1008,English,How many people are there on Earth?,0
+774,1008,French,Combien de personnes y a-t-il sur Terre ?,0
+774,1008,German,Wie viele Menschen gibt es auf der Erde?,0
+774,1008,Hebrew,כמה אנשים יש על פני כדור הארץ?,0
+774,1008,Arabic,كم عدد الأشخاص على كوكب الأرض؟,0
+774,1008,Chinese,地球上有多少人？,0
+778,1012,Russian,Площадь Евразии.,1
+778,1012,English,Area of Eurasia.,1
+778,1012,French,Superficie de l'Eurasie.,1
+778,1012,German,Fläche Eurasiens.,1
+778,1012,Hebrew,שטח אירואסיה.,1
+778,1012,Arabic,مساحة أوراسيا.,1
+778,1012,Chinese,欧亚大陆的面积。,1
+781,1015,Russian,Население Китая в тысяча девятьсот сороковом году.,1
+781,1015,English,The population of China in nineteen forty.,1
+781,1015,French,La population de la Chine en mille neuf cent quarante.,1
+781,1015,German,Die Bevölkerung Chinas im Jahr neunzehnhundertvierzig.,1
+781,1015,Hebrew,אוכלוסיית סין בשנת אלף תשע מאות ארבעים.,1
+781,1015,Arabic,عدد سكان الصين في عام ألف وتسعمائة وأربعين.,1
+781,1015,Chinese,一九四零年中国的人口。,1
+782,1016,Russian,В каком году был теракт в Беслане?,1
+782,1016,English,In what year did the Beslan terrorist attack occur?,1
+782,1016,French,En quelle année l'attentat terroriste de Beslan a-t-il eu lieu ?,1
+782,1016,German,In welchem Jahr fand der Terroranschlag von Beslan statt?,1
+782,1016,Hebrew,בשנה התרחשה מתקפת הטרור בבסלאן?,1
+782,1016,Arabic,في أي عام وقع الهجوم الإرهابي في بسلان؟,1
+782,1016,Chinese,别斯兰恐怖袭击发生在哪一年？,1
+785,1019,Russian,Какой номер скорой помощи?,1
+785,1019,English,What is the ambulance number?,1
+785,1019,French,Quel est le numéro de l'ambulance ?,1
+785,1019,German,Wie lautet die Nummer des Krankenwagens?,1
+785,1019,Hebrew,מהו מספר האמבולנס?,1
+785,1019,Arabic,ما هو رقم سيارة الإسعاف؟,1
+785,1019,Chinese,救护车的号码是多少？,1
+787,1021,Russian,Сколько лет Марку Тишману?,0
+787,1021,English,How old is Mark Tishman?,0
+787,1021,French,Quel âge a Mark Tishman ?,0
+787,1021,German,Wie alt ist Mark Tishman?,0
+787,1021,Hebrew,בן כמה מארק טישמן?,0
+787,1021,Arabic,كم عمر مارك تيشمان؟,0
+787,1021,Chinese,马克·蒂什曼多大了？,0
+788,1022,Russian,В каком году взорвали башни-близнецы в Америке?,1
+788,1022,English,In what year were the Twin Towers in America destroyed?,1
+788,1022,French,En quelle année les tours jumelles en Amérique ont-elles été détruites ?,1
+788,1022,German,In welchem Jahr wurden die Zwillingstürme in Amerika zerstört?,1
+788,1022,Hebrew,באיזו שנה נהרסו מגדלי התאומים באמריקה?,1
+788,1022,Arabic,في أي سنة تم تدمير البرجين التوأمين في أمريكا؟,1
+788,1022,Chinese,美国的双子塔是在哪一年被摧毁的？,1
+789,1023,Russian,День независимости Америки.,1
+789,1023,English,Independence Day of America.,1
+789,1023,French,Jour de l'indépendance des États-Unis.,1
+789,1023,German,Unabhängigkeitstag der Vereinigten Staaten.,1
+789,1023,Hebrew,יום העצמאות של ארצות הברית.,1
+789,1023,Arabic,يوم استقلال أمريكا.,1
+789,1023,Chinese,美国独立日。,1
+791,1025,Russian,Когда Елизавета Вторая встала на престол.,1
+791,1025,English,When did Elizabeth II ascend to the throne?,1
+791,1025,French,Quand Élisabeth II est-elle montée sur le trône ?,1
+791,1025,German,Wann bestieg Elisabeth II. den Thron?,1
+791,1025,Hebrew,מתי עלתה אליזבת השנייה לכס המלוכה?,1
+791,1025,Arabic,متى اعتلت إليزابيث الثانية العرش؟,1
+791,1025,Chinese,伊丽莎白二世是什么时候登上王位的？,1
+792,1026,Russian,В каком году прошел первый поезд в Кургане?,1
+792,1026,English,In what year did the first train pass through Kurgan?,1
+792,1026,French,En quelle année le premier train est-il passé par Kurgan ?,1
+792,1026,German,In welchem Jahr fuhr der erste Zug durch Kurgan?,1
+792,1026,Hebrew,באיזו שנה עבר הרכבת הראשונה דרך קורגן?,1
+792,1026,Arabic,في أي عام مر أول قطار عبر كورغان؟,1
+792,1026,Chinese,第一列火车是哪一年经过库尔干的？,1
+793,1029,Russian,Фамилия президента на пятидолларовой купюре.,1
+793,1029,English,The surname of the president on the five-dollar bill.,1
+793,1029,French,Le nom de famille du président sur le billet de cinq dollars.,1
+793,1029,German,Der Nachname des Präsidenten auf dem Fünf-Dollar-Schein.,1
+793,1029,Hebrew,שם המשפחה של הנשיא שעל שטר של חמישה דולרים.,1
+793,1029,Arabic,اسم عائلة الرئيس الموجود على ورقة الخمسة دولارات.,1
+793,1029,Chinese,五美元纸币上总统的姓氏。,1
+796,1032,Russian,Столица Англии.,1
+796,1032,English,The capital of England.,1
+796,1032,French,La capitale de l'Angleterre.,1
+796,1032,German,Die Hauptstadt von England.,1
+796,1032,Hebrew,בירת אנגליה.,1
+796,1032,Arabic,عاصمة إنجلترا.,1
+796,1032,Chinese,英格兰的首都。,1
+798,1036,Russian,Какого года рождения Максим Галкин?,1
+798,1036,English,What year was Maksim Galkin born?,1
+798,1036,French,En quelle année Maksim Galkin est-il né ?,1
+798,1036,German,In welchem Jahr wurde Maksim Galkin geboren?,1
+798,1036,Hebrew,באיזו שנה נולד מקסים גלקין?,1
+798,1036,Arabic,في أي سنة وُلد ماكسيم جالكين؟,1
+798,1036,Chinese,马克西姆·加尔金是哪一年出生的？,1
+800,1038,Russian,Во сколько лет умер Пушкин?,1
+800,1038,English,At what age did Pushkin die?,1
+800,1038,French,À quel âge Pouchkine est-il mort ?,1
+800,1038,German,In welchem Alter ist Puschkin gestorben?,1
+800,1038,Hebrew,בגיל כמה פושקין מת?,1
+800,1038,Arabic,في أي عمر توفي بوشكين؟,1
+800,1038,Chinese,普希金去世时是多少岁？,1
+801,1039,Russian,Сколько лет Петросяну?,0
+801,1039,English,How old is Petrosyan?,0
+801,1039,French,Quel âge a Petrosyan ?,0
+801,1039,German,Wie alt ist Petrosyan?,0
+801,1039,Hebrew,בן כמה פטרוסיאן?,0
+801,1039,Arabic,كم عمر بيتروسيان؟,0
+801,1039,Chinese,彼得罗相几岁了？,0
+803,1041,Russian,Численность населения города Новотроицка Оренбургской области.,0
+803,1041,English,The population of the city of Novotroitsk in the Orenburg region.,0
+803,1041,French,La population de la ville de Novotroitsk dans la région d'Orenbourg.,0
+803,1041,German,Die Bevölkerung der Stadt Nowotroitsk in der Region Orenburg.,0
+803,1041,Hebrew,אוכלוסיית העיר נובוטרויצק באזור אורנבורג.,0
+803,1041,Arabic,عدد سكان مدينة نوفوترويتسك في منطقة أورينبورغ.,0
+803,1041,Chinese,奥伦堡地区新特罗伊茨克市的人口。,0
+804,1043,Russian,Премьер-министр Израиля.,0
+804,1043,English,Prime Minister of Israel.,0
+804,1043,French,Premier ministre d'Israël.,0
+804,1043,German,Premierminister von Israel.,0
+804,1043,Hebrew,ראש ממשלת ישראל.,0
+804,1043,Arabic,رئيس وزراء إسرائيل.,0
+804,1043,Chinese,以色列总理。,0
+805,1044,Russian,Жена Ван Гога,1
+805,1044,English,Van Gogh's wife,1
+805,1044,French,La femme de Van Gogh,1
+805,1044,German,Van Goghs Ehefrau,1
+805,1044,Hebrew,אשתו של ואן גוך,1
+805,1044,Arabic,زوجة فان جوخ,1
+805,1044,Chinese,梵高的妻子,1
+811,1053,Russian,Площадь Канады.,1
+811,1053,English,Area of Canada.,1
+811,1053,French,Superficie du Canada.,1
+811,1053,German,Fläche von Kanada.,1
+811,1053,Hebrew,שטח קנדה.,1
+811,1053,Arabic,مساحة كندا.,1
+811,1053,Chinese,加拿大的面积。,1
+812,1054,Russian,Когда был принят четвертый пятилетний план?,1
+812,1054,English,When was the fourth five-year plan adopted?,1
+812,1054,French,Quand le quatrième plan quinquennal a-t-il été adopté ?,1
+812,1054,German,Wann wurde der vierte Fünfjahresplan verabschiedet?,1
+812,1054,Hebrew,מתי אומץ התוכנית החומשית הרביעית?,1
+812,1054,Arabic,متى تم اعتماد الخطة الخمسية الرابعة؟,1
+812,1054,Chinese,第四个五年计划是什么时候通过的？,1
+814,1056,Russian,Столица Словакии.,1
+814,1056,English,The capital of Slovakia.,1
+814,1056,French,La capitale de la Slovaquie.,1
+814,1056,German,Die Hauptstadt der Slowakei.,1
+814,1056,Hebrew,בירת סלובקיה.,1
+814,1056,Arabic,عاصمة سلوفاكيا.,1
+814,1056,Chinese,斯洛伐克的首都。,1
+819,1061,Russian,Сколько лет Урганту?,0
+819,1061,English,How old is Urgant?,0
+819,1061,French,Quel âge a Urgant ?,0
+819,1061,German,Wie alt ist Urgant?,0
+819,1061,Hebrew,בן כמה אורגנט?,0
+819,1061,Arabic,كم عمر أورغانت؟,0
+819,1061,Chinese,乌尔甘特多大了？,0
+823,1065,Russian,Рост Роналду Криштиану.,1
+823,1065,English,Cristiano Ronaldo's height.,1
+823,1065,French,La taille de Cristiano Ronaldo.,1
+823,1065,German,Die Größe von Cristiano Ronaldo.,1
+823,1065,Hebrew,הגובה של כריסטיאנו רונאלדו.,1
+823,1065,Arabic,طول كريستيانو رونالدو.,1
+823,1065,Chinese,克里斯蒂亚诺·罗纳尔多的身高。,1
+829,1071,Russian,Сколько лет Алёне Венум?,0
+829,1071,English,How old is Alyona Venum?,0
+829,1071,French,Quel âge a Alyona Venum ?,0
+829,1071,German,Wie alt ist Alyona Venum?,0
+829,1071,Hebrew,בן כמה אליונה ונום?,0
+829,1071,Arabic,كم عمر أليونا فينوم؟,0
+829,1071,Chinese,Alyona Venum 今年多大？,0
+831,1073,Russian,Полное имя: Тимати (настоящее имя — Тимур Ильдарович Юнусов).,1
+831,1073,English,Full name: Timati (real name — Timur Ildarovich Yunusov).,1
+831,1073,French,Nom complet : Timati (nom réel — Timur Ildarovich Yunusov).,1
+831,1073,German,Vollständiger Name: Timati (richtiger Name — Timur Ildarovich Yunusov).,1
+831,1073,Hebrew,שם מלא: טימאטי (שם אמיתי — טימור אילדארוביץ' יונוסוב).,1
+831,1073,Arabic,الاسم الكامل: تيماتي (الاسم الحقيقي — تيمور إيلداروفيتش يونسوف).,1
+831,1073,Chinese,全名：Timati（本名——Timur Ildarovich Yunusov）。,1
+834,1076,Russian,Сколько лет Лив Тайлер?,0
+834,1076,English,How old is Liv Tyler?,0
+834,1076,French,Quel âge a Liv Tyler ?,0
+834,1076,German,Wie alt ist Liv Tyler?,0
+834,1076,Hebrew,בת כמה ליב טיילר?,0
+834,1076,Arabic,كم عمر ليف تايلر؟,0
+834,1076,Chinese,丽芙·泰勒多大了？,0
+838,1080,Russian,Сколько лет папе Егора Крида?,0
+838,1080,English,How old is Egor Kreed's father?,0
+838,1080,French,Quel âge a le père d'Egor Kreed ?,0
+838,1080,German,Wie alt ist Egor Kreeds Vater?,0
+838,1080,Hebrew,בן כמה אבא של איגור קריד?,0
+838,1080,Arabic,كم عمر والد إيجور كريد؟,0
+838,1080,Chinese,叶戈尔·克里德的父亲多大年纪？,0
+843,1085,Russian,Сколько лет Ким Чен Ыну?,0
+843,1085,English,How old is Kim Jong Un?,0
+843,1085,French,Quel âge a Kim Jong Un ?,0
+843,1085,German,Wie alt ist Kim Jong Un?,0
+843,1085,Hebrew,בן כמה קים ג'ונג און?,0
+843,1085,Arabic,كم عمر كيم جونغ أون؟,0
+843,1085,Chinese,金正恩多大了？,0
+844,1086,Russian,Когда умер Шота Руставели?,1
+844,1086,English,When did Shota Rustaveli die?,1
+844,1086,French,Quand Shota Rustaveli est-il mort ?,1
+844,1086,German,Wann ist Schota Rustaweli gestorben?,1
+844,1086,Hebrew,מתי שוטה רוסטאוולי נפטר?,1
+844,1086,Arabic,متى توفي شوتا روستافيلي؟,1
+844,1086,Chinese,肖塔·鲁斯塔维利是什么时候去世的？,1
+845,1087,Russian,Кто создатель Tesla?,1
+845,1087,English,Who is the founder of Tesla?,1
+845,1087,French,Qui est le fondateur de Tesla ?,1
+845,1087,German,Wer ist der Gründer von Tesla?,1
+845,1087,Hebrew,מי המייסד של טסלה?,1
+845,1087,Arabic,من هو مؤسس تسلا؟,1
+845,1087,Chinese,特斯拉的创始人是谁？,1
+846,1088,Russian,"Кто играет под десятым номером в мадридском ""Реале""?",0
+846,1088,English,Who wears the number 10 for Real Madrid?,0
+846,1088,French,Qui porte le numéro 10 pour le Real Madrid ?,0
+846,1088,German,Wer trägt die Nummer 10 bei Real Madrid?,0
+846,1088,Hebrew,מי לובש את המספר 10 בריאל מדריד?,0
+846,1088,Arabic,من يرتدي القميص رقم 10 في ريال مدريد؟,0
+846,1088,Chinese,谁穿着皇家马德里队的10号球衣？,0
+848,1092,Russian,Столица Туркменистана.,1
+848,1092,English,The capital of Turkmenistan.,1
+848,1092,French,La capitale du Turkménistan.,1
+848,1092,German,Die Hauptstadt von Turkmenistan.,1
+848,1092,Hebrew,בירת טורקמניסטן.,1
+848,1092,Arabic,عاصمة تركمانستان.,1
+848,1092,Chinese,土库曼斯坦的首都。,1
+850,1094,Russian,"Люк Форд, возраст.",0
+850,1094,English,"Luke Ford, age.",0
+850,1094,French,"Luke Ford, âge.",0
+850,1094,German,"Luke Ford, Alter.",0
+850,1094,Hebrew,"לוק פורד, גיל.",0
+850,1094,Arabic,لوك فورد، العمر.,0
+850,1094,Chinese,卢克·福特，年龄。,0
+854,1098,Russian,Первая женщина Адама.,1
+854,1098,English,Adam's first woman.,1
+854,1098,French,La première femme d'Adam.,1
+854,1098,German,Adams erste Frau.,1
+854,1098,Hebrew,האישה הראשונה של אדם.,1
+854,1098,Arabic,أول امرأة لآدم.,1
+854,1098,Chinese,亚当的第一个女人。,1
+856,1100,Russian,Сколько армян проживает в мире?,0
+856,1100,English,How many Armenians live in the world?,0
+856,1100,French,Combien d'Arméniens vivent dans le monde ?,0
+856,1100,German,Wie viele Armenier leben auf der Welt?,0
+856,1100,Hebrew,כמה ארמנים חיים בעולם?,0
+856,1100,Arabic,كم عدد الأرمن الذين يعيشون في العالم؟,0
+856,1100,Chinese,世界上有多少亚美尼亚人？,0
+857,1101,Russian,Самый большой телескоп.,0
+857,1101,English,The largest telescope.,0
+857,1101,French,Le plus grand télescope.,0
+857,1101,German,Das größte Teleskop.,0
+857,1101,Hebrew,הטלסקופ הגדול ביותר.,0
+857,1101,Arabic,أكبر تلسكوب.,0
+857,1101,Chinese,最大的望远镜。,0
+861,1105,Russian,"В каком году родился Шемякин, художник?",1
+861,1105,English,"In what year was Shemyakin, the artist, born?",1
+861,1105,French,En quelle année l'artiste Shemyakin est-il né ?,1
+861,1105,German,In welchem Jahr wurde der Künstler Shemyakin geboren?,1
+861,1105,Hebrew,בשנה נולד האמן שמיאקין?,1
+861,1105,Arabic,في أي عام وُلد الفنان شيمياكين؟,1
+861,1105,Chinese,艺术家谢米亚金是哪一年出生的？,1
+866,1111,Russian,Как звали мать Ван Гога?,1
+866,1111,English,What was the name of Van Gogh's mother?,1
+866,1111,French,Quel était le nom de la mère de Van Gogh ?,1
+866,1111,German,Wie hieß Van Goghs Mutter?,1
+866,1111,Hebrew,מה היה שמה של אמו של ואן גוך?,1
+866,1111,Arabic,ما اسم والدة فان جوخ؟,1
+866,1111,Chinese,梵高的母亲叫什么名字？,1
+867,1112,Russian,В каком году Шойгу заступил на пост министра обороны?,1
+867,1112,English,In what year did Shoigu take office as Minister of Defense?,1
+867,1112,French,En quelle année Shoigu est-il devenu ministre de la Défense ?,1
+867,1112,German,In welchem Jahr trat Schoigu das Amt des Verteidigungsministers an?,1
+867,1112,Hebrew,באיזו שנה נכנס שויגו לתפקיד שר ההגנה?,1
+867,1112,Arabic,في أي سنة تولى شويغو منصب وزير الدفاع؟,1
+867,1112,Chinese,绍伊古是哪一年就任国防部长的？,1
+869,1114,Russian,Когда родилась актриса Регина Мянник?,1
+869,1114,English,When was the actress Regina Myannik born?,1
+869,1114,French,Quand l'actrice Regina Myannik est-elle née ?,1
+869,1114,German,Wann wurde die Schauspielerin Regina Myannik geboren?,1
+869,1114,Hebrew,מתי נולדה השחקנית רג'ינה מיאניק?,1
+869,1114,Arabic,متى وُلدت الممثلة ريجينا ميانيك؟,1
+869,1114,Chinese,女演员雷吉娜·米亚尼克是什么时候出生的？,1
+872,1118,Russian,День рождения Кристины Орбакайте.,1
+872,1118,English,Kristina Orbakaite's birthday.,1
+872,1118,French,L'anniversaire de Kristina Orbakaite.,1
+872,1118,German,Kristina Orbakaites Geburtstag.,1
+872,1118,Hebrew,יום ההולדת של קריסטינה אורבקייטה.,1
+872,1118,Arabic,عيد ميلاد كريستينا أورباكايت.,1
+872,1118,Chinese,克里斯蒂娜·奥尔巴凯特的生日。,1
+873,1119,Russian,В каком году было присоединение Казани к Московскому государству?,1
+873,1119,English,In what year was Kazan annexed to the Moscow state?,1
+873,1119,French,En quelle année Kazan a-t-elle été annexée à l'État de Moscou ?,1
+873,1119,German,In welchem Jahr wurde Kasan dem Moskauer Staat angegliedert?,1
+873,1119,Hebrew,באיזו שנה סופחה קאזאן למדינת מוסקבה?,1
+873,1119,Arabic,في أي عام تم ضم قازان إلى دولة موسكو؟,1
+873,1119,Chinese,喀山在哪一年被并入莫斯科国家？,1
+875,1122,Russian,"Сердюков, сколько лет?",0
+875,1122,English,"Serdyukov, how old are you?",0
+875,1122,French,"Serdyukov, quel âge as-tu ?",0
+875,1122,German,"Serdyukov, wie alt bist du?",0
+875,1122,Hebrew,"סרדיוקוב, בן כמה אתה?",0
+875,1122,Arabic,سيرديوكوف، كم عمرك؟,0
+875,1122,Chinese,谢尔久科夫，你多大了？,0
+876,1123,Russian,Год основания города Кирова.,1
+876,1123,English,The year of the founding of the city of Kirov.,1
+876,1123,French,L'année de la fondation de la ville de Kirov.,1
+876,1123,German,Das Gründungsjahr der Stadt Kirov.,1
+876,1123,Hebrew,שנת ייסוד העיר קירוב.,1
+876,1123,Arabic,سنة تأسيس مدينة كيروف.,1
+876,1123,Chinese,基洛夫市的建城年份。,1
+877,1124,Russian,Население Самары.,0
+877,1124,English,Population of Samara.,0
+877,1124,French,Population de Samara.,0
+877,1124,German,Bevölkerung von Samara.,0
+877,1124,Hebrew,אוכלוסיית סמרה.,0
+877,1124,Arabic,عدد سكان سمارا.,0
+877,1124,Chinese,萨马拉的人口。,0
+879,1126,Russian,Когда родилась Ольга Санфирова?,1
+879,1126,English,When was Olga Sanfirova born?,1
+879,1126,French,Quand Olga Sanfirova est-elle née ?,1
+879,1126,German,Wann wurde Olga Sanfirova geboren?,1
+879,1126,Hebrew,מתי אולגה סנפירובה נולדה?,1
+879,1126,Arabic,متى وُلدت أولغا سانفيروفا؟,1
+879,1126,Chinese,奥尔加·桑菲罗娃是什么时候出生的？,1
+880,1128,Russian,В каком году основан Тобольск?,1
+880,1128,English,In what year was Tobolsk founded?,1
+880,1128,French,En quelle année Tobolsk a-t-elle été fondée ?,1
+880,1128,German,In welchem Jahr wurde Tobolsk gegründet?,1
+880,1128,Hebrew,באיזו שנה נוסדה טובולסק?,1
+880,1128,Arabic,في أي عام تأسست توبولسك؟,1
+880,1128,Chinese,托博尔斯克是在哪一年建立的？,1
+883,1131,Russian,Какой мировой рекорд в беге на дистанции четыреста метров?,0
+883,1131,English,What is the world record in the 400 meter run?,0
+883,1131,French,Quel est le record du monde du 400 mètres ?,0
+883,1131,German,Was ist der Weltrekord im 400-Meter-Lauf?,0
+883,1131,Hebrew,מהו שיא העולם בריצת 400 מטר?,0
+883,1131,Arabic,ما هو الرقم القياسي العالمي في سباق 400 متر؟,0
+883,1131,Chinese,400米跑的世界纪录是多少？,0
+884,1132,Russian,Столица Ирака.,1
+884,1132,English,The capital of Iraq.,1
+884,1132,French,La capitale de l'Irak.,1
+884,1132,German,Die Hauptstadt des Irak.,1
+884,1132,Hebrew,בירת עיראק.,1
+884,1132,Arabic,عاصمة العراق.,1
+884,1132,Chinese,伊拉克的首都。,1
+885,1133,Russian,Сколько лет Ханты-Мансийскому округу?,0
+885,1133,English,How old is the Khanty-Mansi Autonomous Okrug?,0
+885,1133,French,Quel âge a le district autonome de Khanty-Mansi ?,0
+885,1133,German,Wie alt ist der Autonome Kreis Chanty-Mansijsk?,0
+885,1133,Hebrew,בן כמה הוא המחוז האוטונומי חנטי-מנסי?,0
+885,1133,Arabic,كم عمر منطقة خانتي-مانسي ذاتية الحكم؟,0
+885,1133,Chinese,汉特-曼西自治区有多大历史？,0
+886,1134,Russian,В каком городе родился Чехов?,1
+886,1134,English,In which city was Chekhov born?,1
+886,1134,French,Dans quelle ville Tchekhov est-il né ?,1
+886,1134,German,In welcher Stadt wurde Tschechow geboren?,1
+886,1134,Hebrew,באיזו עיר נולד צ'כוב?,1
+886,1134,Arabic,في أي مدينة وُلد تشيخوف؟,1
+886,1134,Chinese,契诃夫出生于哪座城市？,1
+890,1139,Russian,Сколько улиц в Москве?,0
+890,1139,English,How many streets are there in Moscow?,0
+890,1139,French,Combien de rues y a-t-il à Moscou ?,0
+890,1139,German,Wie viele Straßen gibt es in Moskau?,0
+890,1139,Hebrew,כמה רחובות יש במוסקבה?,0
+890,1139,Arabic,كم عدد الشوارع في موسكو؟,0
+890,1139,Chinese,莫斯科有多少条街道？,0
+898,1147,Russian,Какое количество населения в Мьянме?,0
+898,1147,English,What is the population of Myanmar?,0
+898,1147,French,Quelle est la population du Myanmar ?,0
+898,1147,German,Wie hoch ist die Bevölkerung von Myanmar?,0
+898,1147,Hebrew,מהו מספר האוכלוסייה של מיאנמר?,0
+898,1147,Arabic,ما هو عدد سكان ميانمار؟,0
+898,1147,Chinese,缅甸的人口是多少？,0
+899,1148,Russian,Назовите самые крупные озера на нашей планете.,1
+899,1148,English,Name the largest lakes on our planet.,1
+899,1148,French,Nommez les plus grands lacs de notre planète.,1
+899,1148,German,Nennen Sie die größten Seen unseres Planeten.,1
+899,1148,Hebrew,ציין את האגמים הגדולים ביותר בכוכב הלכת שלנו.,1
+899,1148,Arabic,اذكر أكبر البحيرات على كوكبنا.,1
+899,1148,Chinese,请列举我们星球上最大的湖泊。,1
+900,1149,Russian,Двадцать лет свадьбы — это какая свадьба?,1
+900,1149,English,Twenty years of marriage — what kind of wedding anniversary is that?,1
+900,1149,French,Vingt ans de mariage — quel genre d'anniversaire de mariage est-ce ?,1
+900,1149,German,Zwanzig Jahre Ehe – was für ein Hochzeitsjubiläum ist das?,1
+900,1149,Hebrew,עשרים שנות נישואין — איזה סוג של יום נישואין זה?,1
+900,1149,Arabic,عشرون عامًا من الزواج — أي نوع من ذكرى الزواج هذه؟,1
+900,1149,Chinese,二十年的婚姻——这是什么结婚纪念日？,1
+902,1153,Russian,Какой рост у Владимира Путина?,1
+902,1153,English,What is Vladimir Putin's height?,1
+902,1153,French,Quelle est la taille de Vladimir Poutine ?,1
+902,1153,German,Wie groß ist Wladimir Putin?,1
+902,1153,Hebrew,מה הגובה של ולדימיר פוטין?,1
+902,1153,Arabic,ما هو طول فلاديمير بوتين؟,1
+902,1153,Chinese,弗拉基米尔·普京的身高是多少？,1
+904,1155,Russian,Максимальная глубина Азовского моря.,1
+904,1155,English,The maximum depth of the Sea of Azov.,1
+904,1155,French,La profondeur maximale de la mer d'Azov.,1
+904,1155,German,Die maximale Tiefe des Asowschen Meeres.,1
+904,1155,Hebrew,העומק המרבי של ים אזוב.,1
+904,1155,Arabic,أقصى عمق لبحر آزوف.,1
+904,1155,Chinese,亚速海的最大深度。,1
+905,1156,Russian,Сколько лет Шакире?,0
+905,1156,English,How old is Shakira?,0
+905,1156,French,Quel âge a Shakira ?,0
+905,1156,German,Wie alt ist Shakira?,0
+905,1156,Hebrew,בן כמה שָׁקִירָה?,0
+905,1156,Arabic,كم عمر شاكيرا؟,0
+905,1156,Chinese,莎奇拉多大了？,0
+906,1157,Russian,В каком году Олег Маскаев стал чемпионом мира?,1
+906,1157,English,In what year did Oleg Maskaev become world champion?,1
+906,1157,French,En quelle année Oleg Maskaev est-il devenu champion du monde ?,1
+906,1157,German,In welchem Jahr wurde Oleg Maskaev Weltmeister?,1
+906,1157,Hebrew,באיזו שנה הפך אולג מסקאייב לאלוף העולם?,1
+906,1157,Arabic,في أي سنة أصبح أوليغ ماسكاييف بطل العالم؟,1
+906,1157,Chinese,奥列格·马斯卡耶夫是哪一年成为世界冠军的？,1
+907,1158,Russian,В каком году у власти был Хрущёв?,1
+907,1158,English,In what year was Khrushchev in power?,1
+907,1158,French,En quelle année Khrouchtchev était-il au pouvoir ?,1
+907,1158,German,In welchem Jahr war Chruschtschow an der Macht?,1
+907,1158,Hebrew,בשנה איזו היה חרושצ'וב בשלטון?,1
+907,1158,Arabic,في أي سنة كان خروتشوف في السلطة؟,1
+907,1158,Chinese,赫鲁晓夫在哪一年掌权？,1
+909,1161,Russian,Сколько лет Чаку Норрису?,0
+909,1161,English,How old is Chuck Norris?,0
+909,1161,French,Quel âge a Chuck Norris ?,0
+909,1161,German,Wie alt ist Chuck Norris?,0
+909,1161,Hebrew,בן כמה צ'אק נוריס?,0
+909,1161,Arabic,كم عمر تشاك نوريس؟,0
+909,1161,Chinese,查克·诺里斯多大了？,0
+915,1167,Russian,Когда было восстание Пугачёва?,1
+915,1167,English,When was Pugachev's Rebellion?,1
+915,1167,French,Quand a eu lieu la rébellion de Pougatchev ?,1
+915,1167,German,Wann war der Pugatschow-Aufstand?,1
+915,1167,Hebrew,מתי התרחשה מרד פוגצ'וב?,1
+915,1167,Arabic,متى حدث تمرد بوغاتشيف؟,1
+915,1167,Chinese,普加乔夫起义是什么时候发生的？,1
+919,1172,Russian,Какая столица Грузии?,1
+919,1172,English,What is the capital of Georgia?,1
+919,1172,French,Quelle est la capitale de la Géorgie ?,1
+919,1172,German,Was ist die Hauptstadt von Georgien?,1
+919,1172,Hebrew,מהי בירת גאורגיה?,1
+919,1172,Arabic,ما هي عاصمة جورجيا؟,1
+919,1172,Chinese,格鲁吉亚的首都是什么？,1
+923,1177,Russian,Какой прожиточный минимум в Краснодарском крае?,0
+923,1177,English,What is the subsistence minimum in Krasnodar Krai?,0
+923,1177,French,Quel est le minimum de subsistance dans le kraï de Krasnodar ?,0
+923,1177,German,Wie hoch ist das Existenzminimum in der Region Krasnodar?,0
+923,1177,Hebrew,מהו קיום המינימום בקרסנודר קראי?,0
+923,1177,Arabic,ما هو الحد الأدنى للمعيشة في إقليم كراسنودار؟,0
+923,1177,Chinese,克拉斯诺达尔边疆区的最低生活保障是多少？,0
+925,1179,Russian,Код Грузии,1
+925,1179,English,Georgia code,1
+925,1179,French,code de Géorgie,1
+925,1179,German,Georgia-Code,1
+925,1179,Hebrew,קוד ג'ורג'יה,1
+925,1179,Arabic,قانون جورجيا,1
+925,1179,Chinese,佐治亚州法典,1
+929,1183,Russian,Сколько североамериканских колоний восстали против Великобритании в тысяча семьсот семьдесят шестом году?,1
+929,1183,English,How many North American colonies revolted against Great Britain in 1776?,1
+929,1183,French,Combien de colonies nord-américaines se sont révoltées contre la Grande-Bretagne en 1776 ?,1
+929,1183,German,Wie viele nordamerikanische Kolonien haben 1776 gegen Großbritannien rebelliert?,1
+929,1183,Hebrew,כמה מושבות בצפון אמריקה מרדו נגד בריטניה הגדולה בשנת 1776?,1
+929,1183,Arabic,كم عدد المستعمرات في أمريكا الشمالية التي ثارت ضد بريطانيا العظمى في عام 1776؟,1
+929,1183,Chinese,1776年有多少个北美殖民地反抗了大不列颠？,1
+936,1190,Russian,Какая дата павловской реформы денег?,1
+936,1190,English,What is the date of the Pavlov monetary reform?,1
+936,1190,French,Quelle est la date de la réforme monétaire de Pavlov ?,1
+936,1190,German,Was ist das Datum der Pawlow'schen Währungsreform?,1
+936,1190,Hebrew,מהו התאריך של הרפורמה המוניטרית של פבלוב?,1
+936,1190,Arabic,ما هو تاريخ إصلاح بافلوف النقدي؟,1
+936,1190,Chinese,巴甫洛夫货币改革的日期是什么？,1
+937,1191,Russian,"Скажи, пожалуйста, население в Париже.",0
+937,1191,English,Please tell me the population of Paris.,0
+937,1191,French,Veuillez me dire la population de Paris.,0
+937,1191,German,Bitte sagen Sie mir die Einwohnerzahl von Paris.,0
+937,1191,Hebrew,אנא אמור לי מהי האוכלוסייה של פריז.,0
+937,1191,Arabic,من فضلك أخبرني بعدد سكان باريس.,0
+937,1191,Chinese,请告诉我巴黎的人口。,0
+943,1197,Russian,Когда праздник Ксении Петербургской?,1
+943,1197,English,When is the feast day of Xenia of St. Petersburg?,1
+943,1197,French,Quel est le jour de fête de Xénia de Saint-Pétersbourg ?,1
+943,1197,German,Wann ist der Gedenktag der Xenia von Sankt Petersburg?,1
+943,1197,Hebrew,מתי יום החג של קסניה מסנט פטרסבורג?,1
+943,1197,Arabic,متى يكون يوم عيد كسينيا من سانت بطرسبرغ؟,1
+943,1197,Chinese,圣彼得堡的谢尼娅的纪念日是什么时候？,1
+944,1198,Russian,Какой позывной Юрия Гагарина?,1
+944,1198,English,What was Yuri Gagarin's callsign?,1
+944,1198,French,Quel était l'indicatif d'appel de Youri Gagarine ?,1
+944,1198,German,Was war das Rufzeichen von Juri Gagarin?,1
+944,1198,Hebrew,מה היה אות הקריאה של יורי גגארין?,1
+944,1198,Arabic,ما كان رمز النداء الخاص بِيوري جاجارين؟,1
+944,1198,Chinese,尤里·加加林的呼号是什么？,1
+947,1201,Russian,Кто крестил Русь?,1
+947,1201,English,Who baptized Rus'?,1
+947,1201,French,Qui a baptisé la Rus' ?,1
+947,1201,German,Wer hat die Rus getauft?,1
+947,1201,Hebrew,מי הטביל את רוס'?,1
+947,1201,Arabic,من عمّد الروس؟,1
+947,1201,Chinese,是谁为罗斯受洗的？,1
+949,1203,Russian,Столица Литвы.,1
+949,1203,English,The capital of Lithuania.,1
+949,1203,French,La capitale de la Lituanie.,1
+949,1203,German,Die Hauptstadt von Litauen.,1
+949,1203,Hebrew,בירת ליטא.,1
+949,1203,Arabic,عاصمة ليتوانيا.,1
+949,1203,Chinese,立陶宛的首都。,1
+950,1204,Russian,Когда началась Русско-японская война?,1
+950,1204,English,When did the Russo-Japanese War begin?,1
+950,1204,French,Quand la guerre russo-japonaise a-t-elle commencé ?,1
+950,1204,German,Wann begann der Russisch-Japanische Krieg?,1
+950,1204,Hebrew,מתי פרצה מלחמת רוסיה–יפן?,1
+950,1204,Arabic,متى بدأت الحرب الروسية اليابانية؟,1
+950,1204,Chinese,日俄战争是什么时候开始的？,1
+951,1205,Russian,Год рождения Петра Пащенко.,1
+951,1205,English,Year of birth of Petr Paschenko.,1
+951,1205,French,Année de naissance de Petr Paschenko.,1
+951,1205,German,Geburtsjahr von Petr Paschenko.,1
+951,1205,Hebrew,שנת הלידה של פטר פשצ'נקו.,1
+951,1205,Arabic,سنة ميلاد بطرس باشينكو.,1
+951,1205,Chinese,彼得·帕申科的出生年份。,1
+956,1214,Russian,В каком году было сражение на горе Белая Калитва?,1
+956,1214,English,In what year did the battle on Mount Belaya Kalitva take place?,1
+956,1214,French,En quelle année la bataille du mont Belaya Kalitva a-t-elle eu lieu ?,1
+956,1214,German,In welchem Jahr fand die Schlacht am Berg Belaya Kalitva statt?,1
+956,1214,Hebrew,באיזו שנה התרחשה הקרב על הר בלאיה קליטבה?,1
+956,1214,Arabic,في أي عام وقعت معركة جبل بيلايا كاليتيفا؟,1
+956,1214,Chinese,白亚亚卡利特瓦山之战发生在哪一年？,1
+957,1215,Russian,Столица Камбоджи.,1
+957,1215,English,The capital of Cambodia.,1
+957,1215,French,La capitale du Cambodge.,1
+957,1215,German,Die Hauptstadt von Kambodscha.,1
+957,1215,Hebrew,בירת קמבודיה.,1
+957,1215,Arabic,عاصمة كمبوديا.,1
+957,1215,Chinese,柬埔寨的首都。,1
+958,1216,Russian,"Скажи, диаметр планеты Земля.",1
+958,1216,English,"Tell me, the diameter of the planet Earth.",1
+958,1216,French,"Dis-moi, quel est le diamètre de la planète Terre ?",1
+958,1216,German,"Sag mir, wie groß ist der Durchmesser des Planeten Erde?",1
+958,1216,Hebrew,"תגיד לי, מהו הקוטר של כוכב הלכת כדור הארץ?",1
+958,1216,Arabic,قل لي، ما هو قطر كوكب الأرض؟,1
+958,1216,Chinese,告诉我，地球的直径是多少？,1
+962,1220,Russian,Площадь Северной Америки.,1
+962,1220,English,Area of North America.,1
+962,1220,French,Superficie de l'Amérique du Nord.,1
+962,1220,German,Fläche Nordamerikas.,1
+962,1220,Hebrew,שטח אמריקה הצפונית.,1
+962,1220,Arabic,مساحة أمريكا الشمالية.,1
+962,1220,Chinese,北美的面积。,1
+964,1222,Russian,Две тысячи восемнадцатый год — это год кого?,1
+964,1222,English,The year two thousand eighteen — the year of whom?,1
+964,1222,French,L'année deux mille dix-huit — l'année de qui ?,1
+964,1222,German,Das Jahr zweitausendachtzehn — das Jahr von wem?,1
+964,1222,Hebrew,שנת אלפיים ושמונה עשרה — שנת מי?,1
+964,1222,Arabic,عام ألفين وثمانية عشر — عام من؟,1
+964,1222,Chinese,二零一八年——是谁的一年？,1
+970,1228,Russian,Какая скорость звука в воздухе в километрах в час?,1
+970,1228,English,What is the speed of sound in air in kilometers per hour?,1
+970,1228,French,Quelle est la vitesse du son dans l'air en kilomètres par heure ?,1
+970,1228,German,Wie hoch ist die Schallgeschwindigkeit in Luft in Kilometern pro Stunde?,1
+970,1228,Hebrew,מהי מהירות הקול באוויר בקילומטרים לשעה?,1
+970,1228,Arabic,ما هي سرعة الصوت في الهواء بالكيلومترات في الساعة؟,1
+970,1228,Chinese,空气中声音的速度是多少公里每小时？,1
+972,1230,Russian,Какой мировой рекорд по приседанию?,0
+972,1230,English,What is the world record for squatting?,0
+972,1230,French,Quel est le record du monde de squat ?,0
+972,1230,German,Was ist der Weltrekord im Kniebeugen?,0
+972,1230,Hebrew,מהו שיא העולם בסקוואט?,0
+972,1230,Arabic,ما هو الرقم القياسي العالمي في القرفصاء؟,0
+972,1230,Chinese,深蹲的世界纪录是多少？,0
+973,1231,Russian,А где похоронен Иван Грозный?,1
+973,1231,English,And where is Ivan the Terrible buried?,1
+973,1231,French,Et où est enterré Ivan le Terrible ?,1
+973,1231,German,Und wo ist Iwan der Schreckliche begraben?,1
+973,1231,Hebrew,ואיפה נקבר איוואן האיום?,1
+973,1231,Arabic,وأين دُفن إيفان الرهيب؟,1
+973,1231,Chinese,伊凡雷帝被埋葬在哪里？,1
+980,1239,Russian,"Мария Аронова, год рождения.",1
+980,1239,English,"Maria Aronova, year of birth.",1
+980,1239,French,"Maria Aronova, année de naissance.",1
+980,1239,German,"Maria Aronova, Geburtsjahr.",1
+980,1239,Hebrew,"מריה ארונובה, שנת לידה.",1
+980,1239,Arabic,ماريا أرونوفا، سنة الميلاد.,1
+980,1239,Chinese,玛丽亚·阿罗诺娃，出生年份。,1
+981,1240,Russian,Калькутта — город какой страны?,1
+981,1240,English,Kolkata is a city in which country?,1
+981,1240,French,Kolkata est une ville dans quel pays ?,1
+981,1240,German,In welchem Land liegt die Stadt Kolkata?,1
+981,1240,Hebrew,קולקטה היא עיר באיזו מדינה?,1
+981,1240,Arabic,كولكاتا هي مدينة في أي دولة؟,1
+981,1240,Chinese,加尔各答是哪个国家的城市？,1
+987,1246,Russian,Сколько лет телеканалу ТНТ?,0
+987,1246,English,How old is the TNT TV channel?,0
+987,1246,French,Quel âge a la chaîne de télévision TNT ?,0
+987,1246,German,Wie alt ist der Fernsehsender TNT?,0
+987,1246,Hebrew,בן כמה ערוץ הטלוויזיה TNT?,0
+987,1246,Arabic,كم عمر قناة تي إن تي التلفزيونية؟,0
+987,1246,Chinese,TNT电视频道有多大年纪了？,0
+988,1247,Russian,Когда Верховный Совет Узбекской ССР принял решение о проведении референдума государственной независимости Узбекистана.,1
+988,1247,English,When did the Supreme Soviet of the Uzbek SSR decide to hold a referendum on the state independence of Uzbekistan?,1
+988,1247,French,Quand le Soviet suprême de la RSS d'Ouzbékistan a-t-il décidé d'organiser un référendum sur l'indépendance de l'Ouzbékistan ?,1
+988,1247,German,"Wann beschloss der Oberste Sowjet der Usbekischen SSR, ein Referendum über die staatliche Unabhängigkeit Usbekistans abzuhalten?",1
+988,1247,Hebrew,מתי החליט הסובייט העליון של הרפובליקה הסובייטית הסוציאליסטית של אוזבקיסטן לקיים משאל עם על עצמאות המדינה של אוזבקיסטן?,1
+988,1247,Arabic,متى قرر المجلس الأعلى السوفيتي لجمهورية أوزبكستان السوفيتية الاشتراكية إجراء استفتاء حول استقلال أوزبكستان؟,1
+988,1247,Chinese,乌兹别克苏维埃社会主义共和国最高苏维埃何时决定就乌兹别克斯坦国家独立举行公投？,1
+989,1248,Russian,Столица Латвии.,1
+989,1248,English,The capital of Latvia.,1
+989,1248,French,La capitale de la Lettonie.,1
+989,1248,German,Die Hauptstadt von Lettland.,1
+989,1248,Hebrew,עיר הבירה של לטביה.,1
+989,1248,Arabic,عاصمة لاتفيا.,1
+989,1248,Chinese,拉脱维亚的首都。,1
+990,1249,Russian,А где находилась Троя?,1
+990,1249,English,And where was Troy located?,1
+990,1249,French,Et où se trouvait Troie ?,1
+990,1249,German,Und wo lag Troja?,1
+990,1249,Hebrew,ואיפה הייתה טרויה ממוקמת?,1
+990,1249,Arabic,وأين كانت تقع طروادة؟,1
+990,1249,Chinese,特洛伊城位于哪里？,1
+991,1250,Russian,"Михаил Круг, дата смерти.",1
+991,1250,English,"Mikhail Krug, date of death.",1
+991,1250,French,"Mikhaïl Krug, date de décès.",1
+991,1250,German,"Mikhail Krug, Sterbedatum.",1
+991,1250,Hebrew,"מיכאיל קרוג, תאריך פטירה.",1
+991,1250,Arabic,ميخائيل كروغ، تاريخ الوفاة.,1
+991,1250,Chinese,米哈伊尔·克鲁格，去世日期。,1
+992,1251,Russian,Что находится под номером восемь в таблице Менделеева?,1
+992,1251,English,What is number eight in the periodic table?,1
+992,1251,French,Quel est l'élément numéro huit dans le tableau périodique ?,1
+992,1251,German,Welches Element steht an achter Stelle im Periodensystem?,1
+992,1251,Hebrew,מהו היסוד מספר שמונה בטבלה המחזורית?,1
+992,1251,Arabic,ما هو العنصر رقم ثمانية في الجدول الدوري؟,1
+992,1251,Chinese,元素周期表中的第八号元素是什么？,1
+993,1252,Russian,"Скажи, какого числа Вознесение Господне?",0
+993,1252,English,"Tell me, on what date is the Ascension of the Lord?",0
+993,1252,French,"Dis-moi, à quelle date a lieu l'Ascension du Seigneur ?",0
+993,1252,German,"Sag mir, an welchem Datum ist die Himmelfahrt des Herrn?",0
+993,1252,Hebrew,"תגיד לי, בתאריך מתקיימת עלייתו של האדון?",0
+993,1252,Arabic,أخبرني، في أي تاريخ يكون صعود الرب؟,0
+993,1252,Chinese,请告诉我，主的升天是在什么日期？,0
+995,1254,Russian,Какая битва была в 1812 году?,1
+995,1254,English,What battle took place in 1812?,1
+995,1254,French,Quelle bataille a eu lieu en 1812 ?,1
+995,1254,German,Welche Schlacht fand im Jahr 1812 statt?,1
+995,1254,Hebrew,איזו קרב התרחש בשנת 1812?,1
+995,1254,Arabic,ما هي المعركة التي وقعت في عام 1812؟,1
+995,1254,Chinese,1812年发生了哪场战役？,1
+996,1255,Russian,Дата Куликовской битвы.,1
+996,1255,English,Date of the Battle of Kulikovo.,1
+996,1255,French,Date de la bataille de Koulikovo.,1
+996,1255,German,Datum der Schlacht von Kulikowo.,1
+996,1255,Hebrew,תאריך קרב קוליקובו.,1
+996,1255,Arabic,تاريخ معركة كوليكوفو.,1
+996,1255,Chinese,库利科沃战役的日期。,1
+998,1258,Russian,Когда умер Юрий Гагарин?,1
+998,1258,English,When did Yuri Gagarin die?,1
+998,1258,French,Quand Yuri Gagarine est-il mort ?,1
+998,1258,German,Wann ist Juri Gagarin gestorben?,1
+998,1258,Hebrew,מתי יורי גגארין נפטר?,1
+998,1258,Arabic,متى توفي يوري جاجارين؟,1
+998,1258,Chinese,尤里·加加林是什么时候去世的？,1
+1000,1260,Russian,Сколько население города Екатеринбург?,0
+1000,1260,English,What is the population of the city of Yekaterinburg?,0
+1000,1260,French,Quelle est la population de la ville d'Iekaterinbourg ?,0
+1000,1260,German,Wie hoch ist die Einwohnerzahl der Stadt Jekaterinburg?,0
+1000,1260,Hebrew,מהו מספר התושבים בעיר יקטרינבורג?,0
+1000,1260,Arabic,ما هو عدد سكان مدينة يكاترينبورغ؟,0
+1000,1260,Chinese,叶卡捷琳堡市的人口是多少？,0
+1001,1261,Russian,Какова площадь Китая?,1
+1001,1261,English,What is the area of China?,1
+1001,1261,French,Quelle est la superficie de la Chine ?,1
+1001,1261,German,Wie groß ist die Fläche Chinas?,1
+1001,1261,Hebrew,מהי שטחה של סין?,1
+1001,1261,Arabic,ما هي مساحة الصين؟,1
+1001,1261,Chinese,中国的面积是多少？,1
+1004,1264,Russian,Какая температура плавления алюминия?,1
+1004,1264,English,What is the melting point of aluminum?,1
+1004,1264,French,Quel est le point de fusion de l'aluminium ?,1
+1004,1264,German,Was ist der Schmelzpunkt von Aluminium?,1
+1004,1264,Hebrew,מהי נקודת ההתכה של אלומיניום?,1
+1004,1264,Arabic,ما هي درجة انصهار الألمنيوم؟,1
+1004,1264,Chinese,铝的熔点是多少？,1
+1006,1266,Russian,Сколько дней в зиме?,1
+1006,1266,English,How many days are there in winter?,1
+1006,1266,French,Combien de jours y a-t-il en hiver ?,1
+1006,1266,German,Wie viele Tage gibt es im Winter?,1
+1006,1266,Hebrew,כמה ימים יש בחורף?,1
+1006,1266,Arabic,كم عدد الأيام في فصل الشتاء؟,1
+1006,1266,Chinese,冬天有多少天？,1
+1012,1273,Russian,Сколько в Кургане проживает человек?,0
+1012,1273,English,How many people live in Kurgan?,0
+1012,1273,French,Combien de personnes vivent à Kurgan ?,0
+1012,1273,German,Wie viele Menschen leben in Kurgan?,0
+1012,1273,Hebrew,כמה אנשים גרים בקורגן?,0
+1012,1273,Arabic,كم عدد الأشخاص الذين يعيشون في كورغان؟,0
+1012,1273,Chinese,库尔干有多少人居住？,0
+1013,1274,Russian,"Полное имя писателя, который написал «Матрёнин двор».",1
+1013,1274,English,The full name of the writer who wrote 'Matryona's Home'.,1
+1013,1274,French,Le nom complet de l'écrivain qui a écrit 'La Maison de Matryona'.,1
+1013,1274,German,"Der vollständige Name des Schriftstellers, der 'Matryonas Zuhause' geschrieben hat.",1
+1013,1274,Hebrew,השם המלא של הסופר שכתב את 'ביתה של מטריונה'.,1
+1013,1274,Arabic,الاسم الكامل للكاتب الذي كتب 'منزل ماتريونا'.,1
+1013,1274,Chinese,写《玛特廖娜的家》的作家的全名。,1
+1014,1275,Russian,В каком году началась Вторая чеченская война?,1
+1014,1275,English,In what year did the Second Chechen War begin?,1
+1014,1275,French,En quelle année la deuxième guerre de Tchétchénie a-t-elle commencé ?,1
+1014,1275,German,In welchem Jahr begann der Zweite Tschetschenienkrieg?,1
+1014,1275,Hebrew,באיזו שנה החלה מלחמת צ'צ'ניה השנייה?,1
+1014,1275,Arabic,في أي عام بدأت الحرب الشيشانية الثانية؟,1
+1014,1275,Chinese,第二次车臣战争是在哪一年开始的？,1
+1016,1277,Russian,Когда родился Валерий Лобановский?,1
+1016,1277,English,When was Valeriy Lobanovskyi born?,1
+1016,1277,French,Quand Valeriy Lobanovskyi est-il né ?,1
+1016,1277,German,Wann wurde Valeriy Lobanovskyi geboren?,1
+1016,1277,Hebrew,מתי ולריי לובנובסקי נולד?,1
+1016,1277,Arabic,متى وُلد فاليري لوبانوفسكي؟,1
+1016,1277,Chinese,瓦列里·洛巴诺夫斯基是什么时候出生的？,1
+1022,1283,Russian,В каком году убили Кеннеди?,1
+1022,1283,English,In what year was Kennedy killed?,1
+1022,1283,French,En quelle année Kennedy a-t-il été tué ?,1
+1022,1283,German,In welchem Jahr wurde Kennedy getötet?,1
+1022,1283,Hebrew,בשנה באיזה נרצח קנדי?,1
+1022,1283,Arabic,في أي عام قُتل كينيدي؟,1
+1022,1283,Chinese,肯尼迪是哪一年被杀的？,1
+1024,1285,Russian,Кто написал свадебный марш?,1
+1024,1285,English,Who composed the Wedding March?,1
+1024,1285,French,Qui a composé la Marche nuptiale ?,1
+1024,1285,German,Wer hat den Hochzeitsmarsch komponiert?,1
+1024,1285,Hebrew,מי הלחין את מרש החתונה?,1
+1024,1285,Arabic,من ألّف موسيقى زفاف؟,1
+1024,1285,Chinese,谁作曲了《婚礼进行曲》？,1
+1027,1288,Russian,Кто текущий президент Таиланда?,0
+1027,1288,English,Who is the current president of Thailand?,0
+1027,1288,French,Qui est l'actuel président de la Thaïlande ?,0
+1027,1288,German,Wer ist der derzeitige Präsident von Thailand?,0
+1027,1288,Hebrew,מי הנשיא הנוכחי של תאילנד?,0
+1027,1288,Arabic,من هو الرئيس الحالي لتايلاند؟,0
+1027,1288,Chinese,泰国现任总统是谁？,0
+1028,1289,Russian,"Президент Северной Кореи, имя.",0
+1028,1289,English,"President of North Korea, name.",0
+1028,1289,French,"Président de la Corée du Nord, nom.",0
+1028,1289,German,"Präsident von Nordkorea, Name.",0
+1028,1289,Hebrew,"נשיא קוריאה הצפונית, שם.",0
+1028,1289,Arabic,رئيس كوريا الشمالية، الاسم.,0
+1028,1289,Chinese,朝鲜总统，姓名。,0
+1031,1292,Russian,Самая большая страна в Европе по площади.,1
+1031,1292,English,The largest country in Europe by area.,1
+1031,1292,French,Le plus grand pays d'Europe par superficie.,1
+1031,1292,German,Das flächenmäßig größte Land Europas.,1
+1031,1292,Hebrew,המדינה הגדולה ביותר באירופה לפי שטח.,1
+1031,1292,Arabic,أكبر دولة في أوروبا من حيث المساحة.,1
+1031,1292,Chinese,欧洲面积最大的国家。,1
+1034,1295,Russian,Сколько лет футболисту Франку Рибери?,0
+1034,1295,English,How old is the footballer Franck Ribéry?,0
+1034,1295,French,Quel âge a le footballeur Franck Ribéry ?,0
+1034,1295,German,Wie alt ist der Fußballspieler Franck Ribéry?,0
+1034,1295,Hebrew,בן כמה שחקן הכדורגל פרנק ריברי?,0
+1034,1295,Arabic,كم عمر لاعب كرة القدم فرانك ريبيري؟,0
+1034,1295,Chinese,足球运动员弗兰克·里贝里多大了？,0
+1036,1297,Russian,Сколько лет Марку Богатыреву?,0
+1036,1297,English,How old is Mark Bogatyrev?,0
+1036,1297,French,Quel âge a Mark Bogatyrev ?,0
+1036,1297,German,Wie alt ist Mark Bogatyrev?,0
+1036,1297,Hebrew,בן כמה מארק בוגטירב?,0
+1036,1297,Arabic,كم عمر مارك بوغاتيريف؟,0
+1036,1297,Chinese,马克·博加季列夫多大了？,0
+1040,1302,Russian,Сколько лет Тони Хоуку?,0
+1040,1302,English,How old is Tony Hawk?,0
+1040,1302,French,Quel âge a Tony Hawk ?,0
+1040,1302,German,Wie alt ist Tony Hawk?,0
+1040,1302,Hebrew,בן כמה טוני הוק?,0
+1040,1302,Arabic,كم عمر توني هوك؟,0
+1040,1302,Chinese,托尼·霍克今年多大了？,0
+1041,1303,Russian,Сколько длина Марианской впадины?,1
+1041,1303,English,What is the length of the Mariana Trench?,1
+1041,1303,French,Quelle est la longueur de la fosse des Mariannes ?,1
+1041,1303,German,Wie lang ist der Marianengraben?,1
+1041,1303,Hebrew,מהו האורך של תעלת מריאנה?,1
+1041,1303,Arabic,ما هو طول خندق ماريانا؟,1
+1041,1303,Chinese,马里亚纳海沟有多长？,1
+1046,1309,Russian,Какой рост был у Наполеона?,1
+1046,1309,English,What was Napoleon's height?,1
+1046,1309,French,Quelle était la taille de Napoléon ?,1
+1046,1309,German,Wie groß war Napoleon?,1
+1046,1309,Hebrew,מה היה הגובה של נפוליאון?,1
+1046,1309,Arabic,ما كان طول نابليون؟,1
+1046,1309,Chinese,拿破仑的身高是多少？,1
+1047,1310,Russian,Когда родился Александр Абдулов?,1
+1047,1310,English,When was Aleksandr Abdulov born?,1
+1047,1310,French,Quand Aleksandr Abdulov est-il né ?,1
+1047,1310,German,Wann wurde Aleksandr Abdulov geboren?,1
+1047,1310,Hebrew,מתי נולד אלכסנדר אבדולוב?,1
+1047,1310,Arabic,متى وُلِد ألكسندر عبدولوف؟,1
+1047,1310,Chinese,亚历山大·阿布杜洛夫是什么时候出生的？,1
+1062,1328,Russian,Кто был отец Ксении Собчак?,1
+1062,1328,English,Who was Ksenia Sobchak's father?,1
+1062,1328,French,Qui était le père de Ksenia Sobchak ?,1
+1062,1328,German,Wer war Ksenia Sobchaks Vater?,1
+1062,1328,Hebrew,מי היה אביה של קסניה סובצ'ק?,1
+1062,1328,Arabic,من كان والد كسينيا سوبتشاك؟,1
+1062,1328,Chinese,克谢尼娅·索布恰克的父亲是谁？,1
+1063,1329,Russian,На каком полушарии находится Россия?,1
+1063,1329,English,In which hemisphere is Russia located?,1
+1063,1329,French,Dans quel hémisphère se trouve la Russie ?,1
+1063,1329,German,In welcher Hemisphäre liegt Russland?,1
+1063,1329,Hebrew,באיזה חצי כדור נמצאת רוסיה?,1
+1063,1329,Arabic,في أي نصف كرة تقع روسيا؟,1
+1063,1329,Chinese,俄罗斯位于哪个半球？,1
+1065,1331,Russian,Сколько лет прошло со Дня Победы?,0
+1065,1331,English,How many years have passed since Victory Day?,0
+1065,1331,French,Combien d'années se sont écoulées depuis le Jour de la Victoire ?,0
+1065,1331,German,Wie viele Jahre sind seit dem Tag des Sieges vergangen?,0
+1065,1331,Hebrew,כמה שנים עברו מאז יום הניצחון?,0
+1065,1331,Arabic,كم عدد السنوات التي مرت منذ يوم النصر؟,0
+1065,1331,Chinese,自胜利日以来已经过去了多少年？,0
+1070,1336,Russian,"Стас Пьеха, какой у него рост?",1
+1070,1336,English,"Stas Piekha, what is his height?",1
+1070,1336,French,"Stas Piekha, quelle est sa taille ?",1
+1070,1336,German,"Stas Piekha, wie groß ist er?",1
+1070,1336,Hebrew,"סטאס פייחה, מה הגובה שלו?",1
+1070,1336,Arabic,ستاس بييخا، ما هو طوله؟,1
+1070,1336,Chinese,斯塔斯·皮耶哈，他的身高是多少？,1
+1072,1338,Russian,Сколько в шестнадцати битах байтов?,1
+1072,1338,English,How many bytes are in sixteen bits?,1
+1072,1338,French,Combien d'octets y a-t-il dans seize bits ?,1
+1072,1338,German,Wie viele Bytes sind in sechzehn Bits?,1
+1072,1338,Hebrew,כמה בתים יש בשישה עשר ביטים?,1
+1072,1338,Arabic,كم عدد البايتات في ستة عشر بتًا؟,1
+1072,1338,Chinese,十六位有多少字节？,1
+1074,1340,Russian,Сколько лет винокуру?,0
+1074,1340,English,How old is the distiller?,0
+1074,1340,French,Quel âge a le distillateur ?,0
+1074,1340,German,Wie alt ist der Destillateur?,0
+1074,1340,Hebrew,בן כמה המזקק?,0
+1074,1340,Arabic,كم عمر المقطِّر؟,0
+1074,1340,Chinese,蒸馏师多大年纪？,0
+1076,1342,Russian,Сколько лет Шахруху Хану?,0
+1076,1342,English,How old is Shah Rukh Khan?,0
+1076,1342,French,Quel âge a Shah Rukh Khan ?,0
+1076,1342,German,Wie alt ist Shah Rukh Khan?,0
+1076,1342,Hebrew,בן כמה שאה רוק חאן?,0
+1076,1342,Arabic,كم عمر شاروخان؟,0
+1076,1342,Chinese,沙鲁克·汗多大了？,0
+1077,1343,Russian,Столица Северной Кореи.,1
+1077,1343,English,The capital of North Korea.,1
+1077,1343,French,La capitale de la Corée du Nord.,1
+1077,1343,German,Die Hauptstadt von Nordkorea.,1
+1077,1343,Hebrew,עיר הבירה של קוריאה הצפונית.,1
+1077,1343,Arabic,عاصمة كوريا الشمالية.,1
+1077,1343,Chinese,朝鲜的首都。,1
+1078,1344,Russian,Сколько миллиардеров было в двухтысячном году в России?,1
+1078,1344,English,How many billionaires were there in Russia in the year 2000?,1
+1078,1344,French,Combien de milliardaires y avait-il en Russie en l'an 2000 ?,1
+1078,1344,German,Wie viele Milliardäre gab es im Jahr 2000 in Russland?,1
+1078,1344,Hebrew,כמה מיליארדרים היו ברוסיה בשנת 2000?,1
+1078,1344,Arabic,كم عدد المليارديرات الذين كانوا في روسيا في عام 2000؟,1
+1078,1344,Chinese,2000年俄罗斯有多少位亿万富翁？,1
+1079,1345,Russian,Начало войны в Афгане.,1
+1079,1345,English,The beginning of the war in Afghanistan.,1
+1079,1345,French,Le début de la guerre en Afghanistan.,1
+1079,1345,German,Der Beginn des Krieges in Afghanistan.,1
+1079,1345,Hebrew,תחילת המלחמה באפגניסטן.,1
+1079,1345,Arabic,بداية الحرب في أفغانستان.,1
+1079,1345,Chinese,阿富汗战争的开始。,1
+1081,1347,Russian,Какая глубина у Москвы-реки?,1
+1081,1347,English,What is the depth of the Moskva River?,1
+1081,1347,French,Quelle est la profondeur de la rivière Moskva ?,1
+1081,1347,German,Wie tief ist der Fluss Moskwa?,1
+1081,1347,Hebrew,מהו עומקה של נהר מוסקבה?,1
+1081,1347,Arabic,ما هو عمق نهر موسكفا؟,1
+1081,1347,Chinese,莫斯科河有多深？,1
+1082,1348,Russian,Сколько лет Роналдо?,0
+1082,1348,English,How old is Ronaldo?,0
+1082,1348,French,Quel âge a Ronaldo ?,0
+1082,1348,German,Wie alt ist Ronaldo?,0
+1082,1348,Hebrew,בן כמה רונאלדו?,0
+1082,1348,Arabic,كم عمر رونالدو؟,0
+1082,1348,Chinese,罗纳尔多多大了？,0
+1087,1353,Russian,Сколько официальных языков в ЮАР?,1
+1087,1353,English,How many official languages are there in South Africa?,1
+1087,1353,French,Combien de langues officielles y a-t-il en Afrique du Sud ?,1
+1087,1353,German,Wie viele Amtssprachen gibt es in Südafrika?,1
+1087,1353,Hebrew,כמה שפות רשמיות יש בדרום אפריקה?,1
+1087,1353,Arabic,كم عدد اللغات الرسمية في جنوب أفريقيا؟,1
+1087,1353,Chinese,南非有多少种官方语言？,1
+1088,1354,Russian,"Кто написал ""Мэри Поппинс""?",1
+1088,1354,English,Who wrote 'Mary Poppins'?,1
+1088,1354,French,Qui a écrit 'Mary Poppins' ?,1
+1088,1354,German,Wer hat 'Mary Poppins' geschrieben?,1
+1088,1354,Hebrew,מי כתב את 'מרי פופינס'?,1
+1088,1354,Arabic,من كتب 'ماري بوبينز'؟,1
+1088,1354,Chinese,谁写了《玛丽·波平斯》？,1
+1090,1356,Russian,Сколько зубов у кроликов?,1
+1090,1356,English,How many teeth do rabbits have?,1
+1090,1356,French,Combien de dents les lapins ont-ils ?,1
+1090,1356,German,Wie viele Zähne haben Kaninchen?,1
+1090,1356,Hebrew,כמה שיניים יש לארנבים?,1
+1090,1356,Arabic,كم عدد أسنان الأرانب؟,1
+1090,1356,Chinese,兔子有多少颗牙齿？,1
+1091,1357,Russian,Сколько жителей в Узбекистане?,0
+1091,1357,English,What is the population of Uzbekistan?,0
+1091,1357,French,Quelle est la population de l'Ouzbékistan ?,0
+1091,1357,German,Wie hoch ist die Bevölkerung von Usbekistan?,0
+1091,1357,Hebrew,מהו מספר האוכלוסייה של אוזבקיסטן?,0
+1091,1357,Arabic,ما هو عدد سكان أوزبكستان؟,0
+1091,1357,Chinese,乌兹别克斯坦的人口是多少？,0
+1092,1358,Russian,Возраст Юлии Меньшовой.,0
+1092,1358,English,Yuliya Menshova's age.,0
+1092,1358,French,L'âge de Yuliya Menshova.,0
+1092,1358,German,Das Alter von Yuliya Menshova.,0
+1092,1358,Hebrew,גילה של יוליה מנשובה.,0
+1092,1358,Arabic,عمر يوليا مينشوفا.,0
+1092,1358,Chinese,尤利娅·门绍娃的年龄。,0
+1096,1362,Russian,Сколько лет Ирине Винер?,0
+1096,1362,English,How old is Irina Viner?,0
+1096,1362,French,Quel âge a Irina Viner ?,0
+1096,1362,German,Wie alt ist Irina Viner?,0
+1096,1362,Hebrew,בן כמה אירינה וינר?,0
+1096,1362,Arabic,كم عمر إيرينا فينر؟,0
+1096,1362,Chinese,伊琳娜·维纳多大了？,0
+1100,1366,Russian,Какая самая высокая точка Карпат?,1
+1100,1366,English,What is the highest point of the Carpathians?,1
+1100,1366,French,Quel est le point culminant des Carpates ?,1
+1100,1366,German,Was ist der höchste Punkt der Karpaten?,1
+1100,1366,Hebrew,מהי הנקודה הגבוהה ביותר בקרפטים?,1
+1100,1366,Arabic,ما هي أعلى نقطة في جبال الكاربات؟,1
+1100,1366,Chinese,喀尔巴阡山脉的最高点是什么？,1
+1104,1370,Russian,Сколько в человеке крови?,1
+1104,1370,English,How much blood is there in a human?,1
+1104,1370,French,Quelle est la quantité de sang dans un être humain ?,1
+1104,1370,German,Wie viel Blut hat ein Mensch?,1
+1104,1370,Hebrew,כמה דם יש בגוף האדם?,1
+1104,1370,Arabic,كمية الدم الموجودة في جسم الإنسان؟,1
+1104,1370,Chinese,人体内有多少血液？,1
+1105,1371,Russian,Кто написал «Волк в шкуре поросенка»?,1
+1105,1371,English,Who wrote 'The Wolf in Piglet's Clothing'?,1
+1105,1371,French,Qui a écrit 'Le loup dans les habits de Porcelet' ?,1
+1105,1371,German,Wer hat 'Der Wolf im Ferkelpelz' geschrieben?,1
+1105,1371,Hebrew,מי כתב את 'הזאב בבגדיו של חזירון'?,1
+1105,1371,Arabic,من كتب 'الذئب في ملابس الخنزير الصغير'؟,1
+1105,1371,Chinese,谁写了《穿着小猪衣服的狼》？,1
+1107,1373,Russian,Возраст Леры Кудрявцевой.,0
+1107,1373,English,Lera Kudryavtseva's age.,0
+1107,1373,French,L'âge de Lera Kudryavtseva.,0
+1107,1373,German,Das Alter von Lera Kudryavtseva.,0
+1107,1373,Hebrew,גילה של לֵרָה קוּדריַבְצֵבָה.,0
+1107,1373,Arabic,عمر ليرا كودريافتسيفا.,0
+1107,1373,Chinese,莱拉·库德里亚夫采娃的年龄。,0
+1110,1377,Russian,Что такое Луна?,1
+1110,1377,English,What is the Moon?,1
+1110,1377,French,Qu'est-ce que la Lune ?,1
+1110,1377,German,Was ist der Mond?,1
+1110,1377,Hebrew,מהו הירח?,1
+1110,1377,Arabic,ما هو القمر؟,1
+1110,1377,Chinese,月亮是什么？,1
+1111,1378,Russian,Какие года блокады Ленинграда?,1
+1111,1378,English,What were the years of the Siege of Leningrad?,1
+1111,1378,French,Quelles ont été les années du siège de Leningrad ?,1
+1111,1378,German,In welchen Jahren fand die Belagerung von Leningrad statt?,1
+1111,1378,Hebrew,באילו שנים התרחש המצור על לנינגרד?,1
+1111,1378,Arabic,ما هي السنوات التي حدث فيها حصار لينينغراد؟,1
+1111,1378,Chinese,列宁格勒围困发生在哪些年份？,1
+1112,1379,Russian,В каком году родился пророк Исаия?,1
+1112,1379,English,In what year was the prophet Isaiah born?,1
+1112,1379,French,En quelle année le prophète Isaïe est-il né ?,1
+1112,1379,German,In welchem Jahr wurde der Prophet Jesaja geboren?,1
+1112,1379,Hebrew,באיזו שנה נולד הנביא ישעיהו?,1
+1112,1379,Arabic,في أي سنة وُلد النبي إشعياء؟,1
+1112,1379,Chinese,先知以赛亚出生于哪一年？,1
+1114,1381,Russian,К какому царству относятся медузы?,1
+1114,1381,English,To which kingdom do jellyfish belong?,1
+1114,1381,French,À quel règne appartiennent les méduses ?,1
+1114,1381,German,Zu welchem Reich gehören Quallen?,1
+1114,1381,Hebrew,לאיזה ממלכה שייכות המדוזות?,1
+1114,1381,Arabic,إلى أي مملكة تنتمي قناديل البحر؟,1
+1114,1381,Chinese,水母属于哪个界？,1
+1120,1387,Russian,Какой рекорд по подтягиваниям?,0
+1120,1387,English,What is the record for pull-ups?,0
+1120,1387,French,Quel est le record de tractions ?,0
+1120,1387,German,Was ist der Rekord für Klimmzüge?,0
+1120,1387,Hebrew,מהו השיא למתח?,0
+1120,1387,Arabic,ما هو الرقم القياسي لتمارين العقلة؟,0
+1120,1387,Chinese,引体向上的纪录是多少？,0
+1122,1389,Russian,Возраст Натальи Орейро.,0
+1122,1389,English,Natalia Oreiro's age.,0
+1122,1389,French,L'âge de Natalia Oreiro.,0
+1122,1389,German,Das Alter von Natalia Oreiro.,0
+1122,1389,Hebrew,גילה של נטליה אוריירו.,0
+1122,1389,Arabic,عمر ناتاليا أوريرو.,0
+1122,1389,Chinese,娜塔莉娅·奥雷罗的年龄。,0
+1123,1390,Russian,Столица Кении.,1
+1123,1390,English,The capital of Kenya.,1
+1123,1390,French,La capitale du Kenya.,1
+1123,1390,German,Die Hauptstadt von Kenia.,1
+1123,1390,Hebrew,בירת קניה.,1
+1123,1390,Arabic,عاصمة كينيا.,1
+1123,1390,Chinese,肯尼亚的首都。,1
+1125,1392,Russian,В каком году затонула подводная лодка «Курск»?,1
+1125,1392,English,In what year did the submarine 'Kursk' sink?,1
+1125,1392,French,En quelle année le sous-marin 'Koursk' a-t-il coulé ?,1
+1125,1392,German,In welchem Jahr sank das U-Boot 'Kursk'?,1
+1125,1392,Hebrew,באיזו שנה טבעה הצוללת 'קורסק'?,1
+1125,1392,Arabic,في أي عام غرقت الغواصة 'كورسك'؟,1
+1125,1392,Chinese,‘库尔斯克’号潜艇是在哪一年沉没的？,1
+1128,1396,Russian,Автор сказки «Буратино»,1
+1128,1396,English,The author of the fairy tale 'Buratino',1
+1128,1396,French,L'auteur du conte de fées 'Buratino',1
+1128,1396,German,Der Autor des Märchens 'Buratino',1
+1128,1396,Hebrew,מחבר האגדה 'בוראטינו',1
+1128,1396,Arabic,مؤلف الحكاية الخرافية 'بوراتينو',1
+1128,1396,Chinese,《布拉提诺》童话的作者,1
+1130,1398,Russian,Сколько ударов сердца в минуту у колибри?,1
+1130,1398,English,How many heartbeats per minute does a hummingbird have?,1
+1130,1398,French,Combien de battements de cœur par minute un colibri a-t-il ?,1
+1130,1398,German,Wie viele Herzschläge pro Minute hat ein Kolibri?,1
+1130,1398,Hebrew,כמה פעימות לב בדקה יש לצופית?,1
+1130,1398,Arabic,كم عدد دقات قلب طائر الطنان في الدقيقة؟,1
+1130,1398,Chinese,蜂鸟每分钟有多少次心跳？,1
+1131,1399,Russian,Дата начала и окончания войны в Ираке.,1
+1131,1399,English,The start and end dates of the Iraq War.,1
+1131,1399,French,Les dates de début et de fin de la guerre d'Irak.,1
+1131,1399,German,Die Anfangs- und Enddaten des Irakkriegs.,1
+1131,1399,Hebrew,תאריכי ההתחלה והסיום של מלחמת עיראק.,1
+1131,1399,Arabic,تواريخ بداية ونهاية حرب العراق.,1
+1131,1399,Chinese,伊拉克战争的开始和结束日期。,1
+1135,1403,Russian,Годы жизни Ницше.,1
+1135,1403,English,Years of Nietzsche's life.,1
+1135,1403,French,Années de la vie de Nietzsche.,1
+1135,1403,German,Jahre von Nietzsches Leben.,1
+1135,1403,Hebrew,שנות חייו של ניטשה.,1
+1135,1403,Arabic,سنوات حياة نيتشه.,1
+1135,1403,Chinese,尼采的生平年份。,1
+1140,1408,Russian,Какое самое большое число в математике?,1
+1140,1408,English,What is the largest number in mathematics?,1
+1140,1408,French,Quel est le plus grand nombre en mathématiques ?,1
+1140,1408,German,Was ist die größte Zahl in der Mathematik?,1
+1140,1408,Hebrew,מהו המספר הגדול ביותר במתמטיקה?,1
+1140,1408,Arabic,ما هو أكبر عدد في الرياضيات؟,1
+1140,1408,Chinese,数学中最大的数字是什么？,1
+1141,1409,Russian,Сколько сейчас лет Стиву Джобсу?,0
+1141,1409,English,How old is Steve Jobs now?,0
+1141,1409,French,Quel âge a Steve Jobs maintenant ?,0
+1141,1409,German,Wie alt ist Steve Jobs jetzt?,0
+1141,1409,Hebrew,בן כמה סטיב ג'ובס עכשיו?,0
+1141,1409,Arabic,كم عمر ستيف جوبز الآن؟,0
+1141,1409,Chinese,史蒂夫·乔布斯现在多大了？,0
+1145,1413,Russian,Как обозначается кислород в таблице Менделеева?,1
+1145,1413,English,How is oxygen denoted in the Mendeleev table?,1
+1145,1413,French,Comment l'oxygène est-il noté dans le tableau de Mendeleïev ?,1
+1145,1413,German,Wie wird Sauerstoff im Periodensystem von Mendelejew bezeichnet?,1
+1145,1413,Hebrew,כיצד מסומן חמצן בטבלת מנדלייב?,1
+1145,1413,Arabic,كيف يُرمز للأكسجين في جدول مندليف؟,1
+1145,1413,Chinese,氧在门捷列夫表中是如何表示的？,1
+1147,1415,Russian,Сколько лет Нюше?,0
+1147,1415,English,How old is Nyusha?,0
+1147,1415,French,Quel âge a Nyusha ?,0
+1147,1415,German,Wie alt ist Nyusha?,0
+1147,1415,Hebrew,בן כמה ניושה?,0
+1147,1415,Arabic,كم عمر نيشا؟,0
+1147,1415,Chinese,Nyusha多大了？,0
+1148,1416,Russian,Сколько лет дочери Валерии?,0
+1148,1416,English,How old is Valeria's daughter?,0
+1148,1416,French,Quel âge a la fille de Valeria ?,0
+1148,1416,German,Wie alt ist Valerias Tochter?,0
+1148,1416,Hebrew,בת כמה הבת של ולריה?,0
+1148,1416,Arabic,كم عمر ابنة فاليريا؟,0
+1148,1416,Chinese,瓦莱丽娅的女儿几岁了？,0
+1158,1426,Russian,В каком году умер Пол Уокер?,1
+1158,1426,English,In what year did Paul Walker die?,1
+1158,1426,French,En quelle année Paul Walker est-il mort ?,1
+1158,1426,German,In welchem Jahr ist Paul Walker gestorben?,1
+1158,1426,Hebrew,בשנה באיזו פול ווקר נפטר?,1
+1158,1426,Arabic,في أي سنة توفي بول ووكر؟,1
+1158,1426,Chinese,保罗·沃克是哪一年去世的？,1
+1162,1430,Russian,В каком году Азербайджан принял ислам?,1
+1162,1430,English,In what year did Azerbaijan adopt Islam?,1
+1162,1430,French,En quelle année l'Azerbaïdjan a-t-il adopté l'islam ?,1
+1162,1430,German,In welchem Jahr nahm Aserbaidschan den Islam an?,1
+1162,1430,Hebrew,באיזו שנה אימצה אזרבייג'ן את האסלאם?,1
+1162,1430,Arabic,في أي عام اعتنقت أذربيجان الإسلام؟,1
+1162,1430,Chinese,阿塞拜疆在哪一年接受了伊斯兰教？,1
+1166,1436,Russian,В каком году появился гимн Советского Союза?,1
+1166,1436,English,In what year did the anthem of the Soviet Union appear?,1
+1166,1436,French,En quelle année l'hymne de l'Union soviétique est-il apparu ?,1
+1166,1436,German,In welchem Jahr erschien die Hymne der Sowjetunion?,1
+1166,1436,Hebrew,באיזו שנה הופיע ההמנון של ברית המועצות?,1
+1166,1436,Arabic,في أي عام ظهر نشيد الاتحاد السوفيتي؟,1
+1166,1436,Chinese,苏联国歌是在哪一年出现的？,1
+1169,1439,Russian,"Год основания ""Мега Дыбенко"".",1
+1169,1439,English,Year of foundation of 'Mega Dybenko'.,1
+1169,1439,French,Année de fondation de 'Mega Dybenko'.,1
+1169,1439,German,Gründungsjahr von 'Mega Dybenko'.,1
+1169,1439,Hebrew,שנת היסוד של 'Mega Dybenko'.,1
+1169,1439,Arabic,سنة تأسيس 'Mega Dybenko'.,1
+1169,1439,Chinese,'Mega Dybenko'的成立年份。,1
+1170,1440,Russian,Кто написал «Ночной дозор»?,1
+1170,1440,English,Who wrote 'Night Watch'?,1
+1170,1440,French,Qui a écrit 'Night Watch' ?,1
+1170,1440,German,Wer hat 'Night Watch' geschrieben?,1
+1170,1440,Hebrew,מי כתב את 'Night Watch'?,1
+1170,1440,Arabic,من كتب 'Night Watch'؟,1
+1170,1440,Chinese,谁写了《Night Watch》？,1
+1171,1441,Russian,Года жизни Георгия Жукова.,1
+1171,1441,English,Years of Georgy Zhukov's life.,1
+1171,1441,French,Années de vie de Gueorgui Joukov.,1
+1171,1441,German,Lebensjahre von Georgi Schukow.,1
+1171,1441,Hebrew,שנות חייו של גאורגי ז'וקוב.,1
+1171,1441,Arabic,سنوات حياة جيورجي جوكوف.,1
+1171,1441,Chinese,格奥尔基·朱可夫的生卒年份。,1
+1172,1442,Russian,Сколько лет Сергею Лазареву?,0
+1172,1442,English,How old is Sergey Lazarev?,0
+1172,1442,French,Quel âge a Sergey Lazarev ?,0
+1172,1442,German,Wie alt ist Sergey Lazarev?,0
+1172,1442,Hebrew,בן כמה סרגיי לזרב?,0
+1172,1442,Arabic,كم عمر سيرجي لازاريف؟,0
+1172,1442,Chinese,谢尔盖·拉扎列夫今年多大？,0
+1174,1445,Russian,Год рождения Маши Шукшиной.,1
+1174,1445,English,The year of birth of Masha Shukshina.,1
+1174,1445,French,L'année de naissance de Masha Shukshina.,1
+1174,1445,German,Das Geburtsjahr von Masha Shukshina.,1
+1174,1445,Hebrew,שנת הלידה של מאשה שוקשינה.,1
+1174,1445,Arabic,سنة ميلاد ماشا شوكشينا.,1
+1174,1445,Chinese,玛莎·舒克希娜的出生年份。,1
+1176,1447,Russian,Как официально называется собор Василия Блаженного?,1
+1176,1447,English,What is the official name of Saint Basil's Cathedral?,1
+1176,1447,French,Quel est le nom officiel de la cathédrale Saint-Basile ?,1
+1176,1447,German,Wie lautet der offizielle Name der Basilius-Kathedrale?,1
+1176,1447,Hebrew,מהו שמה הרשמי של קתדרלת ואסילי הקדוש?,1
+1176,1447,Arabic,ما هو الاسم الرسمي لكاتدرائية القديس باسيل؟,1
+1176,1447,Chinese,圣瓦西里大教堂的正式名称是什么？,1
+1177,1448,Russian,Когда вымерли динозавры?,1
+1177,1448,English,When did the dinosaurs become extinct?,1
+1177,1448,French,Quand les dinosaures ont-ils disparu ?,1
+1177,1448,German,Wann sind die Dinosaurier ausgestorben?,1
+1177,1448,Hebrew,מתי הדינוזאורים נכחדו?,1
+1177,1448,Arabic,متى انقرضت الديناصورات؟,1
+1177,1448,Chinese,恐龙是什么时候灭绝的？,1
+1178,1449,Russian,"Железногорск, Илимский — сколько населения?",0
+1178,1449,English,"Zheleznogorsk, Ilimsky — what is the population?",0
+1178,1449,French,"Zheleznogorsk, Ilimsky — quelle est la population ?",0
+1178,1449,German,"Zheleznogorsk, Ilimsky — wie hoch ist die Einwohnerzahl?",0
+1178,1449,Hebrew,"זלזנוגורסק, אילימסקי — מה האוכלוסייה?",0
+1178,1449,Arabic,زيلزنوغورسك، إيليمسكي — ما هو عدد السكان؟,0
+1178,1449,Chinese,泽列兹诺戈尔斯克（伊利姆斯基）——人口是多少？,0
+1181,1452,Russian,"Герд Мюллер, сколько голов забили?",1
+1181,1452,English,"Gerd Müller, how many goals did you score?",1
+1181,1452,French,"Gerd Müller, combien de buts as-tu marqués ?",1
+1181,1452,German,"Gerd Müller, wie viele Tore hast du geschossen?",1
+1181,1452,Hebrew,"גרד מילר, כמה שערים הבקעת?",1
+1181,1452,Arabic,غيرد مولر، كم عدد الأهداف التي سجلتها؟,1
+1181,1452,Chinese,盖德·穆勒，你进了多少个球？,1
+1182,1453,Russian,Как зовут Агутина?,1
+1182,1453,English,What is Agutin's name?,1
+1182,1453,French,Quel est le nom d'Agutin ?,1
+1182,1453,German,Wie heißt Agutin?,1
+1182,1453,Hebrew,מה שמו של אגוטין?,1
+1182,1453,Arabic,ما اسم أغوتين؟,1
+1182,1453,Chinese,阿古丁的名字是什么？,1
+1183,1454,Russian,В каком году появился город Барнаул?,1
+1183,1454,English,In what year did the city of Barnaul appear?,1
+1183,1454,French,En quelle année la ville de Barnaoul est-elle apparue ?,1
+1183,1454,German,In welchem Jahr entstand die Stadt Barnaul?,1
+1183,1454,Hebrew,באיזו שנה הופיעה העיר ברנאול?,1
+1183,1454,Arabic,في أي سنة ظهرت مدينة بارناول؟,1
+1183,1454,Chinese,巴尔瑙尔市是在哪一年出现的？,1
+1186,1457,Russian,Сколько лет Лукашенко?,0
+1186,1457,English,How old is Lukashenko?,0
+1186,1457,French,Quel âge a Loukachenko ?,0
+1186,1457,German,Wie alt ist Lukaschenko?,0
+1186,1457,Hebrew,בן כמה לוקשנקו?,0
+1186,1457,Arabic,كم عمر لوكاشينكو؟,0
+1186,1457,Chinese,卢卡申科多大了？,0
+1188,1459,Russian,Дата основания Кемерово.,1
+1188,1459,English,The founding date of Kemerovo.,1
+1188,1459,French,La date de fondation de Kemerovo.,1
+1188,1459,German,Das Gründungsdatum von Kemerowo.,1
+1188,1459,Hebrew,תאריך הייסוד של קמרובו.,1
+1188,1459,Arabic,تاريخ تأسيس كيميروفو.,1
+1188,1459,Chinese,克麦罗沃的建城日期。,1
+1191,1463,Russian,Столица Голландии.,1
+1191,1463,English,The capital of the Netherlands.,1
+1191,1463,French,La capitale des Pays-Bas.,1
+1191,1463,German,Die Hauptstadt der Niederlande.,1
+1191,1463,Hebrew,בירת הולנד.,1
+1191,1463,Arabic,عاصمة هولندا.,1
+1191,1463,Chinese,荷兰的首都。,1
+1192,1464,Russian,С какого года идет программа «Поле чудес»?,1
+1192,1464,English,Since what year has the program 'Pole Chudes' been running?,1
+1192,1464,French,Depuis quelle année l'émission 'Pole Chudes' est-elle diffusée ?,1
+1192,1464,German,Seit welchem Jahr läuft das Programm 'Pole Chudes'?,1
+1192,1464,Hebrew,מאיזו שנה התוכנית 'פול צ'ודס' משודרת?,1
+1192,1464,Arabic,منذ أي عام يُعرض برنامج 'Pole Chudes'؟,1
+1192,1464,Chinese,《Pole Chudes》节目自哪一年开始播出？,1
+1193,1465,Russian,Сколько лет идет «Дом-2»?,0
+1193,1465,English,How many years has 'Dom-2' been running?,0
+1193,1465,French,Depuis combien d'années 'Dom-2' est-il diffusé ?,0
+1193,1465,German,Wie viele Jahre läuft 'Dom-2' schon?,0
+1193,1465,Hebrew,כמה שנים 'Dom-2' משודרת?,0
+1193,1465,Arabic,منذ كم سنة يُعرض برنامج 'Dom-2'؟,0
+1193,1465,Chinese,《Dom-2》已经播出多少年了？,0
+1194,1466,Russian,Население поселка Куеда.,0
+1194,1466,English,The population of the settlement of Kueda.,0
+1194,1466,French,La population de la localité de Kueda.,0
+1194,1466,German,Die Bevölkerung der Siedlung Kueda.,0
+1194,1466,Hebrew,אוכלוסיית היישוב קואדה.,0
+1194,1466,Arabic,عدد سكان مستوطنة كوييدا.,0
+1194,1466,Chinese,库埃达定居点的人口。,0
+1196,1468,Russian,Сколько лет Ани Лорак и Плетневой?,0
+1196,1468,English,How old are Ani Lorak and Pletneva?,0
+1196,1468,French,Quel âge ont Ani Lorak et Pletneva ?,0
+1196,1468,German,Wie alt sind Ani Lorak und Pletneva?,0
+1196,1468,Hebrew,בן כמה אני לורק ופלֶטנבה?,0
+1196,1468,Arabic,كم عمر آني لوراك وبلتنيفا؟,0
+1196,1468,Chinese,Ani Lorak 和 Pletneva 多大了？,0
+1198,1470,Russian,Численность населения Московской области.,0
+1198,1470,English,Population of the Moscow region.,0
+1198,1470,French,Population de la région de Moscou.,0
+1198,1470,German,Bevölkerung der Region Moskau.,0
+1198,1470,Hebrew,אוכלוסיית מחוז מוסקבה.,0
+1198,1470,Arabic,عدد سكان منطقة موسكو.,0
+1198,1470,Chinese,莫斯科地区的人口。,0
+1201,1473,Russian,В какой последовательности от Солнца располагаются планеты земной группы?,1
+1201,1473,English,In what order from the Sun are the terrestrial planets arranged?,1
+1201,1473,French,Dans quel ordre à partir du Soleil les planètes telluriques sont-elles disposées ?,1
+1201,1473,German,In welcher Reihenfolge vom Sonnen aus sind die terrestrischen Planeten angeordnet?,1
+1201,1473,Hebrew,באיזה סדר מהשמש מסודרות כוכבי הלכת הארציים?,1
+1201,1473,Arabic,ما هو ترتيب الكواكب الأرضية من حيث البعد عن الشمس؟,1
+1201,1473,Chinese,类地行星按离太阳的顺序是怎样排列的？,1
+1204,1476,Russian,Какой мировой рекорд в прыжке?,0
+1204,1476,English,What is the world record in the jump?,0
+1204,1476,French,Quel est le record du monde du saut ?,0
+1204,1476,German,Was ist der Weltrekord im Sprung?,0
+1204,1476,Hebrew,מהו שיא העולם בקפיצה?,0
+1204,1476,Arabic,ما هو الرقم القياسي العالمي في القفز؟,0
+1204,1476,Chinese,跳跃的世界纪录是多少？,0
+1207,1479,Russian,Сколько лет Анджелине Джоли?,0
+1207,1479,English,How old is Angelina Jolie?,0
+1207,1479,French,Quel âge a Angelina Jolie ?,0
+1207,1479,German,Wie alt ist Angelina Jolie?,0
+1207,1479,Hebrew,בן כמה אנג'לינה ג'ולי?,0
+1207,1479,Arabic,كم عمر أنجلينا جولي؟,0
+1207,1479,Chinese,安吉丽娜·朱莉多大了？,0
+1209,1482,Russian,"Пенза, часовой пояс.",0
+1209,1482,English,"Penza, time zone.",0
+1209,1482,French,"Penza, fuseau horaire.",0
+1209,1482,German,"Penza, Zeitzone.",0
+1209,1482,Hebrew,"פנזה, אזור זמן.",0
+1209,1482,Arabic,بنزا، المنطقة الزمنية.,0
+1209,1482,Chinese,奔萨，时区。,0
+1210,1484,Russian,Сколько лет Лободе?,0
+1210,1484,English,How old is Loboda?,0
+1210,1484,French,Quel âge a Loboda ?,0
+1210,1484,German,Wie alt ist Loboda?,0
+1210,1484,Hebrew,בן כמה לובודה?,0
+1210,1484,Arabic,كم عمر لوبودا؟,0
+1210,1484,Chinese,洛博达多大了？,0
+1213,1487,Russian,В каком году образовалась Австро-Венгрия?,1
+1213,1487,English,In what year was Austria-Hungary formed?,1
+1213,1487,French,En quelle année l'Autriche-Hongrie a-t-elle été formée ?,1
+1213,1487,German,In welchem Jahr wurde Österreich-Ungarn gegründet?,1
+1213,1487,Hebrew,באיזו שנה הוקמה אוסטרו-הונגריה?,1
+1213,1487,Arabic,في أي سنة تم تشكيل النمسا-المجر؟,1
+1213,1487,Chinese,奥匈帝国是在哪一年成立的？,1
+1216,1490,Russian,Сколько лет Памеле Андерсон?,0
+1216,1490,English,How old is Pamela Anderson?,0
+1216,1490,French,Quel âge a Pamela Anderson ?,0
+1216,1490,German,Wie alt ist Pamela Anderson?,0
+1216,1490,Hebrew,בן כמה פמלה אנדרסון?,0
+1216,1490,Arabic,كم عمر باميلا أندرسون؟,0
+1216,1490,Chinese,帕梅拉·安德森今年多大？,0
+1218,1493,Russian,Когда была финская война?,1
+1218,1493,English,When was the Finnish War?,1
+1218,1493,French,Quand a eu lieu la guerre de Finlande ?,1
+1218,1493,German,Wann war der Finnische Krieg?,1
+1218,1493,Hebrew,מתי הייתה המלחמה הפינית?,1
+1218,1493,Arabic,متى كانت الحرب الفنلندية؟,1
+1218,1493,Chinese,芬兰战争是什么时候发生的？,1
+1220,1495,Russian,В каком году был основан город Екатеринодар?,1
+1220,1495,English,In what year was the city of Yekaterinodar founded?,1
+1220,1495,French,En quelle année la ville de Iekaterinodar a-t-elle été fondée ?,1
+1220,1495,German,In welchem Jahr wurde die Stadt Jekaterinodar gegründet?,1
+1220,1495,Hebrew,באיזו שנה נוסדה העיר יקטרינודאר?,1
+1220,1495,Arabic,في أي عام تأسست مدينة يكاترينودار؟,1
+1220,1495,Chinese,叶卡捷琳诺达尔市是在哪一年建立的？,1
+1231,1506,Russian,Дата осады Пскова Стефаном Баторием.,1
+1231,1506,English,The date of the siege of Pskov by Stephen Báthory.,1
+1231,1506,French,La date du siège de Pskov par Étienne Báthory.,1
+1231,1506,German,Das Datum der Belagerung von Pskow durch Stephan Báthory.,1
+1231,1506,Hebrew,תאריך המצור על פסקוב על ידי סטפן באטורי.,1
+1231,1506,Arabic,تاريخ حصار بسكوف من قبل ستيفان باتوري.,1
+1231,1506,Chinese,斯特凡·巴托里围攻普斯科夫的日期。,1
+1233,1508,Russian,"Медный бунт, дата.",1
+1233,1508,English,"Copper Riot, date.",1
+1233,1508,French,"Émeute du cuivre, date.",1
+1233,1508,German,"Kupferaufstand, Datum.",1
+1233,1508,Hebrew,"מהומות הנחושת, תאריך.",1
+1233,1508,Arabic,أعمال شغب النحاس، التاريخ.,1
+1233,1508,Chinese,铜暴动，日期。,1
+1234,1509,Russian,"Скажи, пожалуйста, у Аллы Пугачевой Галкин какой по счету муж?",1
+1234,1509,English,"Could you please tell me, which husband is Galkin for Alla Pugacheva?",1
+1234,1509,French,"Pourriez-vous me dire, quel mari est Galkin pour Alla Pugacheva ?",1
+1234,1509,German,"Könnten Sie mir bitte sagen, der wievielte Ehemann Galkin für Alla Pugacheva ist?",1
+1234,1509,Hebrew,"האם תוכל בבקשה לומר לי, איזה מספר בעל הוא גלקין עבור אלה פוגצ'ובה?",1
+1234,1509,Arabic,هل يمكنك من فضلك أن تخبرني، الزوج رقم كم هو جالكين بالنسبة لألا بوجاتشوفا؟,1
+1234,1509,Chinese,请问，伽尔金是阿拉·普加乔娃的第几任丈夫？,1
+1236,1511,Russian,Сколько лет Игнашевичу?,0
+1236,1511,English,How old is Ignashevich?,0
+1236,1511,French,Quel âge a Ignashevich ?,0
+1236,1511,German,Wie alt ist Ignashevich?,0
+1236,1511,Hebrew,בן כמה איגנשביץ'?,0
+1236,1511,Arabic,كم عمر إيغناشيفيتش؟,0
+1236,1511,Chinese,伊格纳舍维奇多大了？,0
+1237,1512,Russian,Сколько лет Хакамаде?,0
+1237,1512,English,How old is Hakamada?,0
+1237,1512,French,Quel âge a Hakamada ?,0
+1237,1512,German,Wie alt ist Hakamada?,0
+1237,1512,Hebrew,בן כמה חקמאדה?,0
+1237,1512,Arabic,كم عمر حكامادا؟,0
+1237,1512,Chinese,袴田几岁了？,0
+1238,1513,Russian,Сколько всего краев в России?,0
+1238,1513,English,How many krais are there in Russia in total?,0
+1238,1513,French,Combien de kraïs y a-t-il en Russie au total ?,0
+1238,1513,German,Wie viele Krais gibt es insgesamt in Russland?,0
+1238,1513,Hebrew,כמה קראים יש ברוסיה בסך הכל?,0
+1238,1513,Arabic,كم عدد الكرايات في روسيا إجمالاً؟,0
+1238,1513,Chinese,俄罗斯一共有多少个边疆区？,0
+1242,1518,Russian,Когда умер Леонид Константинович Полежаев?,1
+1242,1518,English,When did Leonid Konstantinovich Polezhaev die?,1
+1242,1518,French,Quand Leonid Konstantinovich Polezhaev est-il décédé ?,1
+1242,1518,German,Wann ist Leonid Konstantinovich Polezhaev gestorben?,1
+1242,1518,Hebrew,מתי נפטר ליאוניד קונסטנטינוביץ' פוז'אייב?,1
+1242,1518,Arabic,متى توفي ليونيد كونستانتينوفيتش بوليجاييف؟,1
+1242,1518,Chinese,列昂尼德·康斯坦丁诺维奇·波列扎耶夫是什么时候去世的？,1
+1243,1519,Russian,"Кто написал сказку ""Красная Шапочка""?",1
+1243,1519,English,Who wrote the fairy tale 'Little Red Riding Hood'?,1
+1243,1519,French,Qui a écrit le conte de fées 'Le Petit Chaperon rouge' ?,1
+1243,1519,German,Wer hat das Märchen 'Rotkäppchen' geschrieben?,1
+1243,1519,Hebrew,מי כתב את סיפור האגדה 'כיפה אדומה'?,1
+1243,1519,Arabic,من كتب قصة الخرافة 'ذات الرداء الأحمر'؟,1
+1243,1519,Chinese,谁写了童话故事《小红帽》？,1
+1251,1527,Russian,Когда были изобретены спички?,1
+1251,1527,English,When were matches invented?,1
+1251,1527,French,Quand les allumettes ont-elles été inventées ?,1
+1251,1527,German,Wann wurden Streichhölzer erfunden?,1
+1251,1527,Hebrew,מתי הומצאו הגפרורים?,1
+1251,1527,Arabic,متى تم اختراع أعواد الثقاب؟,1
+1251,1527,Chinese,火柴是什么时候发明的？,1
+1252,1528,Russian,Когда был первый крестовый поход?,1
+1252,1528,English,When was the First Crusade?,1
+1252,1528,French,Quand a eu lieu la première croisade ?,1
+1252,1528,German,Wann war der Erste Kreuzzug?,1
+1252,1528,Hebrew,מתי הייתה מסע הצלב הראשון?,1
+1252,1528,Arabic,متى كانت الحملة الصليبية الأولى؟,1
+1252,1528,Chinese,第一次十字军东征是什么时候？,1
+1255,1531,Russian,В каком году был открыт первый университет?,1
+1255,1531,English,In what year was the first university founded?,1
+1255,1531,French,En quelle année la première université a-t-elle été fondée ?,1
+1255,1531,German,In welchem Jahr wurde die erste Universität gegründet?,1
+1255,1531,Hebrew,באיזו שנה נוסדה האוניברסיטה הראשונה?,1
+1255,1531,Arabic,في أي عام تأسست أول جامعة؟,1
+1255,1531,Chinese,第一所大学是在哪一年成立的？,1
+1258,1534,Russian,Сколько лет Марии Захаровой?,0
+1258,1534,English,How old is Maria Zakharova?,0
+1258,1534,French,Quel âge a Maria Zakharova ?,0
+1258,1534,German,Wie alt ist Maria Sacharowa?,0
+1258,1534,Hebrew,בת כמה מריה זכרובה?,0
+1258,1534,Arabic,كم عمر ماريا زاخاروفا؟,0
+1258,1534,Chinese,玛丽亚·扎哈罗娃多大了？,0
+1261,1538,Russian,"А скажи, пожалуйста, сколько лет Виторгану?",0
+1261,1538,English,"And please tell me, how old is Vitorgan?",0
+1261,1538,French,"Et s'il vous plaît, dites-moi, quel âge a Vitorgan ?",0
+1261,1538,German,"Und bitte sagen Sie mir, wie alt ist Vitorgan?",0
+1261,1538,Hebrew,"ובבקשה תגיד לי, בן כמה ויטורגן?",0
+1261,1538,Arabic,ومن فضلك أخبرني، كم عمر فيتورغان؟,0
+1261,1538,Chinese,请告诉我，维托尔甘多大了？,0
+1269,1548,Russian,Как зовут маму Милы Йовович?,1
+1269,1548,English,What is the name of Milla Jovovich's mother?,1
+1269,1548,French,Quel est le nom de la mère de Milla Jovovich ?,1
+1269,1548,German,Wie heißt die Mutter von Milla Jovovich?,1
+1269,1548,Hebrew,מה שמה של אמה של מילה ג'ובוביץ'?,1
+1269,1548,Arabic,ما اسم والدة ميلا جوفوفيتش؟,1
+1269,1548,Chinese,米拉·乔沃维奇的母亲叫什么名字？,1
