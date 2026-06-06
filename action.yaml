@@ -1,5 +1,5 @@
-action: submit
+action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Run evaluate_train.sh and evaluate_test.sh over all available final prediction outputs; populate split score files."
+notes: "Deterministic source-question split with independent train/test scorers; 40 train metrics, 40 test metrics; proposed weighted-F1 gaps are ege5_small 0.8944->0.8839 and ege5_large 0.8752->0.8632; no caveats."
