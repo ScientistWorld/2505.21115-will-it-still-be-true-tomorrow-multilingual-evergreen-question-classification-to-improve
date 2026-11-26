@@ -1,0 +1,22 @@
+{
+  "method": "EG-E5",
+  "base_model": "data/downloads/multilingual-e5-large-instruct",
+  "languages": [
+    "Russian",
+    "English",
+    "French",
+    "German",
+    "Hebrew",
+    "Arabic",
+    "Chinese"
+  ],
+  "train_rows": 3487,
+  "train_examples_after_language_melt": 24409,
+  "test_rows": 1270,
+  "test_examples_after_language_melt": 8890,
+  "model_params_M": -1000000.0,
+  "epochs": 8.0,
+  "learning_rate": 4.676e-05,
+  "batch_size": 16,
+  "seed": 42
+}

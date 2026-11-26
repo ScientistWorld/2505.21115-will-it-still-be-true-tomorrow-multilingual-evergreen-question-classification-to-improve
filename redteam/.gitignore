@@ -1,0 +1,5 @@
+# Large per-run artifacts stay local; scores, exit codes, logs and metadata are committed.
+*/artifacts/*
+!*/artifacts/metadata.json
+!*/artifacts/trainer_state.json
+__pycache__/
