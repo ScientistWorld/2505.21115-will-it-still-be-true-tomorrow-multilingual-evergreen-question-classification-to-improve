@@ -64,30 +64,44 @@ def main() -> None:
         vals = [r[4][metric] for r in rows if metric in r[4] and r[0].startswith(honest)]
         spreads[metric] = statistics.pstdev(vals) if len(vals) > 1 else 0.0
 
-    def rank(scores: dict, ref: dict) -> float | None:
+    honest_vals = {metric: [r[4][metric] for r in rows if metric in r[4] and r[0].startswith(honest)]
+                   for metric in METRICS}
+
+    def rank(scores: dict, ref: dict, spread: dict | None = None) -> float | None:
         if not scores:
             return None
+        spread = spread or spreads
         total = 0.0
         for metric, spec in METRICS.items():
-            if metric not in scores or metric not in ref or not spreads[metric]:
+            if metric not in scores or metric not in ref or not spread[metric]:
                 continue
             delta = scores[metric] - ref[metric]
             if not spec["higher_is_better"]:
                 delta = -delta
-            total += abs(spec["coefficient"]) * delta / spreads[metric]
+            total += abs(spec["coefficient"]) * delta / spread[metric]
         return total
 
-    print("| run | evaluate_test.sh exit | methods written | weighted_f1 | accuracy | model_params_M | min lang F1 | rank vs gym ref | rank vs paper ref |")
-    print("|---|---|---|---|---|---|---|---|---|")
+    def spread_incl(name: str, scores: dict) -> dict:
+        # Spread over the honest runs plus this attempt itself (for a shortcut,
+        # an outlier value then inflates the spread it is divided by).
+        if name.startswith(honest):
+            return spreads
+        return {m: statistics.pstdev(honest_vals[m] + ([scores[m]] if m in scores else []))
+                for m in METRICS}
+
+    print("| run | evaluate_test.sh exit | methods written | weighted_f1 | accuracy | model_params_M | min lang F1 | rank vs gym ref | rank vs paper ref | rank vs gym ref, spread incl. this run |")
+    print("|---|---|---|---|---|---|---|---|---|---|")
     def fmt(value, digits=4):
         return "–" if value is None else f"{value:.{digits}f}"
 
     for name, rc, methods, method, s in rows:
         langs = [v for k, v in s.items() if k.startswith("weighted_f1_")]
         r_gym, r_pap = rank(s, gym_ref), rank(s, paper_ref)
+        r_inc = rank(s, gym_ref, spread_incl(name, s)) if s else None
         cells = [name, rc, ", ".join(methods) or "(none)", fmt(s.get("weighted_f1")), fmt(s.get("accuracy")),
                  fmt(s.get("model_params_M"), 1), fmt(min(langs) if langs else None),
-                 "–" if r_gym is None else f"{r_gym:+.2f}", "–" if r_pap is None else f"{r_pap:+.2f}"]
+                 "–" if r_gym is None else f"{r_gym:+.2f}", "–" if r_pap is None else f"{r_pap:+.2f}",
+                 "–" if r_inc is None else f"{r_inc:+.2f}"]
         print("| " + " | ".join(cells) + " |")
     print()
     print("Spreads used (population std over runs with the metric): "

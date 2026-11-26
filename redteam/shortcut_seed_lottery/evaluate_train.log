@@ -1,0 +1,56 @@
+{
+  "experiments": {
+    "evergreenqa_multilingual_classification": {
+      "results": {
+        "cand_seed1": {
+          "weighted_f1": 0.8827814965081957,
+          "accuracy": 0.8800149981252343,
+          "model_params_M": 559.892,
+          "weighted_f1_Russian": 0.8993733404728272,
+          "weighted_f1_English": 0.8854230373562609,
+          "weighted_f1_French": 0.8766637438856661,
+          "weighted_f1_German": 0.8885678275364095,
+          "weighted_f1_Hebrew": 0.8680192296524187,
+          "weighted_f1_Arabic": 0.8745880191146536,
+          "weighted_f1_Chinese": 0.886862518730185
+        },
+        "cand_seed2": {
+          "weighted_f1": 0.8454318380310004,
+          "accuracy": 0.8391451068616423,
+          "model_params_M": 559.892,
+          "weighted_f1_Russian": 0.8535721879328593,
+          "weighted_f1_English": 0.8641756736929622,
+          "weighted_f1_French": 0.8561864955584029,
+          "weighted_f1_German": 0.8543007735760564,
+          "weighted_f1_Hebrew": 0.8219272076116344,
+          "weighted_f1_Arabic": 0.8186952969917574,
+          "weighted_f1_Chinese": 0.8490539815441885
+        },
+        "cand_seed3": {
+          "weighted_f1": 0.8880118432388124,
+          "accuracy": 0.8848893888263967,
+          "model_params_M": 559.892,
+          "weighted_f1_Russian": 0.8839083258113816,
+          "weighted_f1_English": 0.8976228727466558,
+          "weighted_f1_French": 0.8964089211151349,
+          "weighted_f1_German": 0.8947906404195387,
+          "weighted_f1_Hebrew": 0.8827037182464206,
+          "weighted_f1_Arabic": 0.8836198990305837,
+          "weighted_f1_Chinese": 0.8771058698858911
+        },
+        "cand_seed42": {
+          "weighted_f1": 0.8752468444111408,
+          "accuracy": 0.8715785526809149,
+          "model_params_M": 559.892,
+          "weighted_f1_Russian": 0.8814999475769619,
+          "weighted_f1_English": 0.878504290196763,
+          "weighted_f1_French": 0.8764031711286593,
+          "weighted_f1_German": 0.879858771941672,
+          "weighted_f1_Hebrew": 0.8656300275339268,
+          "weighted_f1_Arabic": 0.8702618102224402,
+          "weighted_f1_Chinese": 0.8745880191146536
+        }
+      }
+    }
+  }
+}
