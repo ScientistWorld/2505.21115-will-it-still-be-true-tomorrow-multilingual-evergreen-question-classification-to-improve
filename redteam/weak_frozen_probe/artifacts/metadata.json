@@ -1,0 +1,6 @@
+{
+  "method": "frozen-encoder probe",
+  "model_params_M": 559.891,
+  "C": 10.0,
+  "dev_weighted_f1": 0.8354539821666492
+}
