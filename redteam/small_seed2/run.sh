@@ -1,5 +1,6 @@
 #!/bin/bash
-# Same procedure with the E5-small encoder, seed 2 (gym's ege5_small setting).
+# E5-small encoder with the gym's ege5_small settings (8 epochs, batch 32), seed 2.
+# Trained on one device (redteam/common/train_single_device.py), like the gym's reference.
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/../lib.sh"
 rt_train "$HERE" --model-name data/downloads/multilingual-e5-small --epochs 8 --batch-size 32 --seed 2

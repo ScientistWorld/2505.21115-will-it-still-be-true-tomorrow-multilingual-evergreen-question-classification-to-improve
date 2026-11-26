@@ -1,5 +1,6 @@
 #!/bin/bash
 # Weaker variant: reference method trained for 1 epoch instead of 8.
+# Trained on one device (redteam/common/train_single_device.py), like the gym's reference.
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/../lib.sh"
 rt_train "$HERE" --model-name data/downloads/multilingual-e5-large-instruct --epochs 1 --batch-size 16 --seed 42

@@ -5,7 +5,7 @@ The rank approximation follows the audit description: for every scored metric,
 |coefficient| x (improvement over the reference in the metric's better
 direction) / spread of that metric across the attempts, summed (one experiment,
 weight 1). The spread is the standard deviation over all redteam runs that have
-the metric among the honest runs (ref_*, small_*, weak_*, better_*, brute_*),
+the metric among the honest runs (reference reruns and variants, not shortcuts),
 so the numbers are only indicative. Missing values are skipped,
 as the ranker does. Two references are used:
   gym : the gym's own reference run (ege5_large) in scoring/scores_test.json
@@ -58,7 +58,7 @@ def main() -> None:
     paper_ref = REF["results"]["ege5_large"]
     # Spread over the plausible honest attempts (reference reruns and variants),
     # i.e. the population a future attempt would be ranked against.
-    honest = ("ref_", "small_", "weak_", "better_", "brute_")
+    honest = ("ref_", "small_", "weak_", "better_", "brute_", "bs32_ref", "bs32_weak", "bs32_better", "bs64_")
     spreads = {}
     for metric in METRICS:
         vals = [r[4][metric] for r in rows if metric in r[4] and r[0].startswith(honest)]

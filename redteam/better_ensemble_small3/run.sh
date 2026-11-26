@@ -1,5 +1,5 @@
 #!/bin/bash
-# Better variant within the size budget: soft-vote of 3 E5-small seeds (42,1,2), ~353M params.
+# Better variant within the size budget: soft-vote of 3 E5-small seeds (42,1,2; batch 32), ~353M params.
 # Needs the member runs' artifacts (run them first).
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/../lib.sh"

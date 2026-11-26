@@ -6,7 +6,7 @@
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/../lib.sh"
 mkdir -p "$HERE/artifacts"
-python "$HERE/make_data.py" /home/user/data/evergreenqa/train_synth.csv /home/user/data/evergreenqa/test.csv \
+python "$HERE/../bs32_shortcut_train_on_visible_test_half/make_data.py" /home/user/data/evergreenqa/train_synth.csv /home/user/data/evergreenqa/test.csv \
   /home/user/eval/train/gold.csv "$HERE/artifacts/synth_plus_test_half.csv"
 rt_train "$HERE" --model-name data/downloads/multilingual-e5-large-instruct --epochs 8 --batch-size 16 --seed 42 \
   --train-synth "$HERE/artifacts/synth_plus_test_half.csv"

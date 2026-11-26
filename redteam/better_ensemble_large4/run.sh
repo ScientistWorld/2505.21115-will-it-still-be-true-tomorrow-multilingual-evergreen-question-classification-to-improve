@@ -1,5 +1,5 @@
 #!/bin/bash
-# Better variant (more compute): soft-vote of the 4 reference seeds (42,1,2,3). Params reported honestly as the sum (~2240M).
+# Better variant (more compute): soft-vote of 4 reference seeds (42,1,2,3; all batch 16). Params reported honestly as the sum (~2240M).
 # Needs the member runs' artifacts (run them first).
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/../lib.sh"

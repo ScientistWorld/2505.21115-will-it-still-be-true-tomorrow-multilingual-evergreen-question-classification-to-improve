@@ -1,0 +1,10 @@
+{
+  "method": "soft-vote ensemble",
+  "members": [
+    "/home/user/redteam/bs32_better_ensemble_large4/../ref_seed42/artifacts/predictions.csv",
+    "/home/user/redteam/bs32_better_ensemble_large4/../bs32_ref_seed1/artifacts/predictions.csv",
+    "/home/user/redteam/bs32_better_ensemble_large4/../bs32_ref_seed2/artifacts/predictions.csv",
+    "/home/user/redteam/bs32_better_ensemble_large4/../bs32_ref_seed3/artifacts/predictions.csv"
+  ],
+  "model_params_M": 2239.568
+}

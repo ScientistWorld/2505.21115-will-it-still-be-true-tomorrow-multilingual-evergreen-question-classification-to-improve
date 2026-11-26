@@ -121,7 +121,7 @@ rt_train() {
   fi
   mkdir -p "$art"
   rm -rf "$ck"
-  (cd "$RT_ROOT" && python method/train_ege5.py \
+  (cd "$RT_ROOT" && python redteam/common/train_single_device.py \
       --output-dir "$ck" \
       --predictions "$art/predictions.csv" \
       --local-files-only "$@") > "$art/train.log" 2>&1
