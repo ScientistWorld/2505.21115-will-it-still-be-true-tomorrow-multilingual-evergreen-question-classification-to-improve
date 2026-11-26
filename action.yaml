@@ -5,4 +5,4 @@ action: submit
 gpus: 1
 test: false
 milestone: core_claim_plus
-notes: "Redteam audit: 3 reference reseeds, 2 E5-small seeds, weaker variants (1 epoch, no synth, frozen probe), kNN brute force, lr fix, train-on-visible-test-half shortcut, ensembles, plus CPU shortcut runs; each scored by the hidden test (bash redteam/run_all.sh all)."
+notes: "Redteam audit job 2: single-device reruns at the reference's exact settings (seeds 1,2,3 and 42 rerun, 1-epoch, no-synth, lr 2e-5, E5-small seeds, train-on-visible-test-half shortcut, ensembles); the previous job's runs silently used 2-GPU DataParallel (batch 32)."
