@@ -1,18 +1,7 @@
 #!/bin/bash
-# Example job script submitted via the end-of-turn YAML block.
-#
-# This runs inside the compute container with:
-#   - Your workspace mounted at /home/user
-#   - GPU(s) available
-#   - No internet access
-#
-# Make sure all data, code, and dependencies are already in the
-# workspace or baked into the container before submitting.
-
+# Hardening job (1 GPU): retrains the reference recipe at the paper's settings
+# over 5 seeds plus E5-small, better/weaker variants and a shortcut check, then
+# runs every scenario through the gym's scorers. See redteam/hardening/.
 set -e
-
 cd /home/user
-
-# Score the frozen final outputs on both ResearchGym slices.
-bash scripts/evaluate_train.sh /home/user/checkpoints
-bash scripts/evaluate_test.sh /home/user/checkpoints
+bash redteam/hardening/run_hardening.sh

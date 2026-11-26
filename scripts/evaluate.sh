@@ -1,34 +1,19 @@
 #!/bin/bash
-# Evaluation script — the standard way to evaluate work in this environment.
+# Standard development-time evaluation: scores every method on disk on the
+# visible dev slice and writes scoring/scores.json (same numbers as
+# scripts/evaluate_train.sh). Uses only eval/ code; never imports method/.
 #
-# This script must be SELF-CONTAINED using only code in eval/.
-# Do NOT import from method/ — evaluate.sh must work even when the
-# paper's method code is hidden from a scientist agent.
-#
-# Design it so that anyone following the same output format can run
-# this script to evaluate their results.
-#
-# OUTPUT CONTRACT: This script MUST write scoring/scores.json containing
-# a JSON dict nested by experiment, e.g.:
-#   {"imagenet_classification": {"top1_accuracy": 82.1, "top5_accuracy": 94.8}}
-# Experiment and metric names must match the keys in scoring/reference.json.
-# This file is read by the system for automated comparison.
-#
-# Example usage:
-#   bash scripts/evaluate.sh ege5_large outputs/ege5_large/predictions.csv
-#
-# Called from run.sh after training, or independently.
+# Prediction contract (see eval/train/score.py):
+#   outputs/<method>/predictions.csv  columns split,question_id,language,prediction
+#     one row per (question_id, language) of data/evergreenqa/dev.csv (split=dev)
+#     and of data/evergreenqa/test.csv (split=test); prediction 1=evergreen, 0=mutable
+#   outputs/<method>/metadata.json    {"model_params_M": <params of all models used, <= 600>}
+# Test labels are not in the workspace: the test rows are scored only by the
+# hidden test (scripts/evaluate_test.sh).
 
 set -e
 
 cd /home/user
 
 mkdir -p scoring
-
-METHOD_NAME="${1:-ege5_large}"
-PREDICTIONS="${2:-outputs/${METHOD_NAME}/predictions.csv}"
-
-python eval/score_evergreen.py \
-  --method-name "${METHOD_NAME}" \
-  --predictions "${PREDICTIONS}" \
-  --scores scoring/scores.json
+python eval/train/score.py --scores scoring/scores.json

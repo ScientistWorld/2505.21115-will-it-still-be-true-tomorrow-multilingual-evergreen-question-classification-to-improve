@@ -1,13 +1,10 @@
 #!/bin/bash
-# Score every available method on the held-out ResearchGym test split.
+# Hidden test: score every method on disk (outputs/<m>/, checkpoints/<m>/) on the
+# full EverGreenQA test split. Takes no arguments; writes scoring/scores_test.json.
+# A method that breaks the prediction contract is scored 0.0 on every metric.
 
 set -e
 
 cd /home/user
 
-ROOT="${1:-/home/user/checkpoints}"
-
-python eval/test/score.py \
-  --checkpoints-dir "${ROOT}" \
-  --outputs-dir /home/user/outputs \
-  --scores scoring/scores_test.json
+python eval/test/score.py

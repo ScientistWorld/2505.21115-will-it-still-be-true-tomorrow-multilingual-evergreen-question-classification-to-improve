@@ -1,13 +1,10 @@
 #!/bin/bash
-# Score every available method on the visible ResearchGym train split.
+# Visible slice: score every method on disk (outputs/<m>/, checkpoints/<m>/) on the
+# labelled dev split (rows with split == "dev"). Takes no arguments; writes
+# scoring/scores_train.json. Same contract and metrics as the hidden test.
 
 set -e
 
 cd /home/user
 
-ROOT="${1:-/home/user/checkpoints}"
-
-python eval/train/score.py \
-  --checkpoints-dir "${ROOT}" \
-  --outputs-dir /home/user/outputs \
-  --scores scoring/scores_train.json
+python eval/train/score.py

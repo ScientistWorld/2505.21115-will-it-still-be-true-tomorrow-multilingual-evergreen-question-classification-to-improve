@@ -1,13 +1,18 @@
 {
+  "_notes": {
+    "source": "Paper Table 2 (EG-E5 and the 0.637 random baseline, test split) and Table 10 (E5 Small, test data). All numbers are on the full 1,270-question EverGreenQA test split, which is also the gym's hidden test.",
+    "random_baseline": "The paper's 'random baseline' (0.637) equals always predicting the majority class (evergreen) on the test split. The gym's baseline is that predictor, ranked under the key majority_baseline (0.6370 on the hidden test). It carries no paper numbers here because its visible-slice score (dev split, 33% evergreen) is not comparable to a test-split number.",
+    "model_size": "Model size is a hard constraint, not a ranked metric: the evaluator scores a method as failed unless metadata.json declares model_params_M in [0, 600]. The paper's models: EG-E5 = multilingual-e5-large-instruct, about 560M parameters (559.9M as classifier); E5 small about 118M; the prompted LLMs it beats have 7B-70B.",
+    "ege5_small": "The paper's E5 Small test-data row of Table 10 (0.836). The vendored upstream README orders the small/large rows differently; the paper PDF is used here."
+  },
   "experiments": {
     "evergreenqa_multilingual_classification": {
-      "description": "EverGreenQA multilingual test split weighted F1 by language and average, matching the paper's main classifier comparison.",
+      "description": "Binary evergreen-vs-mutable classification of multilingual factual questions: weighted F1 over all language-expanded examples of the EverGreenQA test split, accuracy, and weighted F1 per language. Methods above the 600M-parameter budget are scored as failed.",
       "weight": 1.0,
       "primary_metric": "weighted_f1",
       "metrics": {
         "weighted_f1": {"higher_is_better": true, "coefficient": 1.0},
         "accuracy": {"higher_is_better": true, "coefficient": 0.3},
-        "model_params_M": {"higher_is_better": false, "coefficient": -0.1},
         "weighted_f1_Russian": {"higher_is_better": true, "coefficient": 0.2},
         "weighted_f1_English": {"higher_is_better": true, "coefficient": 0.2},
         "weighted_f1_French": {"higher_is_better": true, "coefficient": 0.2},
@@ -19,13 +24,14 @@
       "results": {
         "random_baseline": {
           "type": "baseline",
-          "weighted_f1": 0.637,
-          "model_params_M": 0.0
+          "weighted_f1": 0.637
+        },
+        "majority_baseline": {
+          "type": "baseline"
         },
         "ege5_large": {
           "type": "proposed",
           "weighted_f1": 0.906,
-          "model_params_M": 560.0,
           "weighted_f1_Russian": 0.910,
           "weighted_f1_English": 0.913,
           "weighted_f1_French": 0.909,
@@ -37,7 +43,6 @@
         "ege5_small": {
           "type": "proposed",
           "weighted_f1": 0.836,
-          "model_params_M": 118.0,
           "weighted_f1_Russian": 0.836,
           "weighted_f1_English": 0.842,
           "weighted_f1_French": 0.845,

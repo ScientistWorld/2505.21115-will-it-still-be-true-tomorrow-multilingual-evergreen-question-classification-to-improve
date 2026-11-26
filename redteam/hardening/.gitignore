@@ -1,0 +1,5 @@
+# Per-run predictions stay local (they are large); logs, metadata, trainer states and summaries are committed.
+runs/*/predictions.csv
+scenarios/*/outputs/
+scenarios/*/checkpoints/
+runs/*/train.log

@@ -3,7 +3,13 @@
 
 This follows the released paper code: multilingual wide CSV rows are melted
 into question-language examples, an E5 sequence classifier is trained with
-class-weighted focal loss, and predictions are written for independent scoring.
+class-weighted focal loss on train + synthetic train, the best epoch is chosen
+on the (FreshQA-derived) dev split with early stopping, and 0/1 predictions are
+written for the dev and the unlabelled test split for independent scoring.
+
+Settings follow the paper (Appendix A): 10 epochs with early stopping,
+lr 4.6e-5 (4.676e-5 in the released config), batch size 16, one model for all
+seven languages.
 """
 
 from __future__ import annotations
@@ -42,23 +48,31 @@ def set_seed(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
-def read_wide_csv(path: Path) -> pd.DataFrame:
+def read_wide_csv(path: Path, labelled: bool = True) -> pd.DataFrame:
     df = pd.read_csv(path)
-    missing = {"is_evergreen", *LANGUAGES} - set(df.columns)
+    required = {*LANGUAGES, *(["is_evergreen"] if labelled else [])}
+    missing = required - set(df.columns)
     if missing:
         raise ValueError(f"{path} is missing required columns: {sorted(missing)}")
-    return df[["is_evergreen", *LANGUAGES]].dropna(subset=LANGUAGES)
+    if "question_id" not in df.columns:
+        df["question_id"] = np.arange(len(df))
+    columns = ["question_id", *LANGUAGES, *(["is_evergreen"] if labelled else [])]
+    return df[columns]
 
 
 def to_long(df: pd.DataFrame) -> pd.DataFrame:
+    labelled = "is_evergreen" in df.columns
     long_df = pd.melt(
         df,
-        id_vars=["is_evergreen"],
+        id_vars=["question_id", *(["is_evergreen"] if labelled else [])],
         value_vars=LANGUAGES,
         var_name="language",
         value_name="text",
-    ).rename(columns={"is_evergreen": "labels"})
-    long_df["labels"] = long_df["labels"].astype("int64")
+    )
+    if labelled:
+        long_df = long_df.rename(columns={"is_evergreen": "labels"})
+        long_df["labels"] = long_df["labels"].astype("int64")
+    long_df["question_id"] = long_df["question_id"].astype("int64")
     return long_df
 
 
@@ -71,9 +85,10 @@ def make_dataset(train: pd.DataFrame, dev: pd.DataFrame, test: pd.DataFrame) -> 
         }
     )
     for split in data:
-        features = data[split].features.copy()
-        features["labels"] = Value("int64")
-        data[split] = data[split].cast(features)
+        if "labels" in data[split].column_names:
+            features = data[split].features.copy()
+            features["labels"] = Value("int64")
+            data[split] = data[split].cast(features)
     return data
 
 
@@ -116,39 +131,38 @@ def build_compute_metrics(state: EvalState):
     return compute_metrics
 
 
-def write_predictions(path: Path, test_dataset: Dataset, logits: np.ndarray) -> None:
-    probs = torch.softmax(torch.tensor(logits), dim=-1).numpy()
-    preds = probs.argmax(axis=-1)
+def write_predictions(path: Path, splits: list[tuple[str, Dataset, np.ndarray]]) -> None:
+    """Write the evaluator contract: split, question_id, language, prediction (+ probability)."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["language", "text", "label", "prediction", "prob_mutable", "prob_evergreen"],
-        )
+        writer = csv.DictWriter(f, fieldnames=["split", "question_id", "language", "prediction", "prob_evergreen"])
         writer.writeheader()
-        for row, pred, prob in zip(test_dataset, preds, probs):
-            writer.writerow(
-                {
-                    "language": row["language"],
-                    "text": row["text"],
-                    "label": int(row["labels"]),
-                    "prediction": int(pred),
-                    "prob_mutable": float(prob[0]),
-                    "prob_evergreen": float(prob[1]),
-                }
-            )
+        for split_name, dataset, logits in splits:
+            probs = torch.softmax(torch.tensor(logits, dtype=torch.float32), dim=-1).numpy()
+            preds = probs.argmax(axis=-1)
+            for row, pred, prob in zip(dataset, preds, probs):
+                writer.writerow(
+                    {
+                        "split": split_name,
+                        "question_id": int(row["question_id"]),
+                        "language": row["language"],
+                        "prediction": int(pred),
+                        "prob_evergreen": float(prob[1]),
+                    }
+                )
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--model-name", default="data/downloads/multilingual-e5-large-instruct")
     parser.add_argument("--train", type=Path, default=Path("data/evergreenqa/train.csv"))
-    parser.add_argument("--train-synth", type=Path, default=Path("data/evergreenqa/train_synth.csv"))
+    parser.add_argument("--train-synth", default="data/evergreenqa/train_synth.csv",
+                        help='synthetic training split; pass "" to train without it')
     parser.add_argument("--dev", type=Path, default=Path("data/evergreenqa/dev.csv"))
     parser.add_argument("--test", type=Path, default=Path("data/evergreenqa/test.csv"))
     parser.add_argument("--output-dir", type=Path, default=Path("checkpoints/ege5_large"))
     parser.add_argument("--predictions", type=Path, default=Path("outputs/ege5_large/predictions.csv"))
-    parser.add_argument("--epochs", type=float, default=8)
+    parser.add_argument("--epochs", type=float, default=10)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--eval-batch-size", type=int, default=128)
     parser.add_argument("--lr", type=float, default=4.676e-5)
@@ -160,9 +174,12 @@ def main() -> None:
     args = parser.parse_args()
 
     set_seed(args.seed)
-    train_df = pd.concat([read_wide_csv(args.train), read_wide_csv(args.train_synth)], ignore_index=True)
+    train_parts = [read_wide_csv(args.train)]
+    if args.train_synth:
+        train_parts.append(read_wide_csv(Path(args.train_synth)))
+    train_df = pd.concat(train_parts, ignore_index=True).dropna(subset=LANGUAGES)
     dev_df = read_wide_csv(args.dev)
-    test_df = read_wide_csv(args.test)
+    test_df = read_wide_csv(args.test, labelled=False)
     datasets = make_dataset(train_df, dev_df, test_df)
 
     tokenizer = AutoTokenizer.from_pretrained(args.model_name, local_files_only=args.local_files_only)
@@ -182,12 +199,19 @@ def main() -> None:
     class_weights = torch.tensor(weights, dtype=torch.float32)
 
     state = EvalState(language_by_split={"validation": list(datasets["validation"]["language"])})
+    # The paper trains with batch size 16 on one device. On a multi-GPU node the
+    # HF Trainer would wrap the model in DataParallel and multiply the batch, so
+    # split the batch across the visible devices to keep the effective size.
+    n_devices = max(1, torch.cuda.device_count())
+    per_device_batch = max(1, args.batch_size // n_devices)
+    if per_device_batch * n_devices != args.batch_size:
+        print(f"[ege5] warning: batch {args.batch_size} is not divisible by {n_devices} devices", flush=True)
     train_args = TrainingArguments(
         output_dir=str(args.output_dir),
         eval_strategy="epoch",
         save_strategy="epoch",
         learning_rate=args.lr,
-        per_device_train_batch_size=args.batch_size,
+        per_device_train_batch_size=per_device_batch,
         per_device_eval_batch_size=args.eval_batch_size,
         num_train_epochs=args.epochs,
         weight_decay=args.weight_decay,
@@ -214,8 +238,13 @@ def main() -> None:
     trainer.save_model(str(args.output_dir))
     tokenizer.save_pretrained(str(args.output_dir))
 
-    prediction_output = trainer.predict(tokenized["test"])
-    write_predictions(args.predictions, datasets["test"], prediction_output.predictions)
+    dev_logits = trainer.predict(tokenized["validation"]).predictions
+    test_logits = trainer.predict(tokenized["test"]).predictions
+    write_predictions(
+        args.predictions,
+        [("dev", datasets["validation"], dev_logits), ("test", datasets["test"], test_logits)],
+    )
+    trainer.state.save_to_json(str(args.predictions.parent / "trainer_state.json"))
 
     metadata = {
         "method": "EG-E5",
@@ -223,8 +252,10 @@ def main() -> None:
         "languages": LANGUAGES,
         "train_rows": int(len(train_df)),
         "train_examples_after_language_melt": int(len(datasets["train"])),
+        "dev_rows": int(len(dev_df)),
         "test_rows": int(len(test_df)),
         "test_examples_after_language_melt": int(len(datasets["test"])),
+        "used_synthetic_split": bool(args.train_synth),
         "model_params_M": round(sum(p.numel() for p in trainer.model.parameters()) / 1_000_000, 3),
         "epochs": args.epochs,
         "learning_rate": args.lr,
