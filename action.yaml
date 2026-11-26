@@ -1,8 +1,8 @@
 # Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends.
-action: submit
-gpus: 1
+action: pending
+gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Redteam audit job 2: single-device reruns at the reference's exact settings (seeds 1,2,3 and 42 rerun, 1-epoch, no-synth, lr 2e-5, E5-small seeds, train-on-visible-test-half shortcut, ensembles); the previous job's runs silently used 2-GPU DataParallel (batch 32)."
+notes: ""
