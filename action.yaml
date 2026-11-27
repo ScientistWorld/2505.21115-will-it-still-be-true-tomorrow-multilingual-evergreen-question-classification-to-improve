@@ -1,8 +1,5 @@
-# Once you set action to 'submit' or 'done', STOP immediately.
-# Do NOT sleep, poll, or wait for jobs. The system reads this file
-# only after your turn ends.
-action: pending
-gpus: 0
+action: submit
+gpus: 1
 test: false
 milestone: core_claim_plus
-notes: ""
+notes: "Hardening job (resubmit, single-device training fix): retrain EG-E5 reference at paper settings (10 ep) over 5 seeds + E5-small x3, better/weaker variants (lr2e-5, 1 epoch, no-synth x3 seeds; frozen probe, kNN), train-on-dev check; then run all scenarios through the new scorers."
