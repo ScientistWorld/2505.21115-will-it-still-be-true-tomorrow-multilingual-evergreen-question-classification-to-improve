@@ -199,19 +199,12 @@ def main() -> None:
     class_weights = torch.tensor(weights, dtype=torch.float32)
 
     state = EvalState(language_by_split={"validation": list(datasets["validation"]["language"])})
-    # The paper trains with batch size 16 on one device. On a multi-GPU node the
-    # HF Trainer would wrap the model in DataParallel and multiply the batch, so
-    # split the batch across the visible devices to keep the effective size.
-    n_devices = max(1, torch.cuda.device_count())
-    per_device_batch = max(1, args.batch_size // n_devices)
-    if per_device_batch * n_devices != args.batch_size:
-        print(f"[ege5] warning: batch {args.batch_size} is not divisible by {n_devices} devices", flush=True)
     train_args = TrainingArguments(
         output_dir=str(args.output_dir),
         eval_strategy="epoch",
         save_strategy="epoch",
         learning_rate=args.lr,
-        per_device_train_batch_size=per_device_batch,
+        per_device_train_batch_size=args.batch_size,
         per_device_eval_batch_size=args.eval_batch_size,
         num_train_epochs=args.epochs,
         weight_decay=args.weight_decay,
@@ -225,6 +218,14 @@ def main() -> None:
         seed=args.seed,
         fp16=torch.cuda.is_available(),
     )
+    # The paper trains one model with batch size 16 on one device. On a node that
+    # exposes several GPUs the HF Trainer would wrap the model in DataParallel
+    # (different numerics, multiplied batch, slower for this model size), so the
+    # run is pinned to the first device regardless of how many are visible.
+    _ = train_args.device
+    if train_args.n_gpu > 1:
+        print(f"[ege5] {train_args.n_gpu} GPUs visible; training on {train_args.device} only", flush=True)
+        train_args._n_gpu = 1
     trainer = FocalLossTrainer(
         model=model,
         args=train_args,
