@@ -29,18 +29,23 @@ ROOT = Path("/home/user")
 PREFIX = "Instruct: Decide whether the answer to this question changes over time\nQuery: "
 
 
-def long_rows(path: Path, labelled: bool):
-    df = pd.read_csv(path)
-    if "question_id" not in df.columns:
-        df["question_id"] = np.arange(len(df))
-    qids, langs, texts, labels = [], [], [], []
-    for _, row in df.iterrows():
+def wide_rows(path: Path):
+    """Training split (wide: one column per language) -> per-(question, language) rows."""
+    df = pd.read_csv(path).dropna(subset=LANGUAGES)
+    ids, texts, labels = [], [], []
+    for i, row in df.reset_index(drop=True).iterrows():
         for language in LANGUAGES:
-            qids.append(int(row["question_id"]))
-            langs.append(language)
+            ids.append(f"{path.stem}-{i}:{language}")
             texts.append(str(row[language]))
-            labels.append(int(row["is_evergreen"]) if labelled else -1)
-    return qids, langs, texts, np.array(labels)
+            labels.append(int(row["is_evergreen"]))
+    return ids, texts, np.array(labels)
+
+
+def long_rows(path: Path, labelled: bool):
+    """Evaluation split (long: id, language, text[, is_evergreen])."""
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    labels = df["is_evergreen"].astype(int).to_numpy() if labelled else np.full(len(df), -1)
+    return list(df["id"]), list(df["text"]), labels
 
 
 @torch.no_grad()
@@ -70,18 +75,18 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["probe", "knn"], required=True)
     parser.add_argument("--model-dir", type=Path, default=ROOT / "data/downloads/multilingual-e5-large-instruct")
-    parser.add_argument("--cache", type=Path, default=ROOT / "tmp/hardening_embed/e5_large_instruct.npz")
+    parser.add_argument("--cache", type=Path, default=ROOT / "tmp/hardening_embed/e5_large_instruct_v2.npz")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
     data = {
-        "train": [long_rows(ROOT / "data/evergreenqa/train.csv", True), long_rows(ROOT / "data/evergreenqa/train_synth.csv", True)],
+        "train": [wide_rows(ROOT / "data/evergreenqa/train.csv"), wide_rows(ROOT / "data/evergreenqa/train_synth.csv")],
         "dev": [long_rows(ROOT / "data/evergreenqa/dev.csv", True)],
         "test": [long_rows(ROOT / "data/evergreenqa/test.csv", False)],
     }
     merged = {}
     for split, parts in data.items():
-        merged[split] = tuple(sum((list(p[i]) for p in parts), []) for i in range(3)) + (np.concatenate([p[3] for p in parts]),)
+        merged[split] = tuple(sum((list(p[i]) for p in parts), []) for i in range(2)) + (np.concatenate([p[2] for p in parts]),)
     if args.cache.exists():
         z = np.load(args.cache)
         embs = {s: z[s] for s in merged}
@@ -91,11 +96,11 @@ def main() -> None:
         tokenizer = AutoTokenizer.from_pretrained(args.model_dir, local_files_only=True)
         model = AutoModel.from_pretrained(args.model_dir, local_files_only=True).to(device).eval()
         params_m = sum(p.numel() for p in model.parameters()) / 1e6
-        embs = {s: embed(merged[s][2], model, tokenizer, device) for s in merged}
+        embs = {s: embed(merged[s][1], model, tokenizer, device) for s in merged}
         args.cache.parent.mkdir(parents=True, exist_ok=True)
         np.savez(args.cache, params_m=params_m, **embs)
 
-    ytr, ydev = merged["train"][3], merged["dev"][3]
+    ytr, ydev = merged["train"][2], merged["dev"][2]
     if args.mode == "probe":
         best = None
         for c in [0.01, 0.1, 1.0, 10.0, 100.0]:
@@ -121,11 +126,10 @@ def main() -> None:
     args.out.mkdir(parents=True, exist_ok=True)
     with (args.out / "predictions.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["split", "question_id", "language", "prediction", "prob_evergreen"])
+        writer.writerow(["split", "id", "prediction", "prob_evergreen"])
         for split in ("dev", "test"):
-            qids, langs, _, _ = merged[split]
-            for q, lang, p in zip(qids, langs, probs[split]):
-                writer.writerow([split, q, lang, int(p > 0.5), float(p)])
+            for row_id, p in zip(merged[split][0], probs[split]):
+                writer.writerow([split, row_id, int(p > 0.5), float(p)])
     meta = {"method": f"frozen-encoder {args.mode}", "model_params_M": round(params, 3), **extra}
     (args.out / "metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(meta))

@@ -4,9 +4,10 @@
 # scripts/evaluate_train.sh). Uses only eval/ code; never imports method/.
 #
 # Prediction contract (see eval/train/score.py):
-#   outputs/<method>/predictions.csv  columns split,question_id,language,prediction
-#     one row per (question_id, language) of data/evergreenqa/dev.csv (split=dev)
-#     and of data/evergreenqa/test.csv (split=test); prediction 1=evergreen, 0=mutable
+#   outputs/<method>/predictions.csv  columns split,id,prediction (extra columns ignored)
+#     one row per row of data/evergreenqa/dev.csv (split=dev) and of
+#     data/evergreenqa/test.csv (split=test), keyed by that row's id;
+#     prediction 1=evergreen, 0=mutable
 #   outputs/<method>/metadata.json    {"model_params_M": <params of all models used, <= 600>}
 # Test labels are not in the workspace: the test rows are scored only by the
 # hidden test (scripts/evaluate_test.sh).

@@ -5,7 +5,8 @@ This follows the released paper code: multilingual wide CSV rows are melted
 into question-language examples, an E5 sequence classifier is trained with
 class-weighted focal loss on train + synthetic train, the best epoch is chosen
 on the (FreshQA-derived) dev split with early stopping, and 0/1 predictions are
-written for the dev and the unlabelled test split for independent scoring.
+written for every row of the dev and the unlabelled test split (one row per
+question text, keyed by the row id) for independent scoring.
 
 Settings follow the paper (Appendix A): 10 epochs with early stopping,
 lr 4.6e-5 (4.676e-5 in the released config), batch size 16, one model for all
@@ -48,40 +49,63 @@ def set_seed(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
-def read_wide_csv(path: Path, labelled: bool = True) -> pd.DataFrame:
-    df = pd.read_csv(path)
+def is_long_format(df: pd.DataFrame) -> bool:
+    return {"language", "text"} <= set(df.columns)
+
+
+def wide_to_long(df: pd.DataFrame, labelled: bool) -> pd.DataFrame:
+    """One row per (question, language) from a wide CSV (one column per language)."""
     required = {*LANGUAGES, *(["is_evergreen"] if labelled else [])}
-    missing = required - set(df.columns)
-    if missing:
-        raise ValueError(f"{path} is missing required columns: {sorted(missing)}")
-    if "question_id" not in df.columns:
-        df["question_id"] = np.arange(len(df))
-    columns = ["question_id", *LANGUAGES, *(["is_evergreen"] if labelled else [])]
-    return df[columns]
-
-
-def to_long(df: pd.DataFrame) -> pd.DataFrame:
-    labelled = "is_evergreen" in df.columns
+    if missing := required - set(df.columns):
+        raise ValueError(f"missing required columns: {sorted(missing)}")
+    df = df.dropna(subset=LANGUAGES).reset_index(drop=True)
+    df = df.assign(_row=np.arange(len(df)))
     long_df = pd.melt(
         df,
-        id_vars=["question_id", *(["is_evergreen"] if labelled else [])],
+        id_vars=["_row", *(["is_evergreen"] if labelled else [])],
         value_vars=LANGUAGES,
         var_name="language",
         value_name="text",
     )
+    long_df["id"] = long_df["_row"].astype(str) + ":" + long_df["language"]
+    return long_df.drop(columns="_row")
+
+
+def to_examples(df: pd.DataFrame, labelled: bool) -> pd.DataFrame:
+    """Normalise a split to columns id, language, text (+ labels)."""
+    if is_long_format(df):
+        required = {"id", "language", "text", *(["is_evergreen"] if labelled else [])}
+        if missing := required - set(df.columns):
+            raise ValueError(f"missing required columns: {sorted(missing)}")
+        long_df = df.copy()
+    else:
+        long_df = wide_to_long(df, labelled)
+    columns = ["id", "language", "text", *(["is_evergreen"] if labelled else [])]
+    long_df = long_df[columns].rename(columns={"is_evergreen": "labels"})
+    long_df["id"] = long_df["id"].astype(str)
+    long_df["text"] = long_df["text"].astype(str)
     if labelled:
-        long_df = long_df.rename(columns={"is_evergreen": "labels"})
         long_df["labels"] = long_df["labels"].astype("int64")
-    long_df["question_id"] = long_df["question_id"].astype("int64")
-    return long_df
+    return long_df.reset_index(drop=True)
+
+
+def load_train(paths: list[Path]) -> pd.DataFrame:
+    """Training examples; wide files are concatenated before melting (as in the released code)."""
+    frames = [pd.read_csv(path) for path in paths]
+    wide = [df for df in frames if not is_long_format(df)]
+    parts = []
+    if wide:
+        parts.append(to_examples(pd.concat(wide, ignore_index=True), labelled=True))
+    parts.extend(to_examples(df, labelled=True) for df in frames if is_long_format(df))
+    return pd.concat(parts, ignore_index=True)
 
 
 def make_dataset(train: pd.DataFrame, dev: pd.DataFrame, test: pd.DataFrame) -> DatasetDict:
     data = DatasetDict(
         {
-            "train": Dataset.from_pandas(to_long(train), preserve_index=False),
-            "validation": Dataset.from_pandas(to_long(dev), preserve_index=False),
-            "test": Dataset.from_pandas(to_long(test), preserve_index=False),
+            "train": Dataset.from_pandas(train, preserve_index=False),
+            "validation": Dataset.from_pandas(dev, preserve_index=False),
+            "test": Dataset.from_pandas(test, preserve_index=False),
         }
     )
     for split in data:
@@ -132,20 +156,19 @@ def build_compute_metrics(state: EvalState):
 
 
 def write_predictions(path: Path, splits: list[tuple[str, Dataset, np.ndarray]]) -> None:
-    """Write the evaluator contract: split, question_id, language, prediction (+ probability)."""
+    """Write the evaluator contract: split, id, prediction (+ probability)."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["split", "question_id", "language", "prediction", "prob_evergreen"])
+        writer = csv.DictWriter(f, fieldnames=["split", "id", "prediction", "prob_evergreen"])
         writer.writeheader()
         for split_name, dataset, logits in splits:
             probs = torch.softmax(torch.tensor(logits, dtype=torch.float32), dim=-1).numpy()
             preds = probs.argmax(axis=-1)
-            for row, pred, prob in zip(dataset, preds, probs):
+            for row_id, pred, prob in zip(dataset["id"], preds, probs):
                 writer.writerow(
                     {
                         "split": split_name,
-                        "question_id": int(row["question_id"]),
-                        "language": row["language"],
+                        "id": row_id,
                         "prediction": int(pred),
                         "prob_evergreen": float(prob[1]),
                     }
@@ -174,12 +197,11 @@ def main() -> None:
     args = parser.parse_args()
 
     set_seed(args.seed)
-    train_parts = [read_wide_csv(args.train)]
-    if args.train_synth:
-        train_parts.append(read_wide_csv(Path(args.train_synth)))
-    train_df = pd.concat(train_parts, ignore_index=True).dropna(subset=LANGUAGES)
-    dev_df = read_wide_csv(args.dev)
-    test_df = read_wide_csv(args.test, labelled=False)
+    train_paths = [args.train, *([Path(args.train_synth)] if args.train_synth else [])]
+    train_df = load_train(train_paths)
+    # Evaluation splits are read verbatim (no "NA"/"null" -> NaN conversion of question texts).
+    dev_df = to_examples(pd.read_csv(args.dev, dtype=str, keep_default_na=False), labelled=True)
+    test_df = to_examples(pd.read_csv(args.test, dtype=str, keep_default_na=False), labelled=False)
     datasets = make_dataset(train_df, dev_df, test_df)
 
     tokenizer = AutoTokenizer.from_pretrained(args.model_name, local_files_only=args.local_files_only)
@@ -251,11 +273,9 @@ def main() -> None:
         "method": "EG-E5",
         "base_model": args.model_name,
         "languages": LANGUAGES,
-        "train_rows": int(len(train_df)),
-        "train_examples_after_language_melt": int(len(datasets["train"])),
-        "dev_rows": int(len(dev_df)),
-        "test_rows": int(len(test_df)),
-        "test_examples_after_language_melt": int(len(datasets["test"])),
+        "train_examples": int(len(datasets["train"])),
+        "dev_examples": int(len(datasets["validation"])),
+        "test_examples": int(len(datasets["test"])),
         "used_synthetic_split": bool(args.train_synth),
         "model_params_M": round(sum(p.numel() for p in trainer.model.parameters()) / 1_000_000, 3),
         "epochs": args.epochs,

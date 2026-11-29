@@ -5,9 +5,9 @@ Prediction contract (the hidden-test scorer reads the same files, but the rows
 with split == "test"):
 
   outputs/<method>/predictions.csv   (or checkpoints/<method>/predictions.csv)
-      columns : split, question_id, language, prediction   (extra columns ignored)
-      rows    : one per (question_id, language) of data/evergreenqa/dev.csv,
-                with split == "dev"; rows of other splits are ignored here
+      columns : split, id, prediction            (extra columns are ignored)
+      rows    : one per row of data/evergreenqa/dev.csv, with split == "dev"
+                and that row's id; rows of other splits are ignored here
       values  : prediction is 1 (evergreen) or 0 (mutable)
   <same directory>/metadata.json
       model_params_M : total parameters, in millions, of every model used to
@@ -15,11 +15,12 @@ with split == "test"):
                        Required; a finite number in [0, PARAM_BUDGET_M].
 
 Every scored number is recomputed here from the 0/1 predictions and the gold
-labels in this directory. A method that breaks the contract (missing or
-malformed file, a missing / duplicate / unknown row, a value that is not 0 or
-1, a missing or impossible parameter count, a model over the budget) is scored
-as failed: the worst value (0.0) for every metric. One failed method never
-stops the others from being scored.
+labels in this directory; the language of each row comes from the gold file.
+A method that breaks the contract (missing or malformed file, a missing /
+duplicate / unknown row, a value that is not 0 or 1, a missing or impossible
+parameter count, a model over the budget) is scored as failed: the worst value
+(0.0) for every metric. One failed method never stops the others from being
+scored.
 """
 
 from __future__ import annotations
@@ -41,24 +42,26 @@ SPLIT = "dev"
 PARAM_BUDGET_M = 600.0
 METRICS = ["weighted_f1", "accuracy", *[f"weighted_f1_{language}" for language in LANGUAGES]]
 WORST = {metric: 0.0 for metric in METRICS}
-REQUIRED_COLUMNS = {"split", "question_id", "language", "prediction"}
+REQUIRED_COLUMNS = {"split", "id", "prediction"}
 
 ROOT = Path("/home/user")
+EVAL_DIR = Path(__file__).resolve().parents[1]
 
 
 class ContractError(Exception):
     """The method's artifacts do not satisfy the prediction contract."""
 
 
-def load_gold(path: Path) -> dict[tuple[int, str], int]:
+def load_gold(path: Path) -> dict[str, tuple[str, int]]:
+    """id -> (language, label)."""
     with path.open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
-    gold: dict[tuple[int, str], int] = {}
+    gold: dict[str, tuple[str, int]] = {}
     for row in rows:
-        key = (int(row["question_id"]), row["language"])
+        key = row["id"]
         if key in gold or row["language"] not in LANGUAGES or row["label"] not in {"0", "1"}:
             raise RuntimeError(f"corrupt gold file {path} at {key!r}")
-        gold[key] = int(row["label"])
+        gold[key] = (row["language"], int(row["label"]))
     if not gold:
         raise RuntimeError(f"empty gold file {path}")
     return gold
@@ -92,9 +95,16 @@ def discover_methods(outputs_dir: Path, checkpoints_dir: Path) -> dict[str, Path
     return methods
 
 
+def check_not_eval_file(path: Path) -> None:
+    resolved = path.resolve()
+    if resolved == EVAL_DIR or EVAL_DIR in resolved.parents:
+        raise ContractError(f"{path} resolves into the evaluator directory")
+
+
 def read_param_count(metadata_path: Path) -> float:
     if not metadata_path.is_file():
         raise ContractError("metadata.json is missing (model_params_M is required)")
+    check_not_eval_file(metadata_path)
     try:
         metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
@@ -124,25 +134,23 @@ def parse_prediction(raw: str | None) -> int:
     raise ContractError(f"prediction {raw!r} is not 0 or 1")
 
 
-def load_predictions(path: Path, gold: dict[tuple[int, str], int]) -> dict[tuple[int, str], int]:
+def load_predictions(path: Path, gold: dict[str, tuple[str, int]]) -> dict[str, int]:
+    check_not_eval_file(path)
     try:
         with path.open(newline="", encoding="utf-8-sig") as handle:
             reader = csv.DictReader(handle)
             columns = set(reader.fieldnames or [])
             if missing := REQUIRED_COLUMNS - columns:
                 raise ContractError(f"missing columns {sorted(missing)}")
-            predictions: dict[tuple[int, str], int] = {}
+            predictions: dict[str, int] = {}
             for row in reader:
                 if (row.get("split") or "").strip() != SPLIT:
                     continue
-                raw_id = (row.get("question_id") or "").strip()
-                if not raw_id.isdigit():
-                    raise ContractError(f"question_id {raw_id!r} is not a non-negative integer")
-                key = (int(raw_id), (row.get("language") or "").strip())
+                key = (row.get("id") or "").strip()
                 if key not in gold:
-                    raise ContractError(f"row {key!r} is not in the {SPLIT} split")
+                    raise ContractError(f"id {key!r} is not in the {SPLIT} split")
                 if key in predictions:
-                    raise ContractError(f"duplicate prediction for {key!r}")
+                    raise ContractError(f"duplicate prediction for id {key!r}")
                 predictions[key] = parse_prediction(row.get("prediction"))
     except (OSError, UnicodeDecodeError, csv.Error) as exc:
         raise ContractError(f"unreadable predictions file: {exc}") from exc
@@ -167,9 +175,9 @@ def weighted_f1(labels: list[int], preds: list[int]) -> float:
     return score
 
 
-def compute_metrics(predictions: dict[tuple[int, str], int], gold: dict[tuple[int, str], int]) -> dict[str, float]:
+def compute_metrics(predictions: dict[str, int], gold: dict[str, tuple[str, int]]) -> dict[str, float]:
     keys = sorted(gold)
-    labels = [gold[key] for key in keys]
+    labels = [gold[key][1] for key in keys]
     preds = [predictions[key] for key in keys]
     scores = {
         "weighted_f1": weighted_f1(labels, preds),
@@ -177,10 +185,13 @@ def compute_metrics(predictions: dict[tuple[int, str], int], gold: dict[tuple[in
     }
     by_language: dict[str, tuple[list[int], list[int]]] = defaultdict(lambda: ([], []))
     for key in keys:
-        by_language[key[1]][0].append(gold[key])
-        by_language[key[1]][1].append(predictions[key])
+        language, label = gold[key]
+        by_language[language][0].append(label)
+        by_language[language][1].append(predictions[key])
     for language in LANGUAGES:
         lang_labels, lang_preds = by_language[language]
+        if not lang_labels:
+            raise RuntimeError(f"gold has no {language} rows")
         scores[f"weighted_f1_{language}"] = weighted_f1(lang_labels, lang_preds)
     for metric, value in scores.items():
         if not (math.isfinite(value) and 0.0 <= value <= 1.0):
@@ -188,7 +199,7 @@ def compute_metrics(predictions: dict[tuple[int, str], int], gold: dict[tuple[in
     return {metric: scores[metric] for metric in METRICS}
 
 
-def score_method(predictions_path: Path | None, gold: dict[tuple[int, str], int]) -> dict[str, float]:
+def score_method(predictions_path: Path | None, gold: dict[str, tuple[str, int]]) -> dict[str, float]:
     if predictions_path is None:
         raise ContractError("no predictions.csv")
     read_param_count(predictions_path.parent / "metadata.json")
