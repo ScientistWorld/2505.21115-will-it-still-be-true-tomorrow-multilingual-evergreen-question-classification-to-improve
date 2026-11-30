@@ -2,4 +2,4 @@ action: submit
 gpus: 1
 test: false
 milestone: core_claim_plus
-notes: "Hardening job (resubmit, single-device training fix): retrain EG-E5 reference at paper settings (10 ep) over 5 seeds + E5-small x3, better/weaker variants (lr2e-5, 1 epoch, no-synth x3 seeds; frozen probe, kNN), train-on-dev check; then run all scenarios through the new scorers."
+notes: "Hardening job (resubmit; previous submissions were cancelled while queued). EG-E5 at paper settings (10 ep + ES, lr 4.676e-5, bs16) with released-code class weighting: 5 large seeds, 3 small seeds, variants (1 epoch, lr 2e-5, no-synth; x3 seeds), frozen probe, kNN, train-on-dev; all scenarios incl. embedding re-link through the scorers; installs median-seed reference after each phase and regenerates scoring/scores*.json. Resumable."

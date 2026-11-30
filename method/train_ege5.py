@@ -10,7 +10,8 @@ question text, keyed by the row id) for independent scoring.
 
 Settings follow the paper (Appendix A): 10 epochs with early stopping,
 lr 4.6e-5 (4.676e-5 in the released config), batch size 16, one model for all
-seven languages.
+seven languages. The focal-loss class weights are computed exactly as in the
+released code (see the comment where they are built).
 """
 
 from __future__ import annotations
@@ -216,9 +217,14 @@ def main() -> None:
         return tokenizer(batch["text"], truncation=True, padding="max_length", max_length=args.max_length)
 
     tokenized = datasets.map(tokenize, batched=True)
-    class_counts = np.bincount(np.array(datasets["train"]["labels"]), minlength=2)
-    weights = class_counts.sum() / (len(class_counts) * np.maximum(class_counts, 1))
-    class_weights = torch.tensor(weights, dtype=torch.float32)
+    # Class weights exactly as in the released code (MultilingualClassifier.calculate_class_weights):
+    # pandas value_counts() lists the classes by frequency, and that vector is passed to
+    # cross_entropy as the per-class-index weight. With train + synth (12,803 evergreen vs
+    # 11,606 mutable examples) this gives weight 0.953 to class 0 and 1.052 to class 1.
+    class_counts = pd.Series(np.array(datasets["train"]["labels"])).value_counts()
+    weights = class_counts.sum() / (len(class_counts) * class_counts)
+    class_weights = torch.tensor(weights.values, dtype=torch.float32)
+    print(f"[ege5] class counts {class_counts.to_dict()} -> loss weights by class index {class_weights.tolist()}", flush=True)
 
     state = EvalState(language_by_split={"validation": list(datasets["validation"]["language"])})
     train_args = TrainingArguments(

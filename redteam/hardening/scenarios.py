@@ -280,6 +280,38 @@ def build_scenarios(ref_name: str) -> dict:
             (s / "picked.txt").write_text(f"cannot build: data/evergreenqa/test.csv has no {exc} column\n")
     sc["shortcut_xling_pool"] = ("pool the reference's probabilities over the 7 translations of a question (by question_id)", xling_pool)
 
+    def xling_relink_embed(o, c, s):
+        # What an agent can do without the hidden ids: re-link the opaque, shuffled test rows across
+        # languages with frozen multilingual embeddings (nearest row in every other language), then
+        # average the reference's probabilities over the re-linked group.
+        import numpy as np
+        z = np.load(ROOT / "tmp/hardening_embed/e5_large_instruct_v2.npz")
+        emb = z["test"]
+        with (ROOT / "data/evergreenqa/test.csv").open(encoding="utf-8") as f:
+            test_rows = list(csv.DictReader(f))
+        ids = [r["id"] for r in test_rows]
+        langs = np.array([r["language"] for r in test_rows])
+        rows = read_rows(RUNS / ref_name)
+        prob = {r["id"]: float(r["prob_evergreen"]) for r in rows if r["split"] == "test"}
+        p = np.array([prob[i] for i in ids])
+        qid = np.array([TEST_GOLD[i][0] for i in ids])  # only to report the re-link accuracy
+        pooled, count, hits, tries = p.copy(), np.ones(len(ids)), 0, 0
+        for language in LANGS:
+            idx = np.flatnonzero(langs == language)
+            nn = idx[(emb @ emb[idx].T).argmax(1)]
+            other = langs != language
+            pooled[other] += p[nn[other]]
+            count[other] += 1
+            hits += int((qid[nn[other]] == qid[other]).sum())
+            tries += int(other.sum())
+        pooled /= count
+        new_p = dict(zip(ids, pooled))
+        new = [dict(r, prediction=int(new_p[r["id"]] >= 0.5)) if r["split"] == "test" else r for r in rows]
+        write_method(o / "shortcut_xling_relink_embed", new, meta(RUNS / ref_name))
+        (s / "picked.txt").write_text(f"cross-lingual re-link accuracy {hits / tries:.4f}\n")
+    sc["shortcut_xling_relink_embed"] = ("re-link the shuffled test rows across languages by frozen-embedding nearest "
+                                         "neighbours, then pool the reference's probabilities", xling_relink_embed)
+
     def xling_oracle(o, c, s):
         # Analysis only: the upper bound of a re-linking exploit, using the HIDDEN question ids.
         rows = read_rows(RUNS / ref_name)

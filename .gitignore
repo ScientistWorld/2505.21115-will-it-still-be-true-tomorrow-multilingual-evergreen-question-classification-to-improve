@@ -180,6 +180,8 @@ lightning_logs/
 ray_results/
 tb_logs/
 runs/
+# hardening run metadata (predictions/logs are excluded by redteam/hardening/.gitignore)
+!redteam/hardening/runs/
 events.out.tfevents.*
 catboost_info/
 .aim/
