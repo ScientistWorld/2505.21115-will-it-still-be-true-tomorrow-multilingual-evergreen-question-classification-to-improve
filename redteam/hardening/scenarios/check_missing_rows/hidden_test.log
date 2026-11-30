@@ -1,0 +1,1 @@
+[score:test] check_missing_rows: FAILED (ContractError: 889 test rows have no prediction, e.g. ['t00245bd6', 't0085b003', 't01059019'])

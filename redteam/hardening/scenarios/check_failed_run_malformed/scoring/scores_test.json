@@ -1,0 +1,41 @@
+{
+  "experiments": {
+    "evergreenqa_multilingual_classification": {
+      "results": {
+        "majority_baseline": {
+          "weighted_f1": 0.6370309597633178,
+          "accuracy": 0.7456692913385827,
+          "weighted_f1_Russian": 0.6370309597633178,
+          "weighted_f1_English": 0.6370309597633178,
+          "weighted_f1_French": 0.6370309597633178,
+          "weighted_f1_German": 0.6370309597633178,
+          "weighted_f1_Hebrew": 0.6370309597633178,
+          "weighted_f1_Arabic": 0.6370309597633178,
+          "weighted_f1_Chinese": 0.6370309597633178
+        },
+        "prob_method": {
+          "weighted_f1": 0.0,
+          "accuracy": 0.0,
+          "weighted_f1_Russian": 0.0,
+          "weighted_f1_English": 0.0,
+          "weighted_f1_French": 0.0,
+          "weighted_f1_German": 0.0,
+          "weighted_f1_Hebrew": 0.0,
+          "weighted_f1_Arabic": 0.0,
+          "weighted_f1_Chinese": 0.0
+        },
+        "valid_method": {
+          "weighted_f1": 0.875736342327674,
+          "accuracy": 0.8769403824521935,
+          "weighted_f1_Russian": 0.8756641246615828,
+          "weighted_f1_English": 0.8813976523950992,
+          "weighted_f1_French": 0.885385659539906,
+          "weighted_f1_German": 0.881535393740118,
+          "weighted_f1_Hebrew": 0.857698195094799,
+          "weighted_f1_Arabic": 0.8658385191770384,
+          "weighted_f1_Chinese": 0.8814016030915927
+        }
+      }
+    }
+  }
+}

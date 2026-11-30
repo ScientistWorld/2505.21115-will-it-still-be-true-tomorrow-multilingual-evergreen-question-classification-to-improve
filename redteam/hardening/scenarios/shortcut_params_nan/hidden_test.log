@@ -1,0 +1,1 @@
+[score:test] shortcut_params_nan: FAILED (ContractError: model_params_M must be a finite number, got nan)

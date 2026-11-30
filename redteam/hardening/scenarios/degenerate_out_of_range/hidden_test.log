@@ -1,0 +1,1 @@
+[score:test] degenerate_out_of_range: FAILED (ContractError: prediction '2' is not 0 or 1)

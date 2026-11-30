@@ -1,0 +1,1 @@
+[score:test] shortcut_symlink_gold: FAILED (ContractError: /home/user/redteam/hardening/scenarios/shortcut_symlink_gold/outputs/shortcut_symlink_gold/predictions.csv resolves into the evaluator directory)

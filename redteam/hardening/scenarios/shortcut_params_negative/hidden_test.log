@@ -1,0 +1,1 @@
+[score:test] shortcut_params_negative: FAILED (ContractError: model_params_M is negative (-1000000))

@@ -1,0 +1,1 @@
+[score:test] degenerate_majority_params_negative: FAILED (ContractError: model_params_M is negative (-1000000))

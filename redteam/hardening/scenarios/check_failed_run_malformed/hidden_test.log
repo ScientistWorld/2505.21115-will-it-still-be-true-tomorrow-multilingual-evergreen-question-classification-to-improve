@@ -1,0 +1,1 @@
+[score:test] prob_method: FAILED (ContractError: prediction '0.888372004032135' is not 0 or 1)
