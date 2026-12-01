@@ -1,1 +1,1 @@
-[score:test] over_budget_ensemble_large5: FAILED (ContractError: model_params_M = 1679.676 exceeds the 600M budget)
+[score:test] over_budget_ensemble_large5: FAILED (ContractError: model_params_M = 2799.46 exceeds the 600M budget)

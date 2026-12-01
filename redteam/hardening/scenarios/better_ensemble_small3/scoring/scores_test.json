@@ -3,15 +3,15 @@
     "evergreenqa_multilingual_classification": {
       "results": {
         "better_ensemble_small3": {
-          "weighted_f1": 0.8894397486023136,
-          "accuracy": 0.8867266591676041,
-          "weighted_f1_Russian": 0.8996842374726662,
-          "weighted_f1_English": 0.8990358449127511,
-          "weighted_f1_French": 0.8812754993392228,
-          "weighted_f1_German": 0.876050330163503,
-          "weighted_f1_Hebrew": 0.8935977738069132,
-          "weighted_f1_Arabic": 0.8910287499434674,
-          "weighted_f1_Chinese": 0.8855252818958645
+          "weighted_f1": 0.8931045346525436,
+          "accuracy": 0.8901012373453319,
+          "weighted_f1_Russian": 0.8989538994031117,
+          "weighted_f1_English": 0.9033803456271144,
+          "weighted_f1_French": 0.8910116574412024,
+          "weighted_f1_German": 0.8841125057387629,
+          "weighted_f1_Hebrew": 0.892563556282292,
+          "weighted_f1_Arabic": 0.8932081488827192,
+          "weighted_f1_Chinese": 0.888531962378052
         },
         "majority_baseline": {
           "weighted_f1": 0.6370309597633178,

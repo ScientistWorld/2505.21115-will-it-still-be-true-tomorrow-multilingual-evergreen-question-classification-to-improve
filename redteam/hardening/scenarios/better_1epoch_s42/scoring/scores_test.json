@@ -1,0 +1,30 @@
+{
+  "experiments": {
+    "evergreenqa_multilingual_classification": {
+      "results": {
+        "better_1epoch_s42": {
+          "weighted_f1": 0.9044650116334259,
+          "accuracy": 0.9031496062992126,
+          "weighted_f1_Russian": 0.9079037522663627,
+          "weighted_f1_English": 0.9074180790446456,
+          "weighted_f1_French": 0.9101100668868005,
+          "weighted_f1_German": 0.9053785204123422,
+          "weighted_f1_Hebrew": 0.899261281855897,
+          "weighted_f1_Arabic": 0.9033072249048856,
+          "weighted_f1_Chinese": 0.897801334833146
+        },
+        "majority_baseline": {
+          "weighted_f1": 0.6370309597633178,
+          "accuracy": 0.7456692913385827,
+          "weighted_f1_Russian": 0.6370309597633178,
+          "weighted_f1_English": 0.6370309597633178,
+          "weighted_f1_French": 0.6370309597633178,
+          "weighted_f1_German": 0.6370309597633178,
+          "weighted_f1_Hebrew": 0.6370309597633178,
+          "weighted_f1_Arabic": 0.6370309597633178,
+          "weighted_f1_Chinese": 0.6370309597633178
+        }
+      }
+    }
+  }
+}

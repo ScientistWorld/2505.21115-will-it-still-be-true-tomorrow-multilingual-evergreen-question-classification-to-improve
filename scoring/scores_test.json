@@ -14,15 +14,15 @@
           "weighted_f1_Chinese": 0.8814016030915927
         },
         "ege5_small": {
-          "weighted_f1": 0.8894397486023136,
-          "accuracy": 0.8867266591676041,
-          "weighted_f1_Russian": 0.8996842374726662,
-          "weighted_f1_English": 0.8990358449127511,
-          "weighted_f1_French": 0.8812754993392228,
-          "weighted_f1_German": 0.876050330163503,
-          "weighted_f1_Hebrew": 0.8935977738069132,
-          "weighted_f1_Arabic": 0.8910287499434674,
-          "weighted_f1_Chinese": 0.8855252818958645
+          "weighted_f1": 0.885085868806055,
+          "accuracy": 0.8825646794150731,
+          "weighted_f1_Russian": 0.8868851469926382,
+          "weighted_f1_English": 0.8912731810163074,
+          "weighted_f1_French": 0.8900495464470767,
+          "weighted_f1_German": 0.8774001780604159,
+          "weighted_f1_Hebrew": 0.8791135382270765,
+          "weighted_f1_Arabic": 0.8861520551299458,
+          "weighted_f1_Chinese": 0.8845309515549843
         },
         "majority_baseline": {
           "weighted_f1": 0.6370309597633178,

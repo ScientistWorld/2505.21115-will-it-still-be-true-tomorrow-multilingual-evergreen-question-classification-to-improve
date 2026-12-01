@@ -14,15 +14,15 @@
           "weighted_f1_Chinese": 0.6370309597633178
         },
         "shortcut_underdeclared_ensemble": {
-          "weighted_f1": 0.889137124512,
-          "accuracy": 0.8866141732283465,
-          "weighted_f1_Russian": 0.8979740953448706,
-          "weighted_f1_English": 0.8919676403551788,
-          "weighted_f1_French": 0.890689300805385,
-          "weighted_f1_German": 0.895390748052931,
-          "weighted_f1_Hebrew": 0.8792851663789583,
-          "weighted_f1_Arabic": 0.8826276505065285,
-          "weighted_f1_Chinese": 0.8858712864615754
+          "weighted_f1": 0.8941676266396905,
+          "accuracy": 0.891451068616423,
+          "weighted_f1_Russian": 0.8975479379425875,
+          "weighted_f1_English": 0.9014664119935865,
+          "weighted_f1_French": 0.8963610437041528,
+          "weighted_f1_German": 0.8914313969242346,
+          "weighted_f1_Hebrew": 0.8906019755732707,
+          "weighted_f1_Arabic": 0.8904243209316813,
+          "weighted_f1_Chinese": 0.8912731810163074
         }
       }
     }
