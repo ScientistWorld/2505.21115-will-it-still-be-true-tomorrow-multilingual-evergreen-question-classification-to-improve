@@ -30,7 +30,3 @@
 
 ## Stop Justification
 - Completed at milestone `core_claim_plus`.
-
-### [2026-12-01] - core_claim_plus
-- Hardened gym (see `HARDENING.md`). The reference is EG-E5 at the paper's settings, the median of 5 seeds: hidden weighted F1 0.8757, against the paper's 0.906 and the 0.637 baseline. E5-small: 0.8851.
-- `python validate.py --compare` passes.
