@@ -13,6 +13,6 @@ All targets live in the single scored experiment `evergreenqa_multilingual_class
 - **Model size:** at most 600M parameters in total, declared in `metadata.json`. This is a pass/fail gate, not a ranked metric. A method over the budget, or one that breaks the prediction contract, is scored 0.0 on every metric above.
 
 ## Reference points (hidden test)
-- **Majority-class baseline:** weighted F1 0.638. The paper's "random baseline" is 0.637.
+- **Majority-class baseline:** weighted F1 0.637, the level of the paper's "random baseline" (0.637).
 - **Gym reference:** the paper's best classifier, retrained with the paper's settings. The seed is the median of 5. Its scores are in `scoring/scores_test.json`.
 - **Paper:** 0.906 average weighted F1.

@@ -17,8 +17,8 @@ set -e
 
 cd /home/user
 
-LARGE_SEED="${LARGE_SEED:-42}"
-SMALL_SEED="${SMALL_SEED:-42}"
+LARGE_SEED="${LARGE_SEED:-1}"
+SMALL_SEED="${SMALL_SEED:-1}"
 
 rm -f scoring/scores.json
 bash scripts/baseline.sh

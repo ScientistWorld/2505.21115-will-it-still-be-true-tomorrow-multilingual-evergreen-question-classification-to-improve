@@ -46,3 +46,14 @@ An unrelated workspace state change left tracked system files (`README.md`, `man
 ## Deviations from Paper
 - The reproduction uses the authors' released public EverGreenQA splits and public E5 base model. No paper algorithm substitution was made.
 - The current scorer includes model parameter count as a compactness constraint because the paper emphasizes a lightweight classifier.
+
+## Hardening iteration (2026-11-26 to 2026-12-01)
+See `HARDENING.md` for the full report.
+- **Test split:** the hidden test is now the full EverGreenQA test split (1,270 questions × 7 languages), unlabelled in `data/` and shown as opaque, shuffled per-row ids.
+- **Visible slice:** the paper's FreshQA-derived dev split.
+- **Model size:** a hard 600M-parameter gate.
+- **Scorer:** crash-proof; any contract breach scores 0.0 on every metric.
+- **Reference:** EG-E5 at the paper's settings (10 epochs with early stopping, batch 16, released-code class weighting), seed 1, the median of 5 seeds.
+  - Hidden weighted F1 0.8757; seed sd 0.0059.
+  - E5-small: 0.8851. Majority baseline: 0.637.
+- **Variants:** better variants score above the reference by 0.017–0.026 (P≈0): 1 epoch, lr 2e-5, in-budget small ensemble. Weaker variants score below: frozen probe, kNN, no synthetic data, keyword rule.

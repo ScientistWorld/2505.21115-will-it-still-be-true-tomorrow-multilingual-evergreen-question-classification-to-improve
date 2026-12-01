@@ -3,7 +3,8 @@
     "source": "Paper Table 2 (EG-E5 and the 0.637 random baseline, test split) and Table 10 (E5 Small, test data). All numbers are on the full 1,270-question EverGreenQA test split, which is also the gym's hidden test.",
     "random_baseline": "The paper's 'random baseline' (0.637) equals always predicting the majority class (evergreen) on the test split. The gym's baseline is that predictor, ranked under the key majority_baseline (0.6370 on the hidden test). It carries no paper numbers here because its visible-slice score (dev split, 33% evergreen) is not comparable to a test-split number.",
     "model_size": "Model size is a hard constraint, not a ranked metric: the evaluator scores a method as failed unless metadata.json declares model_params_M in [0, 600]. The paper's models: EG-E5 = multilingual-e5-large-instruct, about 560M parameters (559.9M as classifier); E5 small about 118M; the prompted LLMs it beats have 7B-70B.",
-    "ege5_small": "The paper's E5 Small test-data row of Table 10 (0.836). The vendored upstream README orders the small/large rows differently; the paper PDF is used here."
+    "ege5_small": "The E5 Small test-data row of the paper's Table 10 as extracted from the PDF (0.836). In that table the BERT test row is empty, and the upstream README lists multilingual-e5-small at 0.821 and mdeberta-v3-base at 0.836, so the test rows may be shifted by one; the E5-small paper value is therefore uncertain (0.815-0.836). Kept unchanged.",
+    "gym_reference_run": "The gym's stored reference (scoring/scores_test.json, ege5_large) is EG-E5 retrained here at the paper's settings (multilingual-e5-large-instruct, 10 epochs with early stopping on the dev split, lr 4.676e-5, batch 16, released-code focal loss and class weights). It is seed 1, the median of 5 seeds on the hidden test (weighted F1 0.8698-0.8858, mean 0.8766, sd 0.0059). ege5_small is the median of 3 E5-small seeds with the same recipe (seed 1). The paper's 0.906 is a single reported run; no in-budget run of the paper's recipe here reaches it."
   },
   "experiments": {
     "evergreenqa_multilingual_classification": {
@@ -11,15 +12,42 @@
       "weight": 1.0,
       "primary_metric": "weighted_f1",
       "metrics": {
-        "weighted_f1": {"higher_is_better": true, "coefficient": 1.0},
-        "accuracy": {"higher_is_better": true, "coefficient": 0.3},
-        "weighted_f1_Russian": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_English": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_French": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_German": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_Hebrew": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_Arabic": {"higher_is_better": true, "coefficient": 0.2},
-        "weighted_f1_Chinese": {"higher_is_better": true, "coefficient": 0.2}
+        "weighted_f1": {
+          "higher_is_better": true,
+          "coefficient": 1.0
+        },
+        "accuracy": {
+          "higher_is_better": true,
+          "coefficient": 0.3
+        },
+        "weighted_f1_Russian": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_English": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_French": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_German": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_Hebrew": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_Arabic": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        },
+        "weighted_f1_Chinese": {
+          "higher_is_better": true,
+          "coefficient": 0.2
+        }
       },
       "results": {
         "random_baseline": {
@@ -32,12 +60,12 @@
         "ege5_large": {
           "type": "proposed",
           "weighted_f1": 0.906,
-          "weighted_f1_Russian": 0.910,
+          "weighted_f1_Russian": 0.91,
           "weighted_f1_English": 0.913,
           "weighted_f1_French": 0.909,
-          "weighted_f1_German": 0.910,
+          "weighted_f1_German": 0.91,
           "weighted_f1_Hebrew": 0.904,
-          "weighted_f1_Arabic": 0.900,
+          "weighted_f1_Arabic": 0.9,
           "weighted_f1_Chinese": 0.897
         },
         "ege5_small": {

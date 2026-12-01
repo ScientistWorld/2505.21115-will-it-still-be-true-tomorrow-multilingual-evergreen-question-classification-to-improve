@@ -1,9 +1,8 @@
 #!/bin/bash
-# Hardening job (1 GPU): retrains the reference recipe at the paper's settings
-# over 5 seeds plus E5-small over 3 seeds, better/weaker variants and a shortcut
-# check on the new evaluation format (opaque per-row ids), runs every scenario
-# through the gym's scorers, then installs the median-seed reference runs and
-# regenerates scoring/scores*.json. See redteam/hardening/.
+# Default job: reproduce the gym's reference end to end (majority baseline,
+# EG-E5 large = stored reference, EG-E5 small, all scorers, validate.py).
+# The hardening sweep that chose the reference seeds and measured the variants and
+# shortcuts is redteam/hardening/run_hardening.sh (resumable; see HARDENING.md).
 set -e
 cd /home/user
-bash redteam/hardening/run_hardening.sh
+bash scripts/reproduce.sh

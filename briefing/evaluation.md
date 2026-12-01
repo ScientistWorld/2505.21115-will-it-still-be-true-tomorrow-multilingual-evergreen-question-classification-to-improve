@@ -20,6 +20,6 @@ A method writes `outputs/<method>/predictions.csv` with columns `split, id, pred
 Neither script trains a model or imports from `method/`.
 
 ## Baselines and Targets
-- **Majority class:** always predicting the majority class gives weighted F1 0.638 on the test split. This is the level of the paper's reported "random baseline", 0.637.
+- **Majority class:** always predicting the majority class gives weighted F1 0.637 on the test split, the level of the paper's reported "random baseline" (0.637).
 - **Paper's best system:** 0.906 average weighted F1 on the multilingual test split. Per language: 0.910 Russian, 0.913 English, 0.909 French, 0.910 German, 0.904 Hebrew, 0.900 Arabic and 0.897 Chinese.
 - **Gym reference:** that system, retrained here at the paper's settings. Its scores are in `scoring/scores_test.json`.
